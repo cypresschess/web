@@ -2,12 +2,20 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov has a 3-2 lead after scoring the first win of the match in Sunday's encounter. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Mon, 30 Nov 2026 14:45:00",
+         "title" : "World Championship: Gukesh v. Sindarov - Game 6 Live!"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136294976.cms\" />",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-6-live-score-geneva-switzerland/liveblog/136294976.cms",
          "pubDate" : "Mon, 30 Nov 2026 11:55:12",
-         "title" : "Gukesh vs Sindarov, Game 6: Can Indian GM level the scores after defeat?"
+         "title" : "World Chess C'ship: Sindarov plays accurate move, puts pressure back on Gukesh"
       },
       {
          "description" : "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive - unless they come with your software. ChessBase 27 has very competent openings expert built in, one who can build a repertoire with you, explain things and even check your progress. And it can also be quite entertaining! It is the fastest way to improve your game, and your tournament results.",
@@ -24,6 +32,14 @@ news_feed (
          "link" : "https://www.europechess.org/invitation-for-bids-european-chess-championships-2028-2029/",
          "pubDate" : "Mon, 30 Nov 2026 07:19:53",
          "title" : "INVITATION FOR BIDS: European Chess Championships 2028-2029"
+      },
+      {
+         "description" : "Fifteen-year-old GM Ethan Vaz won the 2026 World Junior Championship in Caracas, Venezuela, and broke a 38-year-old record to become the youngest World Junior Champion in history. 19-year-old IM Savitha Shri took the Girls&#39; title, giving India the...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
+         "pubDate" : "Mon, 30 Nov 2026 05:49:12",
+         "title" : "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136280694.cms\" />Sarbartho Mani and Nakshatra Gumudavelly clinched gold in the U-10 Open and Girls categories respectively at the World Cadet Chess Championship in Batumi, Georgia. Mani secured the title on tie-break scores after finishing level on points with Iran's Kisha Mahboobi, while Gumudavelly topped the girls' section with an unbeaten campaign, adding to India's impressive run of junior chess titles.",
@@ -712,14 +728,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/sklokin-bagiyan-wins-freestyle-friday-november-20-2026",
          "pubDate" : "Fri, 20 Nov 2026 12:18:31",
          "title" : "Sklokin-Bagiyan, 13, Wins Freestyle Friday"
-      },
-      {
-         "description" : "15-year-old IM Khuong Duy Dau won his first-ever 3 0 Thursday title in the first tournament on November 19, just six days after he won his first Freestyle Friday tournament. Later that day, GM Sina Movahed won his fifth title in the second tournam...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/duy-dau-movahed-fedoseev-3-0-thursday-11-19-2026",
-         "pubDate" : "Fri, 20 Nov 2026 10:52:00",
-         "title" : "Dau, Movahed, Fedoseev Win 3 0 Thursday"
       },
       {
          "description" : "The 27th edition of the European Women's Chess Championship will take place from 18-31 March, 2027 in Hersonissos, Crete, Greece. The event was initially scheduled to take place in Malta; however, due to issues that arose with the hosting venue and hotels, and following a joint proposal from the organizers and the Malta Chess Federation to the ECU, the event will be organized in Crete. The event will be played in 11 rounds, swiss system, with the time control of []",
