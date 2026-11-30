@@ -2,20 +2,28 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov has a 3-2 lead after scoring the first win of the match in Sunday's encounter. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136304496.cms\" />In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep his championship aspirations alive.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
+         "pubDate" : "Mon, 30 Nov 2026 17:47:31",
+         "title" : "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship"
+      },
+      {
+         "description" : "The new English Chess Federation (ECF) Junior Academy, beginning in January 2027, is the successor of the preceding ECF Academy (2015-22), and aims to build on the successfully tried and...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/invitation-to-join-the-ecf-junior-academy/",
+         "pubDate" : "Mon, 30 Nov 2026 16:49:38",
+         "title" : "Invitation to join the ECF Junior Academy"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov scored wins on Sunday and Monday (games five and six) to get a 4-2 lead with eight games to go. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Mon, 30 Nov 2026 14:45:00",
-         "title" : "World Championship: Gukesh v. Sindarov - Game 6 Live!"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136294976.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-6-live-score-geneva-switzerland/liveblog/136294976.cms",
-         "pubDate" : "Mon, 30 Nov 2026 11:55:12",
-         "title" : "World Chess C'ship: Sindarov plays accurate move, puts pressure back on Gukesh"
+         "title" : "World Championship: A second win in a row for Sindarov"
       },
       {
          "description" : "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive - unless they come with your software. ChessBase 27 has very competent openings expert built in, one who can build a repertoire with you, explain things and even check your progress. And it can also be quite entertaining! It is the fastest way to improve your game, and your tournament results.",
@@ -24,6 +32,22 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
          "pubDate" : "Mon, 30 Nov 2026 11:54:35",
          "title" : "ChessBase 27: The Opening Catalog"
+      },
+      {
+         "description" : "Challenger GM Javokhir Sindarov has taken a two-point lead, 4-2 against World Champion Gukesh Dommaraju, after winning game six of the Salesforce FIDE World Championship 2026 on Monday with the black pieces. Directly out of the opening, Sindarov p...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+         "pubDate" : "Mon, 30 Nov 2026 09:59:00",
+         "title" : "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead"
+      },
+      {
+         "description" : "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He&#39;s trailed by half a point by defending champion GM Nodirbek Abdusattorov, wh...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
+         "pubDate" : "Mon, 30 Nov 2026 09:58:00",
+         "title" : "Aronian, Yip Lead London Chess Classic After Round 5"
       },
       {
          "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
@@ -74,20 +98,20 @@ news_feed (
          "title" : "Last-minute entry, golden finish: Nakshatra makes India proud on world stage"
       },
       {
+         "description" : "After four days of hard-fought draws, the decisive moment has finally arrived! GM Javokhir Sindarov scored the first win of the 2026 Salesforce FIDE World Championship, taking down GM Gukesh Dommaraju after a massive misevaluation from the reigning world champion. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A pleased Anish Giri after making the opening move 1. e3. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Following two games in which Gukesh employed the Berlin Defense against 1. e4, the moment for a surprise has finally arrived! Sindarov and his team decided to take a different route, opting for the R&eacute;ti/Zukertort System with 1",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-5-sindarov-strikes-first",
+         "pubDate" : "Mon, 30 Nov 2026 00:00:00",
+         "title" : "WCC Round 5: Sindarov Strikes First"
+      },
+      {
          "description" : "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-5",
          "pubDate" : "Sun, 29 Nov 2026 23:20:00",
          "title" : "World Championship Game 5: Sindarov breaks the deadlock"
-      },
-      {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. After suffering the ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
-         "pubDate" : "Sun, 29 Nov 2026 23:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 6"
       },
       {
          "description" : " Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sindarov still had latent Kingside threats. Gukesh mistakenly offered a Queen exchange on move 31 that simply lost and he resigned on move 47 without any chance to recover.",
@@ -722,28 +746,12 @@ news_feed (
          "title" : "Firouzja Wins Total Chess World Championship Tour Pilot"
       },
       {
-         "description" : "For the second straight week, a youthful IM won Freestyle Friday on November 20, this time IM Sergey Sklokin-Bagiyan, whose 9.5 points were enough for outright victory. GM Jeffery Xiong finished sole second on nine points, with GMs Alexey Sarana a...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sklokin-bagiyan-wins-freestyle-friday-november-20-2026",
-         "pubDate" : "Fri, 20 Nov 2026 12:18:31",
-         "title" : "Sklokin-Bagiyan, 13, Wins Freestyle Friday"
-      },
-      {
          "description" : "The 27th edition of the European Women's Chess Championship will take place from 18-31 March, 2027 in Hersonissos, Crete, Greece. The event was initially scheduled to take place in Malta; however, due to issues that arose with the hosting venue and hotels, and following a joint proposal from the organizers and the Malta Chess Federation to the ECU, the event will be organized in Crete. The event will be played in 11 rounds, swiss system, with the time control of []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
          "link" : "https://www.europechess.org/european-womens-chess-championship-2027-official-invitation/",
          "pubDate" : "Fri, 20 Nov 2026 09:17:12",
          "title" : "European Women's Chess Championship 2027 - Official invitation"
-      },
-      {
-         "description" : "<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> US Chess will be closed Thursday, Nov. 26 and Friday, Nov. 27 in celebration of Thanksgiving. Offices will reopen at 8 a.m. CST on Monday, Nov. 30. All Tournament Life Announcements (TLAs) and email blasts are reviewed by a US Chess employee before the item is posted or released. It normally takes us up to one business day before reviewing. So, please keep our holiday hours in mind as you post these items. We recommend submitting anything by noon CST on Wednesday, Nov. 25, to ensure it is processed promptly. Additionally, the US Chess website will be undergoing some scheduled maintenance next Tuesday, Nov. 24, starting at ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/us-chess-offices-closed-nov-26-and-27-thanksgiving",
-         "pubDate" : "Fri, 20 Nov 2026 00:00:00",
-         "title" : "US Chess Offices Closed Nov. 26 and 27 for Thanksgiving"
       },
       {
          "description" : "Congratulations to GM Keith Arkell, who won the silver medal in the Open 65 and Over section at the FIDE World Senior Chess Championships in Vrnjačka Banja, Serbia.&#160;Keith scored an...",
