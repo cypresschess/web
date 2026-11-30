@@ -2,20 +2,564 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136108637.cms\" />Indian Grandmaster Rameshbabu Praggnanandhaa has called for a single, uniform classical time control across the entire World Championship cycle. Writing on X after the Total Chess event, he noted that constantly shifting formats, including split rules reported for the 2027 World Cup, hampers player preparation and fan engagement, urging chess to adopt a consistent standard like the FIFA World Cup.",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136294976.cms\" />",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/fifa-world-cup-has-standard-90-minute-game-indias-r-praggnanandhaa-questions-changing-chess-time-controls/articleshow/136108637.cms",
-         "pubDate" : "Mon, 23 Nov 2026 16:20:52",
-         "title" : "'FIFA WC has standard 90-minute game': Pragg questions changing time controls"
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-6-live-score-geneva-switzerland/liveblog/136294976.cms",
+         "pubDate" : "Mon, 30 Nov 2026 11:55:12",
+         "title" : "Gukesh vs Sindarov, Game 6: Can Indian GM level the scores after defeat?"
       },
       {
-         "description" : "Working with the ChessBase '27: what is a session with the new program like. In an example we show you what it looks like when a top player prepares against an opponent, what information the AI can derive, within seconds, from giant databases of millions of games.",
+         "description" : "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive - unless they come with your software. ChessBase 27 has very competent openings expert built in, one who can build a repertoire with you, explain things and even check your progress. And it can also be quite entertaining! It is the fastest way to improve your game, and your tournament results.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/ai-powered-opening-preparation-3",
-         "pubDate" : "Mon, 23 Nov 2026 15:42:08",
-         "title" : "AI Powered Opening Preparation"
+         "link" : "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
+         "pubDate" : "Mon, 30 Nov 2026 11:54:35",
+         "title" : "ChessBase 27: The Opening Catalog"
+      },
+      {
+         "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/invitation-for-bids-european-chess-championships-2028-2029/",
+         "pubDate" : "Mon, 30 Nov 2026 07:19:53",
+         "title" : "INVITATION FOR BIDS: European Chess Championships 2028-2029"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136280694.cms\" />Sarbartho Mani and Nakshatra Gumudavelly clinched gold in the U-10 Open and Girls categories respectively at the World Cadet Chess Championship in Batumi, Georgia. Mani secured the title on tie-break scores after finishing level on points with Iran's Kisha Mahboobi, while Gumudavelly topped the girls' section with an unbeaten campaign, adding to India's impressive run of junior chess titles.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-can-now-be-called-a-world-champion-chess-prodigy-sarbartho-mani-after-world-cadet-title/articleshow/136280694.cms",
+         "pubDate" : "Mon, 30 Nov 2026 03:43:06",
+         "title" : "'I can now be called a World champion': Chess prodigy Mani after Cadet title"
+      },
+      {
+         "description" : "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
+         "pubDate" : "Mon, 30 Nov 2026 02:35:56",
+         "title" : "Daniel King goes over the first decisive game of the match in Geneva"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136279007.cms\" />World champion Dommaraju Gukesh suffered his first defeat against Javokhir Sindarov after a costly strategic blunder in their World Championship clash on Sunday. Despite holding a manageable position, Gukesh voluntarily traded queens while short on time, allowing Sindarov's attacking initiative to take over. The mistake proved decisive, turning a tense battle into a painful loss for the defending champion.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/how-gukesh-became-his-worst-enemy-blundered-and-lost-his-first-world-chess-championship-game-against-sindarov/articleshow/136279007.cms",
+         "pubDate" : "Mon, 30 Nov 2026 01:51:17",
+         "title" : "How Gukesh became his worst enemy, blundered, and lost first game against Sindarov"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136278698.cms\" />Nakshatra Gumudavelly received an unexpected opportunity earlier this month, and the Bengaluru youngster made the most of it on the biggest stage of her young career.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/last-minute-entry-golden-finish-chess-prodigy-nakshatra-gumudavelly-makes-india-proud-on-world-stage/articleshow/136278698.cms",
+         "pubDate" : "Mon, 30 Nov 2026 01:21:05",
+         "title" : "Last-minute entry, golden finish: Nakshatra makes India proud on world stage"
+      },
+      {
+         "description" : "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-5",
+         "pubDate" : "Sun, 29 Nov 2026 23:20:00",
+         "title" : "World Championship Game 5: Sindarov breaks the deadlock"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game six on Monday, November 30, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. After suffering the ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
+         "pubDate" : "Sun, 29 Nov 2026 23:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 6"
+      },
+      {
+         "description" : " Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sindarov still had latent Kingside threats. Gukesh mistakenly offered a Queen exchange on move 31 that simply lost and he resigned on move 47 without any chance to recover.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
+         "pubDate" : "Sun, 29 Nov 2026 21:53:00",
+         "title" : "Gukesh's carelessness in time trouble costs him game 5 - 5"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136274003.cms\" />Javokhir Sindarov has triumphed over D Gukesh in an intense Game 5 of their championship, securing a 3-2 advantage in the overall 14-game series. This match showcased an intriguing rook endgame, emphasizing Sindarov's tactical brilliance. After a series of four draws, this pivotal victory could redefine the competition. Gukesh's next move will be crucial as he seeks to regain momentum in the ensuing games.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship/articleshow/136274003.cms",
+         "pubDate" : "Sun, 29 Nov 2026 18:33:11",
+         "title" : "Javokhir Sindarov beats D Gukesh in Game 5 to take lead in World Chess Championship"
+      },
+      {
+         "description" : "The 7th European Small Nations Individual Chess Championship and the 3rd European Small Nations Individual Women's Chess Championship took place from 21-29 November in Monte-Carlo, Monaco. The events were played as 10-player round-robin tournaments with the players representing the following federations: Andorra, Liechtenstein, Cyprus, Luxembourg, Faroe Islands, Malta, Guernsey, Monaco, Jersey, and San Marino. After nine played rounds in the Open event, FM Nicolas Bourg (LUX, 2293) emerged as the sole winner with the score of 7/9 points. FM Ribera []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-small-nations-individual-chess-champions-2026-crowned/",
+         "pubDate" : "Sun, 29 Nov 2026 16:13:21",
+         "title" : "European Small Nations Individual Chess Champions 2026 crowned"
+      },
+      {
+         "description" : "The 2026 European Corporate Chess Championship took place on 27-28 November in Paris, France, with the participation of 68 teams and more than 300 players! After nine played rounds (with the time control of 15 min + 10 sec increment), the team of AGROFERT (Bulgaria) won the Championship scoring all the victories and the perfect score of 27 match points. The Winning team was headlined by former World Champion GM Veselin Topalov playing on the top board, followed by GM []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/agrofert-wins-european-corporate-chess-championship-2026/",
+         "pubDate" : "Sun, 29 Nov 2026 12:57:27",
+         "title" : "AGROFERT wins European Corporate Chess Championship 2026"
+      },
+      {
+         "description" : "Fresh ideas in the Kan Sicilian: In his new video course, GM Mihail Marin presents a flexible and dynamic Sicilian repertoire with numerous new ideas and in-depth analysis. Christian H&ouml;the reviews the course, which runs for 5 hours and 39 minutes, and takes a closer look at Marin's interesting opening concept.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/review-the-kan-sicilian-wait-watch-and-strike-by-mihail-marin",
+         "pubDate" : "Sun, 29 Nov 2026 07:00:00",
+         "title" : "Review: \"The Kan Sicilian - Wait, Watch, Strike\" by Mihail Marin"
+      },
+      {
+         "description" : "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as neither player has made a major mistake in the match so far. The score remains level at 2-2, just as it was after four games in Gukesh's 2024 match against Ding Liren. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-4",
+         "pubDate" : "Sun, 29 Nov 2026 06:50:00",
+         "title" : "World Championship Game 4: A Petroff, cool opening ideas, a draw"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136259903.cms\" />India enjoyed a successful outing at the FIDE World Cadet Championship 2026 in Batumi, Georgia, with Sarbartho Mani and Nakshatra Gumudavelly winning gold in the Under-10 Open and Girls categories. Divi Bijesh added a bronze in the Under-12 Girls section. AICF President Nitin Narang congratulated the young players and praised their achievements on X.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/indias-next-chess-generation-shines-as-sarbartho-mani-and-nakshatra-gumudavelly-bag-gold-at-world-cadet-championship/articleshow/136259903.cms",
+         "pubDate" : "Sun, 29 Nov 2026 05:44:08",
+         "title" : "World Cadet: India's next chess generation shines as Mani, Gumudavelly bag gold"
+      },
+      {
+         "description" : "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
+         "pubDate" : "Sun, 29 Nov 2026 02:27:52",
+         "title" : "Daniel King analyses game 4 of the World Championship match"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136258307.cms\" />D Gukesh and Javokhir Sindarov settled for their fourth consecutive draw in Geneva after a tense Petroff opening encounter lasting under four hours. Gukesh secured a threefold repetition in 34 moves, leaving the 14-game match level at 2-2. Despite creating some pressure, neither player gained a decisive advantage. Ten games remain, with Sindarov playing White in Sunday's fifth game.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/chess-is-equal-if-both-sides-play-well-javokhir-sindarov-after-4th-draw-gukesh-says-a-lot-of-more-games-to-come/articleshow/136258307.cms",
+         "pubDate" : "Sun, 29 Nov 2026 02:09:09",
+         "title" : "'Chess is equal': Sindarov after 4th draw; Gukesh says 'a lot of more games to come'"
+      },
+      {
+         "description" : "Round 4 brought an interesting opening surprise with a cleverly hidden tactical idea by GM Gukesh Dommaraju and a composed defensive response from GM Javokhir Sindarov. The game ended in a draw, but the psychological battle between the two players was just as interesting as the chess itself. After four games, the tension in the match is slowly taking on a different dimension. Some spectators may be disappointed that neither player has really set the board on fire yet, but that doesn't mean the pressure isn't building. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> President Andre Vogtlin of the Swiss Chess Federation tries to take Gukesh out of prep w",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-4-gukesh-applies-pressure",
+         "pubDate" : "Sun, 29 Nov 2026 00:00:00",
+         "title" : "WCC Round 4: Gukesh Applies Pressure"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136257479.cms\" />World Champion D Gukesh shared that he's on the mend from a mild cough during the championship. Since arriving in Geneva, he's feeling much better and is currently on medication. Looking ahead, he expects to shake off the cough shortly. His fourth game against Javokhir Sindarov ended in a draw after 34 moves, with Gukesh mentioning an unexpected opening move that didn't lead to an advantage.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/almost-fully-recovered-d-gukesh-gives-health-update-after-game-4-draw-against-sindarov/articleshow/136257479.cms",
+         "pubDate" : "Sat, 28 Nov 2026 23:32:59",
+         "title" : "'Almost fully recovered': Gukesh gives health update after Game 4 draw against Sindarov"
+      },
+      {
+         "description" : "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
+         "pubDate" : "Sat, 28 Nov 2026 23:00:00",
+         "title" : "Challenger Sindarov Scores 1st Win After Endgame Blunder By Gukesh"
+      },
+      {
+         "description" : "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
+         "pubDate" : "Sat, 28 Nov 2026 21:55:00",
+         "title" : "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins"
+      },
+      {
+         "description" : " Gukesh again showed another striking idea when he uncorked 9.Qb1 in an already very rare sideline of the Petroff. The game eventually fizzled out into a draw by repetition on move 34. Both players are showing they are in good form with accurate well-prepared chess.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
+         "pubDate" : "Sat, 28 Nov 2026 21:00:00",
+         "title" : "Sindarov holds Gukesh with the Petroff Defence in Game 4 - 4"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136253857.cms\" />Defending champion D Gukesh and challenger Javokhir Sindarov drew Game 4 in the World Chess Championship. The match ended in a stalemate after 34 moves, leaving the overall score tied at 2-2. Neither player has achieved a decisive advantage in the first four games of the championship. Sindarov demonstrated patience despite facing clock pressure, managing to neutralise Gukesh's offensive moves.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/fourth-draw-in-a-row-gukesh-sindarov-remain-locked-at-2-2-after-game-4-of-world-chess-championship/articleshow/136253857.cms",
+         "pubDate" : "Sat, 28 Nov 2026 18:21:19",
+         "title" : "Fourth draw in a row! Gukesh, Sindarov remain locked at 2-2 after Game 4 of World C'ship"
+      },
+      {
+         "description" : "I did it again. Six months of too much. And this month my brain sent the bill: headaches, nausea, trouble focusing, some days trouble seeing properly. You'd think a brain injury would teach you to slow down. It doesn't, not by itself. As soon as I felt a little better, I felt guilty for not []",
+         "iconLink" : "https://cypresschess.github.io/web/studer.png",
+         "iconName" : "Next Level<br>Chess",
+         "link" : "https://nextlevelchess.com/youre-allowed-to-stop/",
+         "pubDate" : "Sat, 28 Nov 2026 14:00:00",
+         "title" : "You're allowed to stop"
+      },
+      {
+         "description" : "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the leader, while 17-year-old Ihor Samunenkov scored his first win of the tournament. In the Challengers, Carissa Yip remains the sole leader after escaping with a draw from a difficult position against Daniel Fernandez. | Photo: London Chess Classic",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/london-chess-classic-2026-3",
+         "pubDate" : "Sat, 28 Nov 2026 12:30:00",
+         "title" : "London Chess Classic: Aronian defeats Adams, becomes sole leader"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136242369.cms\" />India scripted a historic double triumph at the 2026 FIDE World Junior Chess Championship in Caracas, as Ethan Vaz won the Open title with nine points and Savitha Shri claimed the Girls' crown with 9.5 points, remaining unbeaten. India achieved this feat for the first time since 2008. Their victories reflect years of dedication, family sacrifices and perseverance.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/double-gold-for-india-ethan-vaz-savitha-shri-crowned-world-junior-chess-champions/articleshow/136242369.cms",
+         "pubDate" : "Sat, 28 Nov 2026 08:24:14",
+         "title" : "Double gold for India! Ethan Vaz, Savitha Shri crowned World Junior Chess Champions"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136238050.cms\" />D Gukesh and Javokhir Sindarov are engaged in their ongoing World Chess Championship match with three consecutive draws. Both players are demonstrating caution and careful preparation instead of aggressive strategies. Gukesh's exceptional defensive skills have impressed Sindarov, who acknowledged the strong preparations of his opponent. As the competition proceeds into its next phase, there is anticipation for more intense games ahead.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-safety-first-for-gukesh-javokhir-sindarov/articleshow/136238050.cms",
+         "pubDate" : "Sat, 28 Nov 2026 04:13:38",
+         "title" : "World Chess Championship: Safety-first for Gukesh, Javokhir Sindarov"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136237722.cms\" />The Gukesh-Sindarov match has reached an exciting phase with both players seeking strategic opportunities. Gukesh's choice of the London system in Game 2 surprised many and led to an early draw. In Game 3, Gukesh made an unexpected move in the Berlin defence that caught Sindarov off guard. Both players displayed nearly flawless play, maintaining tension throughout the matches.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-can-derive-edge-from-game-3/articleshow/136237722.cms",
+         "pubDate" : "Sat, 28 Nov 2026 03:56:19",
+         "title" : "Gukesh can derive edge from Game 3"
+      },
+      {
+         "description" : "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov&#39;s Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
+         "pubDate" : "Sat, 28 Nov 2026 03:30:00",
+         "title" : "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise"
+      },
+      {
+         "description" : "GM Hikaru Nakamura turned up at the Freestyle Friday on November 27 and won the event with a 10/11 score after saving himself from many tough situations, while GM Sina Movahed, IM Sergey Sklokin-Bagiyan, and FM Artin Ashraf all improved their chan...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/freestyle-friday-november-27-2026",
+         "pubDate" : "Sat, 28 Nov 2026 03:16:37",
+         "title" : "Nakamura Wins A Crucial Freestyle Friday"
+      },
+      {
+         "description" : "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and a Chess Olympiad. Moreover, a Candidates Tournament held there remains one of the great tournaments in chess history to this day. | Photos: Dagobert Kohlmeyer / Dutch National Archives (cover photo: 1953 Candidates Tournament in Zurich) / Maia Chiburdanidze's private archive / Biel Chess Festival",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
+         "pubDate" : "Sat, 28 Nov 2026 02:00:00",
+         "title" : "Switzerland's rich chess tournament history"
+      },
+      {
+         "description" : "The official FIDE broadcast of the 2026 World Championship in Geneva combines commentary from Peter Svidler, Peter Leko and Maurice Ashley with live reporting from Charlize van Zyl and several new analytical tools. Developed with major input from Vidit Gujrathi, the production introduces AI-powered features including a move predictor, winning-chance estimates, time-use graphics and evaluation tracking, alongside interviews, guest appearances and coverage from the playing venue. | Photos: Y.E. Nisenbaum and Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
+         "pubDate" : "Fri, 27 Nov 2026 23:40:00",
+         "title" : "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match"
+      },
+      {
+         "description" : "GM Alireza Firouzja powered to a 6-1 lead in his Speed Chess Championship XI match against GM Vladislav Artemiev and then eased to an 11-7 victory to book a spot in the Quarterfinals against GM Javokhir Sindarov or GM Fabiano Caruana. The match se...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev",
+         "pubDate" : "Fri, 27 Nov 2026 17:00:00",
+         "title" : "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136218577.cms\" />From Viswanathan Anand's lone breakthrough in 1988 to India's 100th Grandmaster in 2026: how one title became a chess revolution.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/toi-select/immersive-story/beyond-the-score/100-grandmasters-one-chess-revolution-/articleshow/136218577.cms",
+         "pubDate" : "Fri, 27 Nov 2026 11:20:29",
+         "title" : "India's century of chess Grandmasters: How a revolution unfolded over 38 years"
+      },
+      {
+         "description" : "A third consecutive draw was seen at the World Chess Championship in Geneva on Thursday, though game three was the longest and the most engaging encounter of the match so far. Gukesh Dommaraju demonstrated the depth of his preparation in a different line of the Berlin Defence, while Javokhir Sindarov dealt admirably with an uncomfortable position and severe time pressure. The match remains level going into Friday's rest day. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-3",
+         "pubDate" : "Fri, 27 Nov 2026 04:50:00",
+         "title" : "World Championship Game 3: A lively draw ahead of the first rest day"
+      },
+      {
+         "description" : "The third game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Ruy Lopez. Not a Berlin Endgame this time. Daniel King shows the key moments of Game 3 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-3",
+         "pubDate" : "Fri, 27 Nov 2026 02:23:53",
+         "title" : "Daniel King analyses: A fighting draw in Game 3"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136206820.cms\" />Gukesh fell behind on the clock for the first time in this phase. The game assumed significance as Gukesh was trying to score at least a psychological point after he gave a soft draw with white pieces in the previous game.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-game-3-on-a-knifes-edge/articleshow/136206820.cms",
+         "pubDate" : "Fri, 27 Nov 2026 01:53:25",
+         "title" : "Gukesh vs Sindarov: Game 3 on a knife's edge"
+      },
+      {
+         "description" : "After GM Javokhir Sindarov set the pace during the first two rounds, the defending world champion GM Gukesh Dommaraju took control for the first time this match with an early surprise in Game 3. After a Berlin Defense in Round 1 and a London System in Round 2, we also left Europe for the first time as Gukesh opted for the Rio de Janeiro variation of the Ruy Lopez. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Chess.com's FM Mike \"Fun Master Mike\" Klein makes the opening move. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> On move five, Gukesh was the first to deviate from Game 1, choosing the second most frequent continuation in this positio",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-3-berlin-brazil-gukesh-unleashes-prep",
+         "pubDate" : "Fri, 27 Nov 2026 00:00:00",
+         "title" : "WCC Round 3: From Berlin to Brazil, Gukesh Unleashes Prep"
+      },
+      {
+         "description" : " World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
+         "pubDate" : "Thu, 26 Nov 2026 23:40:00",
+         "title" : "Gukesh revives an old line of the Berlin in a 60 move draw - 3"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136202706.cms\" />In a gripping clash at the World Chess Championship, D Gukesh showcased impressive strategy with black pieces, managing a hard-fought draw against Javokhir Sindarov. After 60 intense moves, both competitors stood at 1.5 points. Gukesh's adept use of the Berlin Defence successfully thwarted Sindarov's aggressive tactics. Following a well-deserved rest day, the players gear up for Game 4, where Gukesh will shift to white, keeping the championship fiercely contested.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
+         "pubDate" : "Thu, 26 Nov 2026 19:52:38",
+         "title" : "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3"
+      },
+      {
+         "description" : "The European Corporate Chess Championship 2026 kicks off tomorrow and will take place on 27-28 November in Asnieressur-Seine, France! The event gathers 68 companies, who will compete over 9 rounds, swiss system, with the time control of 15 min + 10 sec increment. The top-seeded teams are: Le 16 Anjou 1 (France), GRECO (Ukraine), Global Ramblers (Czech Republic), Chateau Montaiguillon (France), AGROFERT (Bulgaria), TePe (Sweden), PROBIT 1 (Poland), DGAC (France), ASML 1 (Netherlands) and Le 16 Anjou 2 (France). More []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-corporate-chess-championship-2026-starts-in-france/",
+         "pubDate" : "Thu, 26 Nov 2026 17:30:27",
+         "title" : "European Corporate Chess Championship 2026 starts in France"
+      },
+      {
+         "description" : "World Champion Gukesh Dommaraju&#39;s early surprise of playing the Rio de Janeiro Variation of the Berlin gave him a 50-minute lead on the clock, with GM Javokhir Sindarov ultimately reaching move 40 with just six seconds to spare. The game was a thr...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3",
+         "pubDate" : "Thu, 26 Nov 2026 13:30:00",
+         "title" : "Gukesh, Sindarov Both Push For Win As Game 3 Ends In Thrilling Draw"
+      },
+      {
+         "description" : "GM Jonas Buhl Bjerre, IM Havard Haug, and GM Jose Martinez were all outright victors of the November 26 3 0 Thursday events, each winning with commanding scores of 10/11. Bjerre&#39;s win was particularly special as it was his first title, and the fi...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/bjerre-haug-martinez-3-0-thursday-11-26-2026",
+         "pubDate" : "Thu, 26 Nov 2026 13:00:00",
+         "title" : "Scandinavian Stars Bjerre, Haug Join Martinez In 3 0 Thursday Triumph"
+      },
+      {
+         "description" : "How ChessBase 27 turns the World Championship into a musical experience. It all started with Ask ChessBase, a fascinating new concept in ChessBase 27 - an AI assistant that has access to the functionality of the chess program it lives in. You can ask it almost anything about the current position or a game. We used it to create musicals about chess.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/when-chess-starts-to-sing",
+         "pubDate" : "Thu, 26 Nov 2026 10:00:00",
+         "title" : "When chess starts to sing"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136177079.cms\" />Gukesh opting for the London system is not suspect, but has been played only twice in World Championship matches (Ding beat Nepo in 2022 and Gukesh and Ding split a point in 2024). Though the opening was a mild surprise, Sindarov was up to the task and on the Uzbek's prepared line (7..Qb6), Gukesh laughed, \"I could not recollect what I was doing here. I felt I could have remembered more from my notes ... It was my nostalgic opening from the lockdown days.\"",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/nostalgic-opening-from-lockdown-days-gukesh-explains-london-system-choice/articleshow/136177079.cms",
+         "pubDate" : "Thu, 26 Nov 2026 03:09:57",
+         "title" : "'Nostalgic opening from lockdown days': Gukesh explains London System choice"
+      },
+      {
+         "description" : "The second game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw a London System on the board. Daniel King shows the key moments of Game 2 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king2",
+         "pubDate" : "Thu, 26 Nov 2026 02:31:25",
+         "title" : "Daniel King analyses: London System in Game 2"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136175870.cms\" />The reigning world champion, who is not usually known for agreeing to early draws, opted for a repetition of moves after spending some time in the middle game.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-draws-second-game-against-javokhir-sindarov-in-20-moves-score-tied-1-1/articleshow/136175870.cms",
+         "pubDate" : "Thu, 26 Nov 2026 01:40:41",
+         "title" : "World Chess C'ship: Gukesh draws second game against Sindarov; score tied 1-1"
+      },
+      {
+         "description" : "While Tuesday's game saw a spirited fight despite an early queen trade and peaceful result, Wednesday gave us only a quick draw via threefold repetition on move 20. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> The first big surprise of the game came with GM Gukesh Dommaraju's 3. Bf4, as Gukesh hasn't played the London System in the last several years. It became a very common opening this decade, and its reputation as overly drawish is unearned. Instead, it is an interesting fighting choice in which both sides have many ways to deviate, a lot of which we will learn in today's annotations.However,",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-2-quick-trip-london",
+         "pubDate" : "Thu, 26 Nov 2026 00:00:00",
+         "title" : "WCC Round 2: A Quick Trip to London"
+      },
+      {
+         "description" : "Gukesh Dommaraju and Javokhir Sindarov drew the second game of their World Championship match in Geneva on Wednesday. Playing white for the first time, Gukesh opted for the London System, but found his opponent well-prepared to deal with the relatively cautious opening choice. The defending champion spent considerable time on two key decisions before opting for a threefold repetition. The contenders appear to be testing each other's preparation at this early stage. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-2",
+         "pubDate" : "Wed, 25 Nov 2026 22:35:00",
+         "title" : "World Championship Game 2: A London in Geneva"
+      },
+      {
+         "description" : " Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comfortably placed. Recognising this Gukesh chose a line that led to a three-fold repetition and a draw on move 20; the position was \"super-safe\" for both players according to Sindarov.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
+         "pubDate" : "Wed, 25 Nov 2026 19:12:00",
+         "title" : "Gukesh's London System doesn't surprise Sindarov - 2"
+      },
+      {
+         "description" : " The 16th XTX Markets London Chess Classic takes place Tue 24th Nov to Mon 7th Dec 2026. Masters: Vasyl Ivanchuk, Gawain Maroroa Jones, Nodirbek Abdusattorov, Levon Aronian, Ihor Samunenkov, Andy Woodward, Luke J McShane, Shreyas Royal, Michael Adams, Sarin Nihal. Challengers: Carissa Yip, Rinat Jumabayev, Daniel H Fernandez, Dronavalli Harika, Eytan Rozen, Harry Grieve, Roman Dehtiarov, Mateusz Bartel, Rasmus Svane, Supratit Banerjee. On the final weekend is the Super-Rapid tournament where Magnus Carlsen is the major attraction returning to London after many years.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
+         "pubDate" : "Wed, 25 Nov 2026 17:21:00",
+         "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
+      },
+      {
+         "description" : "GMs Nodirbek Abdusattorov and Andy Woodward started with wins in round one of the XTX Markets London Chess Classic 2026 on Wednesday. Defending Champion Abdusattorov (with White) defeated GM Shreyas Royal in a Benoni pawn structure with reversed c...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-london-chess-classic-round-1",
+         "pubDate" : "Wed, 25 Nov 2026 14:38:00",
+         "title" : "Abdusattorov, Woodward Start With Wins In London Chess Classic"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136147349.cms\" />In a thrilling encounter at the World Championship match, Javokhir Sindarov and D Gukesh ended their game in a stalemate after 38 intense moves. The opening phase was marked by Gukesh's tactical brilliance, as he skillfully countered Sindarov's strategies. Despite late attempts by Sindarov to steer the game towards complications, Gukesh maintained his focus, leading to a draw that required arbiter intervention due to a claim.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-narrow-escape-indian-gm-survives-scare-to-draw-world-championship-opener/articleshow/136147349.cms",
+         "pubDate" : "Wed, 25 Nov 2026 03:49:30",
+         "title" : "Narrow escape! Indian GM survives scare to draw World Championship opener"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136146091.cms\" />The remark came during the post-match press conference after defending champion Gukesh, playing with black, drew the first game against the Uzbek challenger.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-sindarov-says-indian-chess-players-are-always-meditating-after-first-game-draw-with-gukesh/articleshow/136146091.cms",
+         "pubDate" : "Wed, 25 Nov 2026 02:37:47",
+         "title" : "'They are always meditating': Sindarov notices a pattern among Indian chess players"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136145018.cms\" />Gukesh drew his opening 38-move World Championship game against Javokhir Sindarov despite facing severe time pressure and an aggressive opening attack. Playing with black, he showed excellent defensive skills, neutralised Sindarov's advantage and escaped danger without major mistakes. Although the match ended level, Gukesh gained a psychological victory, boosting his confidence ahead of Game 2.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-round-1-how-gukesh-won-psychologically-in-38-move-draw-over-javokhir-sindarov/articleshow/136145018.cms",
+         "pubDate" : "Wed, 25 Nov 2026 00:56:21",
+         "title" : "World Chess C'ship Round 1: How Gukesh won in 38-move draw over Sindarov"
+      },
+      {
+         "description" : " Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find good moves. The players eventually steered the game towards a well-played draw.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/world-chess-championship-off-to-a-promising-start",
+         "pubDate" : "Wed, 25 Nov 2026 00:36:00",
+         "title" : "World Chess Championship off to a promising start - 1"
+      },
+      {
+         "description" : "This week's puzzles come from the Group Stage of the Total Chess Pilot. Check out our coverage here, and find even more puzzles from this tournament in yesterday's Tactics Tuesday column. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study.",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wednesday-workout-total-chess-tour-pilot-group-stage",
+         "pubDate" : "Wed, 25 Nov 2026 00:00:00",
+         "title" : "Wednesday Workout: Total Chess Tour Pilot, Group Stage"
+      },
+      {
+         "description" : "Haters of classical chess might have seen that the first game of the 2026 Salesforce FIDE World Championship ended in a draw and, after checking the first couple of moves - as well as the near-perfect accuracy - they would likely presume this was yet another dull \"Berlin draw.\" They'd probably post about it on social media along with the memes of Sindarov yawning at the board (which was surprisingly not AI-generated) along with a petty remark. <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> The first Indian world champion makes the ceremonial move for the second Indian world champion. (Photo c",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-1-gutsy-gukesh-neutralizes-surprising-sindarov",
+         "pubDate" : "Wed, 25 Nov 2026 00:00:00",
+         "title" : "WCC Round 1: Gutsy Gukesh Neutralizes Surprising Sindarov"
+      },
+      {
+         "description" : "World Champion Gukesh Dommaraju played the London System in game two of the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov was ready. Once again, Gukesh fell behind on the clock, but just when Sindarov had gone for a ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-2",
+         "pubDate" : "Tue, 24 Nov 2026 23:56:00",
+         "title" : "Gukesh-Sindarov Game 2 Ends Abruptly In 20-Move London System Draw"
+      },
+      {
+         "description" : "The first game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov got off to a promising start. Sindarov opened with 1.e4, and Gukesh opted for the Berlin Defence. The variation has a reputation for being drawish, but the position soon became sharp and complicated. Gukesh came under pressure and used up a lot of time, but eventually managed to save a draw. Daniel King takes a closer look at the highlights of the game.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis",
+         "pubDate" : "Tue, 24 Nov 2026 22:46:47",
+         "title" : "Daniel King analyses: How Gukesh saved the draw"
+      },
+      {
+         "description" : "The World Chess Championship match between Gukesh Dommaraju and Javokhir Sindarov got under way on Tuesday in Geneva, with the two 20-year-old contenders signing a draw in a tense 38-move encounter. Playing white, Sindarov obtained a considerable advantage on the clock in a Berlin Endgame. Gukesh, however, showed excellent defensive skills, finding precise moves under time pressure to keep the balance. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-1",
+         "pubDate" : "Tue, 24 Nov 2026 21:35:00",
+         "title" : "World Championship Game 1: A draw in the Berlin, not without tension"
+      },
+      {
+         "description" : "Coventry University MSc Psychology student Steven Mayne is seeking experienced competitive chess players, including titled players, for a research study exploring mental health help-seeking and competitive pressure in individual and...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/chess-players-sought-for-coventry-university-research/",
+         "pubDate" : "Tue, 24 Nov 2026 16:43:01",
+         "title" : "Chess Players Sought for Coventry University Research"
+      },
+      {
+         "description" : "The World Chess Championship match between Gukesh Dommaraju and Javokhir Sindarov has attracted considerable attention beyond the specialised chess media. The youth of the two contenders, their contrasting results over the past year and the psychological demands of a title match are among the recurring themes in the international coverage. Other articles explore Sindarov's personality, the unusual literary setting in Geneva and the relevance of human chess in the age of artificial intelligence. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-press-review",
+         "pubDate" : "Tue, 24 Nov 2026 14:15:00",
+         "title" : "World Chess Championship: A look at the international press"
+      },
+      {
+         "description" : "GM Javokhir Sindarov seemed to get the better of a tense opening battle in game one of the Salesforce FIDE World Championship 2026, but World Champion Gukesh Dommaraju survived pressure on the board and clock to make a draw. Sindarov, who faced th...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-1",
+         "pubDate" : "Tue, 24 Nov 2026 13:20:00",
+         "title" : "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1"
+      },
+      {
+         "description" : "Kateryna Lagno claimed the winner's trophy at the inaugural WR Women's Chess Tour 2026. She reached the final in both the rapid and the blitz section of the final tournament in Stuttgart but lost on both occasions. Nevertheless, her results were enough to secure overall victory in the inaugural tour organised by Wadim Rosenstein. Anna Muzychuk won the blitz tournament, while Carissa Yip came out on top in the rapid event. | Pictured: (from left to right): blitz winner Anna Muzychuk, overall winner Kateryna Lagno and rapid winner Carissa Yip | Photo: Lennart Ootes",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/wr-women-tour-2026-stuttgart",
+         "pubDate" : "Tue, 24 Nov 2026 12:35:00",
+         "title" : "Kateryna Lagno wins inaugural WR Women's Chess Tour"
+      },
+      {
+         "description" : "The 2026 Salesforce FIDE World Championship also began on November 24, but Titled Tuesday continued apace, with its ongoing role in qualification for one of next year&#39;s biggest chess competitions, the 2027 Esports World Cup (EWC). GM Hikaru Nakamu...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-november-24-2026",
+         "pubDate" : "Tue, 24 Nov 2026 12:16:14",
+         "title" : "Nakamura Widens Lead In Esports World Cup Qualification Standings"
+      },
+      {
+         "description" : "This week's puzzles come from the Group Stage of the Total Chess Pilot. Check out our coverage here. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study. ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/tactics-tuesday-total-chess-tour-pilot-group-stage",
+         "pubDate" : "Tue, 24 Nov 2026 00:00:00",
+         "title" : "Tactics Tuesday: Total Chess Tour Pilot, Group Stage"
+      },
+      {
+         "description" : " The World Chess Championship 2026 takes place Tue 24th November to Sat 12th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India faces challenger Javokhir Sindarov. I will have live moves. Sindarov has the white pieces in game one.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/world-chess-championship-2026",
+         "pubDate" : "Mon, 23 Nov 2026 22:54:00",
+         "title" : "World Chess Championship 2026 - Games and Results"
+      },
+      {
+         "description" : "World Championship matches make chess history. Some games are remembered for their beauty, others for dramatic twists, spectacular blunders or their historical significance. As the duel between world champion Gukesh Dommaraju and challenger Javokhir Sindarov gets under way - the 44th World Championship match in the 140-year history of the competition - we look back at 20 remarkable moments from its history. | Pictured: Boris Spassky (left) and Bobby Fischer during the 1972 World Championship match in Reykjavik | Photo: Icelandic Chess Federation",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/wch-matches-highlights-140-years",
+         "pubDate" : "Mon, 23 Nov 2026 20:40:00",
+         "title" : "World Championship matches: Highlights from 140 years of history"
       },
       {
          "description" : "The Salesforce&#160;FIDE World Chess Championship Match 2026 between Dommaraju Gukesh the defending Champion and Javokhir Sindarov the Challenger, starts tomorrow in Geneva, Switzerland! The Match will be played from 24 November 12 December at the Fondation Martin Bodmer in Cologny, a unique heritage library - recognized as World Heritage by UNESCO. The Match will feature 14 classical games, and the first player to reach 7&frac12; points wins the match and the title. If the score is equal []",
@@ -26,20 +570,20 @@ news_feed (
          "title" : "World Chess Championship Match 2026 starts in Switzerland"
       },
       {
-         "description" : " As two 20-year-old prodigies prepare to battle in the world chess championship, the game offers a surprising lesson about AI and what it cannot replicate The upcoming world chess championship between Uzbekistan's Javokhir Sindarov and India's Gukesh Dommaraju in Geneva has all the makings of a barnburner. Earlier this year, Sindarov, 20, won the Candidates Tournament as an outside longshot with a magnificent attacking style that overwhelmed the competition, locking up his title shot with a string of dazzling early wins. <a href=\"https://www.theguardian.com/sport/ng-interactive/2026/nov/23/chess-world-championship-ai\">Continue reading...</a>",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/ng-interactive/2026/nov/23/chess-world-championship-ai",
-         "pubDate" : "Mon, 23 Nov 2026 13:00:31",
-         "title" : "AI conquered chess. What happened next should give us hope"
+         "description" : "The University of Missouri (Mizzou) defeated the defending champions, University of Texas at Dallas (UTD) in an exciting final match of the Collegiate Chess League Fall 2026 (CCL). Mizzou couldn&#39;t hold onto their early lead, allowing the match to ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/ccl-finals-fall-2026",
+         "pubDate" : "Mon, 23 Nov 2026 12:45:00",
+         "title" : "Mizzou Defeats UTD In Tiebreaks To Win Collegiate Chess League"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136101538.cms\" />India's Gukesh Dommaraju will defend his world title against Uzbekistan's Javokhir Sindarov in the 2026 FIDE World Chess Championship, beginning November 24 in Geneva. The historic contest features two 20-year-olds and 14 classical games. The winner will receive the larger share of the USD 2.5 million prize fund. Matches begin at 7:30 PM IST, streaming live on FIDE's YouTube and Twitch channels.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-javokhir-sindarov-world-chess-championship-2026-when-and-where-to-watch-live-streaming-in-india/articleshow/136101538.cms",
-         "pubDate" : "Mon, 23 Nov 2026 12:44:25",
-         "title" : "Gukesh vs Sindarov World C'ship: When and where to watch live in India"
+         "description" : "GM Kateryna Lagno won the WR Women&#39;s Chess Tour - Grand Final 2026 on Monday after finishing second in both the rapid and blitz portions, clinching the inaugural title in the Semifinals. GM Anna Muzychuk won the blitz portion on Sunday, while IM C...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/lagno-wins-2026-wr-womens-chess-tour-grand-final",
+         "pubDate" : "Mon, 23 Nov 2026 12:29:00",
+         "title" : "🏆 Lagno Clinches WR Women's Chess Tour Grand Final, Yip Wins Rapid Portion"
       },
       {
          "description" : "European Chess Union The President Rainweidstrasse 2, CH-6333 H&uuml;nenberg See, Switzerland Geneva, 23 November 2026 To the Presidents and Delegates of the member federations of the European Chess Union By email The circulars of Mr. Malcolm Pein and Mr. Michael St&ouml;ttinger Dear Presidents, dear Delegates, On 21 November 2026, you received a circular from Mr. Malcolm Pein, wrongly dated 22 November, on English Chess Federation letterhead, inviting your federation to request an extraordinary General Assembly. On 22 November, Mr. Michael []",
@@ -50,20 +594,12 @@ news_feed (
          "title" : "ECU President Letter to National Chess Federations"
       },
       {
-         "description" : "<ul><li> Youngest title match in chess history starts Tuesday </li><li> Uzbek challenger enters as the oddsmakers' favorite </li><li> Champion plays down slump after falling to No 26 </li><li> <a href=\"https://www.theguardian.com/sport/2026/nov/20/world-chess-championship-2026-gukesh-sindarov-schedule-format-prize-money-explainer\">Read our World Chess Championship watch guide</a> </li></ul> World chess champion <a href=\"https://www.theguardian.com/sport/gukesh-dommaraju\">Gukesh Dommaraju</a> insisted he was approaching his first title defense with the mindset of a challenger on Sunday as he and <a href=\"https://www.theguardian.com/sport/javokhir-sindarov\">Javokhir Sindarov</a> faced the medi",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/2026/nov/23/gukesh-sindarov-world-chess-championship-2026-geneva-preview",
-         "pubDate" : "Mon, 23 Nov 2026 07:00:51",
-         "title" : "Gukesh vows to win world chess title 'all over again' as Sindarov challenge looms"
-      },
-      {
-         "description" : "November 22 marked the official kick-off of the Salesforce FIDE World Championship 2026. The assembled journalists were in for a treat, as Gukesh Dommaraju and Javokhir Sindarov took part in two separate media sessions, offering insights into their preparations, expectations and thoughts ahead of the eagerly anticipated encounter. FIDE press release, written by Yannick Pelletier | Photos: Y.E. Nisenbaum and Michal Waluzsa",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/the-two-world-championship-contenders-open-up-to-the-media",
-         "pubDate" : "Mon, 23 Nov 2026 06:03:11",
-         "title" : "The two World Championship contenders open up to the media"
+         "description" : "The much-anticipated Salesforce FIDE World Championship is about to start. This Tuesday, two stars from two of the world&#39;s strongest chess powerhouses will clash for the highest title in chess. On one side, Indian GM Gukesh Dommaraju will fight to...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/fide-world-championship-2026-twitch-drops",
+         "pubDate" : "Mon, 23 Nov 2026 09:00:00",
+         "title" : "Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs"
       },
       {
          "description" : "We caught up with five-time World Champion Viswanathan Anand ahead of the 2026 World Chess Championship match between reigning World Champion Gukesh Dommaraju and challenger GM Javokhir Sindarov. With Sindarov coming off a spectacular Candidates v...",
@@ -74,36 +610,20 @@ news_feed (
          "title" : "Vishy Anand's Gukesh-Sindarov World Championship Predictions"
       },
       {
-         "description" : "After Magnus Carlsen, the strongest player in the world, once again took liberties in his match against Vladislav Artemiev - this time playing the blitz games and the fast classic game, but skipping the rapid games - one has to conclude that the \"pilot\" for the Total Chess World Championship has crashed. A commentary. | Photos: Michal Walusza / Total Chess",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/total-mess-in-budapest",
-         "pubDate" : "Sun, 22 Nov 2026 19:50:00",
-         "title" : "Total mess in Budapest"
+         "description" : "Will India's GM Gukesh Dommaraju be the first repeat world champion since GM Magnus Carlsen abdicated the throne in 2023? Or will Uzbekistan's GM Javokhir Sindarov pick up where his torrid 2026 FIDE Candidates performance left off to become the 19th unified champion? After seven months of speculation, the Salesforce FIDE World Championship finally begins Tuesday, Nov. 24 in Geneva, Switzerland. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> Gukesh became world champion at just 19 years of age, but Sindarov - who turns 21 on the day of the match's 12th game - is not much older. Despite being of the",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/2026-salesforce-fide-world-championship-preview",
+         "pubDate" : "Mon, 23 Nov 2026 00:00:00",
+         "title" : "2026 Salesforce FIDE World Championship Preview"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136079292.cms\" />Ahead of Game 1 of the 2026 World Chess Championship on November 24 at the Fondation Martin Bodmer in Cologny, Geneva, defending champion Dommaraju Gukesh and challenger Javokhir Sindarov shared their thoughts on preparation, expectations, and more. Here is what both the players said during the opening press conference on Sunday.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-press-conference-who-said-what-before-world-chess-championship-2026/articleshow/136079292.cms",
-         "pubDate" : "Sun, 22 Nov 2026 17:00:17",
-         "title" : "Gukesh vs Sindarov press conference: Who said what before World Championship"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136076798.cms\" />Ahead of the 2026 World Chess Championship against Javokhir Sindarov in Geneva, defending champion Gukesh stated he is there to win the title afresh rather than protect it. While valuing his 2024 experience and enjoyable training camps, he noted past achievements erase at Game 1, emphasizing mental balance, outdoor sports, and expressing himself against a consistent challenger.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-am-not-here-to-defend-anything-gukesh-warns-javokhir-sindarov-ahead-of-world-chess-championship/articleshow/136076798.cms",
-         "pubDate" : "Sun, 22 Nov 2026 16:20:30",
-         "title" : "'I am not here to defend anything': Gukesh warns Sindarov ahead of World C'ship"
-      },
-      {
-         "description" : "Gukesh Dommaraju faces Javokhir Sindarov in the 2026 Salesforce FIDE World Championship in Geneva. The first move will be played on Tuesday, 24 November, at 15:00 CET. Today, the players will meet the press at 15:30, followed by the opening ceremony at 17:00 CET. | Live coverage today: Press conference: 15:30 CET, 9:30 EST | Opening ceremony: 17:00 CET, 11:00 EST | Images: FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/live-the-world-championship-kicks-off-press-conference-and-opening-ceremony-today",
-         "pubDate" : "Sun, 22 Nov 2026 15:00:00",
-         "title" : "LIVE: The World Championship kicks off - press conference and opening ceremony today"
+         "description" : "16-year-old IM Tanitoluwa \"Tani\" Adewumi earned his second GM norm last week at the 2026 Fall 6-Day Norm Invitational hosted by NYC Chess Norms. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> With an undefeated 7/9 score, Adewumi tied for first with Polish GM Pawel Teclaf in the GM Norm tournament. In the IM Norm tournament, Sri Lankan IM IM Susal De Silva and Egyptian IM Kevin George tied for first, also with 7/9 scores. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> IMs Susal de Silva (top) and Kevin George tied for first in the IM norm tournament. (Photos c",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/tani-adewumi-earns-2nd-gm-norm",
+         "pubDate" : "Mon, 23 Nov 2026 00:00:00",
+         "title" : "Tani Adewumi Earns 2nd GM Norm"
       },
       {
          "description" : "GM Anna Muzychuk won the blitz portion of the WR Women&#39;s Chess Tour - Grand Final 2026 after defeating GM Kateryna Lagno 2.5-1.5 in the Final. Muzychuk leads the event, but there is a full rapid knockout tournament to go. The second and final day...",
@@ -122,52 +642,12 @@ news_feed (
          "title" : "Sindarov Gets White As Gukesh Vows To Win World Championship 'All Over Again'"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136066703.cms\" />Two years on, 20-year-old Gukesh faces a very different challenge. Having gone from being a young challenger taking on a vastly more experienced opponent to a reigning champion defending his crown, he must now contend with a rival his own age - Uzbekistan's Javokhir Sindarov - in the 2026 World Chess Championship final in Geneva, Switzerland, from Tuesday onwards.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-has-the-crown-sindarov-has-the-momentum-a-clash-of-two-journeys/articleshow/136066703.cms",
-         "pubDate" : "Sun, 22 Nov 2026 03:39:33",
-         "title" : "Gukesh has the crown, Sindarov has the momentum: A clash of two journeys"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136066504.cms\" />Alireza Firouzja secured the Total Chess Pilot final title after a demanding two weeks of competition. He faced Anish Giri in the decisive match, where a draw was sufficient for victory. Magnus Carlsen experienced an inconsistent tournament, ultimately finishing in 17th place after a forfeited game. R Praggnanandhaa and Arjun Erigaisi represented India, with Pragg finishing 21st and Arjun 10th.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/alireza-firouzja-crowned-budapest-champion-but-magnus-carlsen-steals-the-show/articleshow/136066504.cms",
-         "pubDate" : "Sun, 22 Nov 2026 03:17:00",
-         "title" : "Alireza Firouzja crowned Budapest champion, but Magnus Carlsen steals the show"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136066271.cms\" />Grandmaster Peter Leko's dramatic clash against Vladimir Kramnik in 2004 was the last World Chess Championship hosted in Switzerland. During an exclusive interaction with TimesofIndia.com, the Hungarian chess veteran reflects on the psychological pressure, preparation challenges and dramatic final game of that encounter, while drawing parallels with the upcoming Gukesh-Sindarov title clash in Geneva.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/the-year-facebook-was-born-switzerland-hosted-its-last-world-chess-championship-gukesh-vs-sindarov-next/articleshow/136066271.cms",
-         "pubDate" : "Sun, 22 Nov 2026 03:12:50",
-         "title" : "Facebook, Kramnik-Leko and a 22-year wait: Switzerland prepares for Gukesh-Sindarov clash"
-      },
-      {
-         "description" : "MyInvestor Casablanca and Oromana Cen Solutions are the only teams to have won both their matches after two rounds of the Spanish Team Championship in Marbella. Casablanca lead the standings on tiebreaks following a convincing 5-1 victory over Silla Bosch Serinsys, while Oromana edged out Jaime Casas de Monz&oacute;n. The eight-team competition features a strong international field, including Nihal Sarin, Parham Maghsoodloo (pictured), Nodirbek Yakubboev and Alexei Shirov. | Photo: Spanish Chess Federation",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/spanish-team-ch-2026-r2",
-         "pubDate" : "Sun, 22 Nov 2026 02:35:00",
-         "title" : "Casablanca and Oromana take early lead at Spanish Team Championship"
-      },
-      {
          "description" : "GM Hikaru Nakamura&#39;s dynasty of dominance has been extended after he won his 75th career Bullet Brawl title on Saturday. With a score of 183, Nakamura was the convincing winner of $400 first prize. GM Arjun Erigaisi, who was Nakamura&#39;s most dange...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-21-2026",
          "pubDate" : "Sat, 21 Nov 2026 21:10:00",
          "title" : "Indomitable Nakamura Captures 75th Bullet Brawl Title"
-      },
-      {
-         "description" : "Alireza Firouzja won the Total Chess Pilot in Budapest on Friday, defeating Anish Giri in Armageddon after the finalists had exchanged set victories. Fabiano Caruana secured third place with a straight-sets win over Maxime Vachier-Lagrave, while Hans Niemann finished fifth. Meanwhile, Magnus Carlsen forfeited a game for the fourth consecutive day before claiming seventeenth place. His decisions continued to draw criticism as the experimental tournament came to an end. | Photo: Michal Walusza / Total Chess",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/total-chess-budapest-2026-ko-4",
-         "pubDate" : "Sat, 21 Nov 2026 18:40:00",
-         "title" : "Firouzja beats Giri in Armageddon to claim Total Chess Pilot title"
       },
       {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
@@ -186,22 +666,6 @@ news_feed (
          "title" : "FIDE Calls Carlsen's Forfeits 'Unacceptable,' Refers His Conduct To Ethics Commission"
       },
       {
-         "description" : "In a few days, Javokhir Sindarov will face Gukesh in Geneva for the World Championship title. Sindarov is currently fourth in the world rankings, but by the numbers, he is already the best player in the world. Over the twelve months leading up to the World Championship match, Sindarov has achieved an average performance rating of 2812 - higher than any other player. Over the past year, Sindarov has gained 61 Elo points, while Gukesh has lost 53. No wonder Sindarov is favourite in the World Championship match. | Photo: Nils Rohde",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/javokhir-sindarov-the-next-world-champion",
-         "pubDate" : "Sat, 21 Nov 2026 08:58:32",
-         "title" : "Javokhir Sindarov - the next World Champion?"
-      },
-      {
-         "description" : "Jochen Schwarz is a club player from Bremen who enjoys playing the English Opening (1.c4), historically also known as the \"Bremen Opening\". He has taken a look at the most important video courses in the ChessBase range and put together an overview. Some courses present a repertoire for White based on the English Opening, while others offer a repertoire for Black against it. There are also 60-minute courses devoted to specific variations.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/review-the-english-opening-an-overview",
-         "pubDate" : "Sat, 21 Nov 2026 07:00:00",
-         "title" : "Review: The English Opening - An overview"
-      },
-      {
          "description" : "We&#39;re excited to announce the open Beta of Classic, our new online platform featuring some of the world&#39;s most traditional and beloved games. You can now play and learn 10 games, including sudoku, mahjong, Go, solitaire, checkers, and more, all in...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -210,36 +674,12 @@ news_feed (
          "title" : "New Classic Games App In Beta, Play And Learn 10 Incredible Games!"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136042799.cms\" />\"When it's about this tournament I'll say that my entry was unfortunate,\" he said, as quoted by ChessBase.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/more-stress-than-fun-magnus-carlsen-says-his-entry-at-total-chess-pilot-was-unfortunate/articleshow/136042799.cms",
-         "pubDate" : "Sat, 21 Nov 2026 02:06:01",
-         "title" : "'More stress than fun': Carlsen says his entry at Total Chess Pilot was 'unfortunate'"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136042815.cms\" />The World Championship match between D Gukesh and Javokhir Sindarov begins in Geneva on Tuesday. Uzbekistan, known for its team-oriented approach, has excelled in recent chess Olympiads. Gukesh is mentored by legendary player V Anand, while Sindarov is supported by Nodirbek Abdusattorov. Despite having fewer Grandmasters, Uzbeks have shown strong teamwork compared to Gukesh's individual brilliance. This encounter is highly anticipated due to the ongoing rivalry between both countries.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-sindarov-clash-puts-india-uzbek-chess-rivalry-in-focus/articleshow/136042815.cms",
-         "pubDate" : "Sat, 21 Nov 2026 02:01:35",
-         "title" : "Gukesh-Sindarov clash puts India-Uzbek chess rivalry in focus"
-      },
-      {
          "description" : "French GM Alireza Firouzja won the Total Chess Pilot 2026 on Friday, Nov. 20 in Budapest after outlasting Dutch GM Anish Giri in Armageddon. Firouzja earned $80,000 for the victory while Giri went home with $50,000. GM Fabiano Caruana won $45,000 for winning the consolation match for third place over French GM Maxime Vachier Lagrave. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A victorious Firouzja! (All photos courtesy Total Chess/Michal Walusza)<br> <br> <br> <br> As explained in our earlier report, the four Group Stage winners progressed to the Knockout 1 bracket to compete for first place, but the four second place finishers competed for fifth ",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
          "link" : "https://new.uschess.org/news/firouzja-wins-total-chess-pilot-caruana-third",
          "pubDate" : "Sat, 21 Nov 2026 00:00:00",
          "title" : "Firouzja Wins Total Chess Pilot, Caruana Third"
-      },
-      {
-         "description" : "The official website of the Salesforce FIDE World Championship now includes an interactive \"Chess by the Numbers\" section, using more than a decade of FIDE data to explore trends across the game. Powered by Salesforce technology, the feature covers player ratings, national federations, participation, women in chess, tournament activity and historical rankings. It also includes head-to-head statistics for Gukesh Dommaraju and Javokhir Sindarov ahead of their World Championship match. | Image: FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chess-by-the-numbers-salesforce",
-         "pubDate" : "Fri, 20 Nov 2026 21:00:00",
-         "title" : "Chess by the Numbers: Explore a decade of FIDE Data, powered by Salesforce Agentforce"
       },
       {
          "description" : " The Total Chess Pilot tournament took place in Budapest Tue 10th Nov to Sat 21st Nov 2026. Three stages. A preliminary blitz, group stages and then a final knockout stage. Games took place across a multiplicity of time controls and weighted results. (Blitz: 3 min + 2 sec per move, starting from move 1 Rapid: 15 min + 10 sec per move, starting from move 1 Fast Classic: 45 min + 30 sec per move, starting from move 1) Alireza Firouzja came from losing on day one to defeat Anish Giri in the final. The event was created by Norwegian organisers to meet what they perceived were Magnus Carlsen's suggestions for the future of chess and then the whole thing was endorsed by the international chess fed",
@@ -256,30 +696,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-lazavik-andreikin",
          "pubDate" : "Fri, 20 Nov 2026 16:15:00",
          "title" : "Lazavik Cruises Into Speed Chess Quarterfinals With 12-8 Win Over Andreikin"
-      },
-      {
-         "description" : " When does it start? Who's tipped to win? And why isn't Magnus Carlsen playing? We (mostly) have the answers <ul><li> <a href=\"https://www.theguardian.com/sport/2026/nov/20/greatest-chess-games-world-championship-history\">Play through 22 famous world championship games</a> </li></ul> India's <a href=\"https://www.theguardian.com/sport/gukesh-dommaraju\">Gukesh Dommaraju</a> is making his first defense of the world chess championship against fast-rising Uzbek star <a href=\"https://www.theguardian.com/sport/javokhir-sindarov\">Javokhir Sindarov</a> over the next three weeks in the affluent Geneva suburb of Cologny. Both players are 20 years old, making it the youngest matchup in <a href=\"https://",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/2026/nov/20/world-chess-championship-2026-gukesh-sindarov-schedule-format-prize-money-explainer",
-         "pubDate" : "Fri, 20 Nov 2026 15:00:32",
-         "title" : "World Chess Championship 2026: Gukesh Dommaraju v Javokhir Sindarov match questions, answered"
-      },
-      {
-         "description" : " As Gukesh Dommaraju and Javokhir Sindarov meet across the board in Geneva, revisit 22 classic games from the world chess championship's 140-year history <ul><li> <a href=\"https://www.theguardian.com/sport/2026/nov/20/world-chess-championship-2026-gukesh-sindarov-schedule-format-prize-money-explainer\">Read our World Chess Championship watch guide</a> </li></ul> The newest chapter in the 140-year history of the world <a href=\"https://www.theguardian.com/sport/chess\">chess</a> championship <a href=\"https://www.theguardian.com/sport/2026/nov/20/world-chess-championship-2026-gukesh-sindarov-schedule-format-prize-money-explainer\">will be written over the next three weeks</a> in Geneva, where Guke",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/2026/nov/20/greatest-chess-games-world-championship-history",
-         "pubDate" : "Fri, 20 Nov 2026 13:57:31",
-         "title" : "From Bobby Fischer to Magnus Carlsen: 22 of the most famous world chess championship games"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136025362.cms\" />Magnus Carlsen's decision to forfeit two Rapid games against Vladislav Artemiev has divided the chess world. While Artemiev expresses some understanding, Ian Nepomniachtchi calls for expulsion, and Fabiano Caruana criticises the move. Anish Giri also distances himself from the approach, while Viswanathan Anand highlights loopholes in the Total Chess rules and calls for stricter regulations.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/magnus-carlsens-forfeit-controversy-viswanathan-anand-anish-giri-and-other-top-grandmasters-react/articleshow/136025362.cms",
-         "pubDate" : "Fri, 20 Nov 2026 13:55:58",
-         "title" : "Carlsen's forfeit controversy: Anand, Giri and other top Grandmasters react"
       },
       {
          "description" : "GM Alireza Firouzja came back from behind to win the Total Chess World Championship on its 10th and final day. He came into Friday down a set against&#38;nbsp;GM Anish Giri, but won the second set 13-8. He went on to win the tournament and $80,000 in ...",
@@ -314,92 +730,12 @@ news_feed (
          "title" : "European Women's Chess Championship 2027 - Official invitation"
       },
       {
-         "description" : " The Norwegian had to compete for 17th place and defaulted both classical games rather than risk a draw or loss over-the-board Magnus Carlsen was fighting to save his elite status as the world No 1 chess player and his 2800+ rating after the Norwegian, 35, suffered a dramatic form collapse at the Total World Championship Pilot in Budapest. A run of 10 games without a win, including a <a href=\"https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-group-stage-c/round-5/frgTPEfx/42oACrDx\">loss to Armenia's Haik Martirosyan</a>, meant Carlsen, who was expected to qualify for the final four, instead met Kazakhstan's Bibisara Assaubayeva in a semi-final for 17th‑20th place",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/2026/nov/20/chess-magnus-carlsen-winless-world-no1-spot-2800-rating",
-         "pubDate" : "Fri, 20 Nov 2026 08:00:27",
-         "title" : "Chess: Carlsen's winless sequence at Budapest risked loss of world No 1 spot and 2800 rating"
-      },
-      {
-         "description" : "&#34;I will give my all and try to bring the crown to Uzbekistan,&#34; says 20-year-old World Championship Challenger Javokhir Sindarov in Chess.com&#39;s documentary, which will be released on November 20, days before the 2026 Salesforce FIDE World Champions...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sindarov-documentary-salesforce-2026-fide-world-championship",
-         "pubDate" : "Fri, 20 Nov 2026 08:00:00",
-         "title" : "Chess.com Releases Behind-The-Scenes Documentary Of Sindarov (Part 1)"
-      },
-      {
-         "description" : "Anish Giri won the opening set of the Total Chess Pilot final against Alireza Firouzja in Budapest, while Fabiano Caruana did likewise against Maxime Vachier-Lagrave in the match for third place - both sets finished 11-9. Meanwhile, Magnus Carlsen sparked further controversy by forfeiting both rapid games against Vladislav Artemiev before returning to win the fast classic encounter. | Photo: Michal Walusza / Total Chess",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/total-chess-budapest-2026-ko-3",
-         "pubDate" : "Fri, 20 Nov 2026 07:10:00",
-         "title" : "Total Chess: Giri takes early lead over Firouzja, Carlsen forfeits rapid games"
-      },
-      {
-         "description" : "A six-part documentary series titled Candidates: India&#39;s Chess Story will be releasing on YouTube, with the first episode airing on November 22. Viewership is free. The series follows the five Indian players at the 2024 Candidates Tournaments&#38;mdas...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/candidates-indias-chess-story-documentary",
-         "pubDate" : "Fri, 20 Nov 2026 05:47:05",
-         "title" : "Docuseries Featuring Gukesh, Other Top Indian GMs Begins November 22"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136013677.cms\" />Magnus Carlsen forfeited two games against Vladislav Artemiev, needing to secure a must-win Fast Classic. After falling behind 3-9, Carlsen made a remarkable comeback with an 11-9 victory. This win ensured his Elo rating remained above 2,800, preserving his status as world number one. Meanwhile, Anish Giri defeated Alireza Firouzja in their match for the title on the opening day.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/magnus-carlsens-high-stakes-gamble-pays-off-forfeits-two-games-fights-back-to-save-2800-elo-and-no-1-ranking/articleshow/136013677.cms",
-         "pubDate" : "Fri, 20 Nov 2026 04:53:27",
-         "title" : "Carlsen's gamble pays off: Forfeits games, fights back to save 2800 Elo &amp; No.1 ranking"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136012026.cms\" />Gukesh Dommaraju is gearing up to defend his World Chess Championship title against Javokhir Sindarov in Geneva. Legendary player Viswanathan Anand has encouraged Gukesh to stay calm and focus, suggesting that stress serves no purpose. Both competitors are backed by chess icons, with Anand mentoring Gukesh and Rustam Kazimdzhanov guiding Sindarov.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/no-amount-of-worrying-is-going-to-fix-some-things-anand-tells-gukesh-to-relax-ahead-of-world-championship-match/articleshow/136012026.cms",
-         "pubDate" : "Fri, 20 Nov 2026 03:49:17",
-         "title" : "Anand tells Gukesh to relax ahead of World C'ship: 'Worrying won't fix some things'"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136010200.cms\" />In Budapest, Magnus Carlsen, alongside Abhimanyu Mishra and Richard Rapport, chose to forfeit their Fast Classic matches. This tactical move avoided potential risks while allowing them to secure points from earlier rounds. While the strategy may invite ethical discussions, it fits well within the tournament's structure. The organisers are set to gather player insights to refine future events based on this initial experience.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/forfeitures-could-be-a-lesson-for-total-chess-organisers/articleshow/136010200.cms",
-         "pubDate" : "Fri, 20 Nov 2026 02:10:48",
-         "title" : "Forfeitures could be a lesson for Total Chess organisers"
-      },
-      {
          "description" : "<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> US Chess will be closed Thursday, Nov. 26 and Friday, Nov. 27 in celebration of Thanksgiving. Offices will reopen at 8 a.m. CST on Monday, Nov. 30. All Tournament Life Announcements (TLAs) and email blasts are reviewed by a US Chess employee before the item is posted or released. It normally takes us up to one business day before reviewing. So, please keep our holiday hours in mind as you post these items. We recommend submitting anything by noon CST on Wednesday, Nov. 25, to ensure it is processed promptly. Additionally, the US Chess website will be undergoing some scheduled maintenance next Tuesday, Nov. 24, starting at ",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
          "link" : "https://new.uschess.org/news/us-chess-offices-closed-nov-26-and-27-thanksgiving",
          "pubDate" : "Fri, 20 Nov 2026 00:00:00",
          "title" : "US Chess Offices Closed Nov. 26 and 27 for Thanksgiving"
-      },
-      {
-         "description" : "The US Chess website will be undergoing some scheduled maintenance next Tuesday, Nov. 24, starting at approximately 5:00 a.m. CST. The entire website will be offline for these updates. It is projected to be completed before 12:00 p.m. noon the same day. We apologize for any inconvenience.",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/scheduled-website-outage-tuesday-nov-24",
-         "pubDate" : "Fri, 20 Nov 2026 00:00:00",
-         "title" : "Scheduled Website Outage Tuesday, Nov. 24"
-      },
-      {
-         "description" : "On 24 November, the first game of the eagerly anticipated World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov will be played in Geneva. Never before have two such young players competed for the title. In this article, we introduce the defending champion and offer insights into his career to date. | Photos: ChessBase India, Amruta Mokal / Michal Walusza / Eng Chin An (cover photo) / Tushar Damor /Frederic Friedel",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/the-difficult-road-to-defending-his-title-gukesh-dommaraju",
-         "pubDate" : "Thu, 19 Nov 2026 20:00:00",
-         "title" : "The difficult road to defending his title: Gukesh Dommaraju"
-      },
-      {
-         "description" : "GM Anish Giri leads the Final against GM Alireza Firouzja after winning the first set 11-9 in the Total Chess World Championship on Thursday. The fast classic game was critical, and he managed to defend a lost (but tricky) position to maintain his...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-9",
-         "pubDate" : "Thu, 19 Nov 2026 13:14:00",
-         "title" : "Giri Leads Firouzja In Final After Heroic Defense, Carlsen Stays Above 2800"
       },
       {
          "description" : "Congratulations to GM Keith Arkell, who won the silver medal in the Open 65 and Over section at the FIDE World Senior Chess Championships in Vrnjačka Banja, Serbia.&#160;Keith scored an...",
@@ -434,158 +770,6 @@ news_feed (
          "title" : "Call of Interest for ECU Arbiters 2027"
       },
       {
-         "description" : "Alireza Firouzja and Anish Giri will face each other in the final of the Total Chess Pilot in Budapest. Giri defeated Maxime Vachier-Lagrave in straight sets, while Firouzja needed an Armageddon decider to overcome Fabiano Caruana. Meanwhile, Magnus Carlsen once again forfeited his final fast classic game, with Richard Rapport and Abhimanyu Mishra following suit. The decisions have prompted further discussion about the tournament's format and demanding schedule. | Photo: Michal Walusza / Total Chess",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/total-chess-budapest-2026-ko-2",
-         "pubDate" : "Thu, 19 Nov 2026 07:10:00",
-         "title" : "Total Chess: Giri and Firouzja to battle for tournament title"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135977270.cms\" />The recent decision by World No. 1 Magnus Carlsen to forfeit his Fast Classic games has sparked a debate on tournament rules and fair play. In light of this, fellow competitors Abhimanyu Mishra and Richard Rapport opted out of their final matches. Mishra mentioned fatigue and concerns about impact on his ratings, while Rapport skipped his concluding game following a previous loss.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/magnus-carlsens-controversial-forfeits-spark-domino-effect-two-more-gms-skip-games-at-total-chess-pilot/articleshow/135977270.cms",
-         "pubDate" : "Thu, 19 Nov 2026 04:23:08",
-         "title" : "Carlsen's forfeits spark domino effect! Two more GMs skip games at Total Chess Pilot"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135974981.cms\" />Magnus Carlsen was already out of the title race and was playing for a 17th-place finish. On Tuesday, he built an 11-point lead by winning three of the four blitz games and two rapid games against Bibisara. He took the same decision on Wednesday after collecting 10 points from the four blitz and two rapid games.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/meaningless-game-magnus-carlsen-sparks-controversy-forfeits-games-against-bibisara-assaubayeva-on-back-to-back-days/articleshow/135974981.cms",
-         "pubDate" : "Thu, 19 Nov 2026 01:42:29",
-         "title" : "Magnus Carlsen sparks controversy, forfeits games against Bibisara on back-to-back days"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135974914.cms\" />Set against Cologny's literary history, where Frankenstein and The Vampyre were conceived, the 2026 World Chess Championship pits reigning champion D Gukesh against Uzbekistan's Javokhir Sindarov. Former challenger Peter Leko believes Gukesh must distance himself from expectations, as Sindarov now carries the favourite's burden. He also welcomes the return of the demanding 14-game championship format.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/in-the-land-of-frankenstein-gukesh-asked-to-distance-himself-from-what-people-are-saying-ahead-of-world-chess-championship/articleshow/135974914.cms",
-         "pubDate" : "Thu, 19 Nov 2026 01:31:43",
-         "title" : "Gukesh asked to distance himself from 'what people are saying' ahead of World Championship"
-      },
-      {
-         "description" : "GMs Alireza Firouzja and Anish Giri won their matches to advance to the Knockout 1 Final in the Total Chess World Championship Tour Pilot 2026. GM Fabiano Caruana won the second set against Firouzja (including a fast classical win), but the French...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-8",
-         "pubDate" : "Wed, 18 Nov 2026 13:01:00",
-         "title" : "Giri, Firouzja Advance To Final Match"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135962745.cms\" />India won silver in the men's section of the Asian Nations Chess Cup 2026 despite competing with just four players and no coach or reserve player. Nihal Sarin, Pranav Venkatesh, Pranesh M and Aravindh Chithambaram finished with 15 points. Russia won gold, while India defeated Syria 4-0. India's women's team finished seventh, with Shubhi Gupta winning individual bronze.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/india-win-mens-silver-at-asian-nations-chess-cup-aravindh-chithambaram-claims-gold-pranesh-and-pranav-also-take-board-medals/articleshow/135962745.cms",
-         "pubDate" : "Wed, 18 Nov 2026 12:37:21",
-         "title" : "India win men's silver at Asian Nations Cup; Aravindh claims individual gold"
-      },
-      {
-         "description" : "GM Jose Martinez and the world&#39;s youngest GM, Faustino Oro, led the 9z Globant Chess Club to victory in the Chess Club Showdown on November 18. The 72-28 final score marked the team&#39;s third straight victory. 9z Globant has now won every showdown s...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/9z-wins-3rd-straight-chess-club-showdown",
-         "pubDate" : "Wed, 18 Nov 2026 12:34:00",
-         "title" : "Martinez, Oro Lead 9z Globant to 3rd Straight Chess Club Showdown Win"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135959819.cms\" />Magnus Carlsen sparked controversy after forfeiting his Fast Classic game against Bibisara Assaubayeva in Budapest, arguing that the match was \"totally useless\" after he had secured the day's overall result. Indian Grandmaster Srinath Narayanan criticised his conduct, saying, \"Dignity and courtesy took a fall long before the rating,\" while FIDE official Emil Sutovsky also questioned his sportsmanship.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/dignity-and-courtesy-took-a-fall-india-gm-srinath-narayanan-criticises-magnus-carlsen-over-controversial-forfeit/articleshow/135959819.cms",
-         "pubDate" : "Wed, 18 Nov 2026 11:29:56",
-         "title" : "'Dignity and courtesy took a fall': India's Srinath criticises Carlsen over forfeit"
-      },
-      {
-         "description" : "These glasses might not improve your calculation, but they&#39;ll definitely help your vision. The Zenni and Chess.com collab just dropped with an exclusive chess-inspired collection of glasses to show your passion for the game in style. Coming in two...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-chesscom-glasses-by-zenni",
-         "pubDate" : "Wed, 18 Nov 2026 08:00:00",
-         "title" : "Save Up To 25% And Improve Your Vision With Zenni's New Chess-Themed Glasses"
-      },
-      {
-         "description" : "Alireza Firouzja and Anish Giri (pictured) won the opening sets of their semifinal matches at the Total Chess Pilot in Budapest, defeating Fabiano Caruana and Maxime Vachier-Lagrave respectively. The first day of knockout action also brought controversy, as Magnus Carlsen declined to play the final fast classic game against Bibisara Assaubayeva, having already secured the set victory. The Norwegian's decision prompted criticism, given the game's implications for his classical rating. | Photo: Michal Walusza / Total Chess",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/total-chess-budapest-2026-ko-1",
-         "pubDate" : "Wed, 18 Nov 2026 07:50:00",
-         "title" : "Total Chess: Firouzja and Giri win opening sets, Carlsen sparks controversy"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135951761.cms\" />Magnus Carlsen has sparked controversy after refusing to play his final Fast Classical game against Bibisara Assaubayeva, despite being required to appear. Having already secured victory, he avoided risking valuable rating points. While organisers and arbiters maintained that no rules were broken, it raised multiple questions, exposing gaps in tournament regulations ahead of the Total Chess World Championship Tour's 2027 launch.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/magnus-carlsen-didnt-show-up-for-fast-classical-chess-who-is-at-fault/articleshow/135951761.cms",
-         "pubDate" : "Wed, 18 Nov 2026 06:22:20",
-         "title" : "World No. 1 Magnus Carlsen didn't show up for fast classical chess: Who is at fault?"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/135950882.cms\" />Abhimanyu Mishra, who became the youngest Grandmaster at 12, has matured significantly since then. He acknowledges changes in his approach to chess, especially regarding his opening strategies. Mishra now explores various openings, which has enhanced his understanding of the game significantly. He expresses a preference for becoming a world champion rather than just the world No. 1.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gm-abhimanyu-mishra-would-prefer-being-world-champion-to-world-no-1-tag/articleshow/135950882.cms",
-         "pubDate" : "Wed, 18 Nov 2026 05:45:03",
-         "title" : "Total Chess: GM Abhimanyu Mishra would prefer being world champion to world No. 1 tag"
-      },
-      {
-         "description" : "GM Pranav Venkatesh has signed with Revenant XSpark as its first chess player, becoming the latest Indian grandmaster to join an esports organization. The contract comes shortly after the 20-year-old was crowned world junior blitz champion, and h...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/pranav-venkatesh-signs-revenant-xspark",
-         "pubDate" : "Wed, 18 Nov 2026 05:21:14",
-         "title" : "Pranav Venkatesh Signs With Revenant XSpark As Indian Esports Teams Add Chess Stars"
-      },
-      {
-         "description" : "Editor's note: Pending any official photos of the awards ceremony, this article is light on pictures. Any accompanying persons who took photos of podium finishers is invited to email photos to Click here to show email address in order to enrich this article. Some photos from of players during games are available on FENEMAC's Facebook page. Additionally, any spelling or other errors can be emailed to me at the same address. Update Nov. 19, 2026: I've seen been made aware that there were additional prizes for girls' blitz and rapid tournaments. Unfortunately, until the organizers add results to this page, all I have to go on are the Chess-Results standings linked below, which do not demarcate ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/usa-players-win-17-gold-medals-north-american-youth-chess-championship-2026",
-         "pubDate" : "Wed, 18 Nov 2026 00:00:00",
-         "title" : "USA Players Win 17 Gold Medals at North American Youth Chess Championship 2026"
-      },
-      {
-         "description" : "The MUIR tournament rating server began experiencing technical issues earlier this afternoon. As a result, accessing rating reports might take some users longer than usual, if they load at all. Our Development team is actively working to resolve the issue as quickly as possible. Thank you for your patience and understanding.",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/muir-rating-server-experiencing-issues",
-         "pubDate" : "Wed, 18 Nov 2026 00:00:00",
-         "title" : "MUIR Rating Server Experiencing Issues"
-      },
-      {
-         "description" : "GM Alireza Firouzja started with a 4-0 blitz victory against GM Fabiano Caruana, lost that lead in a single rapid game, but ultimately won the day 12-8 as the grueling Semifinals of the Total Chess World Championship Tour Pilot 2026 began. The oth...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-total-chess-world-championship-tour-pilot-day-7",
-         "pubDate" : "Tue, 17 Nov 2026 13:39:00",
-         "title" : "Firouzja, Giri Lead Total Chess Semifinals; Carlsen Forfeits Final Game"
-      },
-      {
-         "description" : "GM Amin Tabatabaei came from behind to win Titled Tuesday (TT) on tiebreaks on November 17, winning his last six games to finish with 9.5 points. GM Hikaru Nakamura was held to draws in two of his last three games and his own 9.5-point performance...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/tabatabaei-wins-titled-tuesday-november-17-2026",
-         "pubDate" : "Tue, 17 Nov 2026 13:30:00",
-         "title" : "Tabatabaei Win Streak Earns Second Titled Tuesday"
-      },
-      {
-         "description" : "One of the most anticipated moments in gaming history is coming&#38;mdash;and we don&#39;t want you to stress about losing your Chess.com streak. From November 19 to 23, we&#39;re freezing everyone&#39;s streak so you can disappear into GTA VI on launch weekend w...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/gta-vi-streak-freeze",
-         "pubDate" : "Tue, 17 Nov 2026 13:00:00",
-         "title" : "Streaks Are Freezing From November 19 To 23 So You Can Enjoy GTA VI's Launch Stress-Free"
-      },
-      {
-         "description" : "The University of Texas, Dallas (UTD) earned a return trip to the Collegiate Chess League Finals by earning a first-round bye and then defeating Texas Tech in the Semifinals. They will play the winner of the upcoming semifinal match between the Sa...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/ccl-quarterfinals-fall-2026",
-         "pubDate" : "Tue, 17 Nov 2026 12:05:00",
-         "title" : "UTD Advances To Defend CCL Title"
-      },
-      {
          "description" : "The UK Chess Challenge has announced a new five-year partnership with the J.M. Mouskos Foundation. From 2027, the competition will be known as the Mouskos UK Chess Challenge. The ECF...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -594,60 +778,12 @@ news_feed (
          "title" : "UK Chess Challenge and J.M. Mouskos Foundation announce five-year partnership"
       },
       {
-         "description" : "One of Chess.com&#39;s biggest annual traditions is coming back in 2027: Registration is now open for the 2027 Daily Chess Championship (DCC). The Daily Chess Championship is one of the biggest tournaments in the world, and you can be a part of it! Re...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/daily-chess-championship-2027",
-         "pubDate" : "Tue, 17 Nov 2026 08:00:00",
-         "title" : "Register Today For The 2027 Daily Chess Championship"
-      },
-      {
-         "description" : "You can now help your favorite esports organization fight for the top spot in our new monthly event, the Chess Club Showdown. Play alongside your chess heroes, outscore other clubs, and bring home the title. With a $15,000 monthly prize fund up fo...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-chess-club-showdown-2026",
-         "pubDate" : "Tue, 17 Nov 2026 07:30:00",
-         "title" : "How To Play With Carlsen, Caruana, And Your Favorite Stars In The Chess Club Shodown"
-      },
-      {
-         "description" : "World Champion Gukesh Dommaraju says he has struggled to handle the pressure and expectations of the world title, and is finding ways to deal with the criticism ahead of his match against GM Javokhir Sindarov. &#38;ldquo;I think clearly so far I&#39;ve n...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/gukesh-pressure-sindarov-world-championship",
-         "pubDate" : "Tue, 17 Nov 2026 07:23:14",
-         "title" : "Gukesh Opens Up About Pressure, Criticism Ahead Of Sindarov Match"
-      },
-      {
-         "description" : "GM Hikaru Nakamura of Team Falcons won the first Round of 16 match in the Speed Chess Championship XI with a 12-8 score against 15-year-old GM Yagiz Erdogmus. Erdogmus won the bullet segment, which is normally Nakamura&#39;s specialty, but it wasn&#39;t e...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nakamura-erdogmus",
-         "pubDate" : "Mon, 16 Nov 2026 14:01:00",
-         "title" : "Nakamura Beats Erdogmus En Route To London Live Finals"
-      },
-      {
-         "description" : "Three Disciplines, One CrownTotal Chess Tour puts its enigmatic slogan to the test for the first time at the Total Chess Pilot 2026 in Budapest, Hungary. The \"disciplines\" are the three disparate time controls - blitz, rapid, and the trending 45+30 \"fast classic\" - combined into a single event. The \"crown\" is an $80,000 prize for the last player standing after three stages of competition.A concept by Norway Chess, Total Chess aims to bring the best players in the world into competition to determine the FIDE World Combined Champion beginning with the 2027 season. To introduce the format ahead of the March 2027 tour debut, the Total Chess Pilot showcases the versatility promised by this innova",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/total-chess-pilot-caruana-makes-knockout-stage",
-         "pubDate" : "Mon, 16 Nov 2026 00:00:00",
-         "title" : "Total Chess Pilot: Caruana Makes Knockout Stage"
-      },
-      {
          "description" : "The English Chess Federation recognised the achievements and contributions of individuals, clubs and organisers across English chess at its Annual General Meeting on Saturday 14 November 2026. The ECF Awards...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
          "link" : "https://www.englishchess.org.uk/celebrating-the-ecf-awards-2026/",
          "pubDate" : "Sun, 15 Nov 2026 09:53:27",
          "title" : "Celebrating the ECF Awards 2026"
-      },
-      {
-         "description" : "Each year, the U.S. Chess Federation honors clubs that go above and beyond in promoting the game and serving their communities through the Chess Club of the Year Awards. For the first time, five categories of clubs can be nominated this year, up from three in previous years. These categories are Small, Medium, and Large Club, and the new categories of Extra-Large Club and College Club. The nomination period for the 2027 cycle opens Nov. 15, 2026 and closes April 1, 2027. The nomination form is available here. Award CategoriesExtra-Large Large Clubs have 200 or more members, Large Clubs have 100 to 199 members, Medium Clubs have 30 to 99 members, and Small Clubs have 3 to 29 members. Category",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/2027-us-chess-club-year-awards-nominations-open",
-         "pubDate" : "Sun, 15 Nov 2026 00:00:00",
-         "title" : "2027 US Chess Club of the Year Awards: Nominations Open"
       },
       {
          "description" : "The English Chess Federation is pleased to announce that Luis Fern&aacute;ndez Siles has won the ECF Book of the Year 2026 award for The Stories, Games, and Intrigues of Capablanca...",
@@ -682,84 +818,12 @@ news_feed (
          "title" : "European Youth Chess Champions 2026 crowned"
       },
       {
-         "description" : " The Norwegian world No 1 will be among 500 competitors in the 10-round contest of 15-minute games Magnus Carlsen makes a very rare appearance in an open tournament on 5-6 December when the Norwegian, who has topped the world rankings for 15 successive years, competes in the 10-round Super Rapid at the XTX Markets London Classic. The venue is the Novotel West at Hammersmith and the time limit is 15 minutes per player for the entire game, plus a 10 seconds increment for each move. In 2025, 267 players entered the Super Rapid. On Monday, when Carlsen's participation was announced, the entry doubled in just 12 hours and is now close to 400. The capacity is 500 and Alex Holowczak, the chief arbi",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/2026/nov/13/chess-carlsen-comes-to-town-with-tantalising-tests-for-london-classic-super-rapid",
-         "pubDate" : "Fri, 13 Nov 2026 08:00:15",
-         "title" : "Chess: Carlsen comes to town with tantalising tests for London Classic Super Rapid"
-      },
-      {
-         "description" : "The Coolest Ticket in TownEditor's note: this story first appeared in the November 2026 issue of Chess Life magazine. Consider becoming a US Chess member for more content like this - access to digital editions of both Chess Life and Chess Life Kids is a member benefit, and you can receive print editions of both magazines for a small add-on fee.Seth Dousman has been writing his own story and changing the face of chess in the ATL at the same time <br> <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> All photos by Kara Wise for US Chess.<br> <br> Walking into a chess club 20 years ago, you knew exactly what to expect: fluorescent lighting and a sterile atmosphere domin",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/inside-story-coolest-ticket-town",
-         "pubDate" : "Fri, 13 Nov 2026 00:00:00",
-         "title" : "Inside Story: The Coolest Ticket in Town"
-      },
-      {
-         "description" : "The 7th round of the European Youth Chess Championship 2026 was played today in Hersonissos, Crete, Greece, with only two rounds left to go! In the Girls U8 section, Melike Eliz Karahan (TUR, 1636) has perfect score of 7/7 points, a full point ahead of Elif Urgen (TUR), who follows with 6 points. Nikolas Bausys (LTU, 1857) also has the maximum 7/7 points in the Open U8 category, followed by Ronaldo Balog (ROU, 1698) and Harry Chan (ENG, 1720) on []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/two-rounds-to-go-at-the-european-youth-chess-championship-2026/",
-         "pubDate" : "Tue, 10 Nov 2026 21:31:55",
-         "title" : "Two rounds to go at the European Youth Chess Championship 2026"
-      },
-      {
          "description" : " The 89th Tata Steel Chess tournament takes place in Wijk aan Zee Fri 15th Jan to Sun 31st Jan 2027. Masters: Vincent Keymer, Arjun Erigaisi, Anish Giri, Rameshbabu Praggnanandhaa, Dommaraju Gukesh, Nodirbek Abdusattorov, Javokhir Sindarov, Hans Niemann, Vladimir Fedoseev, Jorden van Foreest, Aravindh Chithambaram, Matthias Bluebaum, Yagiz Kaan Erdogmus, Thai Dai Van Nguyen. Challengers: Velimir Ivic, Erwin l'Ami, Aydin Suleymanli, Marc'Andria Maurizzi, Andy Woodward, Vasyl Ivanchuk, Daniil Yuffa, Max Warmerdam, Faustino Oro, Bibisara Assaubayeva, Carissa Yip, Lu Miaoyi, Vedant Panesar, Eline Roebers. ",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
          "link" : "https://theweekinchess.com/chessnews/events/89th-tata-steel-2027",
          "pubDate" : "Tue, 10 Nov 2026 15:28:00",
          "title" : "89th Tata Steel 2027 - Games and Results"
-      },
-      {
-         "description" : "Five rounds have been played at the European Youth Chess Championship 2026, and today is the well-deserved free day for the players in Hersonissos, Crete, Greece. Heading into the tournament's only free day, most sections have sole leaders, who are closely followed by the runners-up. In a few sections, no player has a perfect score, and there is a tie for the lead as the event reaches its halfway mark. In the Girls U8 section, Melike Eliz Karahan (TUR, 1636) []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-youth-chess-championship-2026-is-halfway-through/",
-         "pubDate" : "Sun, 08 Nov 2026 10:34:17",
-         "title" : "European Youth Chess Championship 2026 is halfway through"
-      },
-      {
-         "description" : "One day I wake up, check chess news and see this headline: GothamChess Plays Chess With Ballon d'Or Winner Harry Kane, Michael Olise I've rarely been this jealous. From since I was 5 years old, I'm a huge Bayern fan. I proudly played for their Bundesliga Chess Team, and try to watch most matches. Harry []",
-         "iconLink" : "https://cypresschess.github.io/web/studer.png",
-         "iconName" : "Next Level<br>Chess",
-         "link" : "https://nextlevelchess.com/i-was-jealous-of-gothamchess-then-i-asked-one-question/",
-         "pubDate" : "Sat, 07 Nov 2026 14:00:00",
-         "title" : "I was jealous of GothamChess. Then I asked one question"
-      },
-      {
-         "description" : " The Norwegian, 35, has set up a training camp in Spain to prepare for the Budapest Total Chess pilot November will be an important month for global chess, with the Total World Championship pilot, combining fast classical, rapid and blitz segments due in Budapest from 10-20 November. This will be followed by the Gukesh Dommaraju v Javokhir Sindarov Fide World Championship match in Geneva between 24 November and 12 December, featuring 14 games of classical chess �followed, if needed, by rapid and blitz tie-breaks. The traditional London Classic at the Novotel West in Hammersmith will also start on 24 November and will continue until 7 December. <a href=\"https://www.theguardian.com/sport/2026/",
-         "iconLink" : "https://cypresschess.github.io/web/guardian.png",
-         "iconName" : "The Guardian",
-         "link" : "https://www.theguardian.com/sport/2026/nov/06/chess-magnus-carlsen-returns-for-budapest-battle-before-sindarov-targets-classical-crown",
-         "pubDate" : "Fri, 06 Nov 2026 08:00:47",
-         "title" : "Chess: Magnus Carlsen returns for Budapest battle before Sindarov targets classical crown"
-      },
-      {
-         "description" : "Three rounds were played at the European Youth Chess Championship 2026 and only 68 players in the competition of nearly 1250 participants have reached the maximum score of 3/3 points across 12 categories. In the Girls U8 category, six players tie for the top scoring 3/3 points: Anastasia-Sofia Rusu (ROU, 1543), Anna Skrzat (POL), Kalina Pejin (SRB, 1612), Maryna Feseniuk (AUT, 1468), Elif Urgen (TUR) and Melike Eliz Karahan (TUR, 1636). The Open U8 event is led by five players []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-youth-chess-championship-2026-round-3-recap/",
-         "pubDate" : "Thu, 05 Nov 2026 20:57:40",
-         "title" : "European Youth Chess Championship 2026 - Round 3 recap"
-      },
-      {
-         "description" : "The 2026 European Youth Chess Championship kicked off today in Hersonissos, Crete, Greece! The Opening day commenced with the Technical meeting, which took place in one of the playing venues of the event this morning. The Head of Delegations representing delegations from 49 European federations, attended the meeting and were introduced to the rules by the Arbiters team led by the Chief Arbiter Mr. Marco Biagioli. The Opening ceremony of the event took place shortly before the start of []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-youth-chess-championship-2026-commenced-in-crete/",
-         "pubDate" : "Tue, 03 Nov 2026 21:08:18",
-         "title" : "European Youth Chess Championship 2026 commenced in Crete"
-      },
-      {
-         "description" : "The KazChess Masters Almaty 2026 takes place from 26 October to 3 November in Kazakhstan. The ten-player invitational tournament brings together five international grandmasters and five players from the host country. Among the best-known participants are Muhammad Muradli, Daniil Dubov and Denis Lazavik, who recently reached the Esports World Cup final. Another player to watch is 14-year-old Kazakh talent Mark Smirnov. | Live from approximately 6:15 AM ET / 3:45 PM IST / 11:15 AM CET | Pictured: Edgar Mamedov | Photo: Nils Rohde / ChessBase",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/kazchess-masters-almaty-2026-live",
-         "pubDate" : "Tue, 03 Nov 2026 09:00:00",
-         "title" : "KazChess Masters Almaty 2026 - Live!"
       }
    ]
 }
