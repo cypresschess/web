@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending champion Nodirbek Abdusattorov faces a field that includes Levon Aronian, Vasyl Ivanchuk and Nihal Sarin. The Challengers features a mix of experienced grandmasters and rising stars. Rounds kick off at 4 pm London time (5 pm CET) | Pictured: Gawain Maroroa Jones | Photo: London Chess Classic",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
+         "pubDate" : "Tue, 01 Dec 2026 16:50:00",
+         "title" : "London Chess Classic - Round 6 live"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov has a t...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
+         "pubDate" : "Tue, 01 Dec 2026 06:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 7"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136312039.cms\" />Apart from being a human elite-level player who felt the pressure of the situation that led to the oversight in a high-stakes match, there were other contributing factors.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -24,6 +40,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
          "pubDate" : "Tue, 01 Dec 2026 01:23:35",
          "title" : "Daniel King analyses Sindarov's second consecutive win in Geneva"
+      },
+      {
+         "description" : "<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> The overhead view from Fondation Martin Bodmer. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> The best way to protect a lead is to extend that lead. Coming off his first win of the 2026 Salesforce FIDE World Championship, GM Javokhir Sindarov elected to play an energetic, dangerous, and somewhat rare opening as Black against an unexpecting GM Gukesh Dommaraju. Sindarov played brilliantly, creating too many problems for Gukesh and winning again to extend his lead to 4-2 entering the second rest day. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Gukesh set",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-6-enter-dragon",
+         "pubDate" : "Tue, 01 Dec 2026 00:00:00",
+         "title" : "WCC Round 6: Enter the Dragon"
       },
       {
          "description" : "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed a remarkable exchange sacrifice on move 13, prompting comparisons with Garry Kasparov's attacking style. The 25-move victory leaves the defending champion with a difficult task ahead, with eight classical games remaining in the match. | Photo: FIDE / Y.E. Nisenbaum",
@@ -730,14 +754,6 @@ news_feed (
          "title" : "New Classic Games App In Beta, Play And Learn 10 Incredible Games!"
       },
       {
-         "description" : "French GM Alireza Firouzja won the Total Chess Pilot 2026 on Friday, Nov. 20 in Budapest after outlasting Dutch GM Anish Giri in Armageddon. Firouzja earned $80,000 for the victory while Giri went home with $50,000. GM Fabiano Caruana won $45,000 for winning the consolation match for third place over French GM Maxime Vachier Lagrave. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A victorious Firouzja! (All photos courtesy Total Chess/Michal Walusza)<br> <br> <br> <br> As explained in our earlier report, the four Group Stage winners progressed to the Knockout 1 bracket to compete for first place, but the four second place finishers competed for fifth ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/firouzja-wins-total-chess-pilot-caruana-third",
-         "pubDate" : "Sat, 21 Nov 2026 00:00:00",
-         "title" : "Firouzja Wins Total Chess Pilot, Caruana Third"
-      },
-      {
          "description" : " The Total Chess Pilot tournament took place in Budapest Tue 10th Nov to Sat 21st Nov 2026. Three stages. A preliminary blitz, group stages and then a final knockout stage. Games took place across a multiplicity of time controls and weighted results. (Blitz: 3 min + 2 sec per move, starting from move 1 Rapid: 15 min + 10 sec per move, starting from move 1 Fast Classic: 45 min + 30 sec per move, starting from move 1) Alireza Firouzja came from losing on day one to defeat Anish Giri in the final. The event was created by Norwegian organisers to meet what they perceived were Magnus Carlsen's suggestions for the future of chess and then the whole thing was endorsed by the international chess fed",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -752,14 +768,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-lazavik-andreikin",
          "pubDate" : "Fri, 20 Nov 2026 16:15:00",
          "title" : "Lazavik Cruises Into Speed Chess Quarterfinals With 12-8 Win Over Andreikin"
-      },
-      {
-         "description" : "GM Alireza Firouzja came back from behind to win the Total Chess World Championship on its 10th and final day. He came into Friday down a set against&#38;nbsp;GM Anish Giri, but won the second set 13-8. He went on to win the tournament and $80,000 in ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/firouzja-wins-2026-total-chess-world-championship-tour-pilot",
-         "pubDate" : "Fri, 20 Nov 2026 13:07:00",
-         "title" : "Firouzja Wins Total Chess World Championship Tour Pilot"
       },
       {
          "description" : "The 27th edition of the European Women's Chess Championship will take place from 18-31 March, 2027 in Hersonissos, Crete, Greece. The event was initially scheduled to take place in Malta; however, due to issues that arose with the hosting venue and hotels, and following a joint proposal from the organizers and the Malta Chess Federation to the ECU, the event will be organized in Crete. The event will be played in 11 rounds, swiss system, with the time control of []",
@@ -848,14 +856,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-youth-chess-champions-2026-crowned-in-crete/",
          "pubDate" : "Fri, 13 Nov 2026 14:59:45",
          "title" : "European Youth Chess Champions 2026 crowned"
-      },
-      {
-         "description" : " The 89th Tata Steel Chess tournament takes place in Wijk aan Zee Fri 15th Jan to Sun 31st Jan 2027. Masters: Vincent Keymer, Arjun Erigaisi, Anish Giri, Rameshbabu Praggnanandhaa, Dommaraju Gukesh, Nodirbek Abdusattorov, Javokhir Sindarov, Hans Niemann, Vladimir Fedoseev, Jorden van Foreest, Aravindh Chithambaram, Matthias Bluebaum, Yagiz Kaan Erdogmus, Thai Dai Van Nguyen. Challengers: Velimir Ivic, Erwin l'Ami, Aydin Suleymanli, Marc'Andria Maurizzi, Andy Woodward, Vasyl Ivanchuk, Daniil Yuffa, Max Warmerdam, Faustino Oro, Bibisara Assaubayeva, Carissa Yip, Lu Miaoyi, Vedant Panesar, Eline Roebers. ",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/89th-tata-steel-2027",
-         "pubDate" : "Tue, 10 Nov 2026 15:28:00",
-         "title" : "89th Tata Steel 2027 - Games and Results"
       }
    ]
 }
