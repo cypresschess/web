@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
+         "pubDate" : "Tue, 01 Dec 2026 01:23:35",
+         "title" : "Daniel King analyses Sindarov's second consecutive win in Geneva"
+      },
+      {
+         "description" : "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed a remarkable exchange sacrifice on move 13, prompting comparisons with Garry Kasparov's attacking style. The 25-move victory leaves the defending champion with a difficult task ahead, with eight classical games remaining in the match. | Photo: FIDE / Y.E. Nisenbaum",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-6",
+         "pubDate" : "Mon, 30 Nov 2026 22:40:00",
+         "title" : "World Championship Game 6: Echoes of Kasparov as Sindarov wins brilliantly"
+      },
+      {
+         "description" : " Javokhir Sindarov took a giant leap towards becoming World Chess Champion after winning his second game in a row against Gukesh to take a 4-2 lead. Choosing a combative Sicilian sideline instead of the solid Petroff, he soon got chances. Sindarov sacrificed the exchange, turned down a chance to draw by repetition and saw this boldness rewarded by errors from Gukesh leading to a win in just 25 moves.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/sindarov-senses-his-chance-and-moves-in-for-the-kill",
+         "pubDate" : "Mon, 30 Nov 2026 21:18:00",
+         "title" : "Sindarov senses his chance and moves in for the kill - 6"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136304496.cms\" />In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep his championship aspirations alive.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -16,14 +40,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/invitation-to-join-the-ecf-junior-academy/",
          "pubDate" : "Mon, 30 Nov 2026 16:49:38",
          "title" : "Invitation to join the ECF Junior Academy"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov scored wins on Sunday and Monday (games five and six) to get a 4-2 lead with eight games to go. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Mon, 30 Nov 2026 14:45:00",
-         "title" : "World Championship: A second win in a row for Sindarov"
       },
       {
          "description" : "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive - unless they come with your software. ChessBase 27 has very competent openings expert built in, one who can build a repertoire with you, explain things and even check your progress. And it can also be quite entertaining! It is the fastest way to improve your game, and your tournament results.",
@@ -98,7 +114,7 @@ news_feed (
          "title" : "Last-minute entry, golden finish: Nakshatra makes India proud on world stage"
       },
       {
-         "description" : "After four days of hard-fought draws, the decisive moment has finally arrived! GM Javokhir Sindarov scored the first win of the 2026 Salesforce FIDE World Championship, taking down GM Gukesh Dommaraju after a massive misevaluation from the reigning world champion. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A pleased Anish Giri after making the opening move 1. e3. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Following two games in which Gukesh employed the Berlin Defense against 1. e4, the moment for a surprise has finally arrived! Sindarov and his team decided to take a different route, opting for the R&eacute;ti/Zukertort System with 1",
+         "description" : "After four days of hard-fought draws, the decisive moment has finally arrived! GM Javokhir Sindarov scored the first win of the 2026 Salesforce FIDE World Championship, taking down GM Gukesh Dommaraju after a massive misevaluation from the reigning world champion. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A pleased Anish Giri after making the opening move 1. e4. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Following two games in which Gukesh employed the Berlin Defense against 1. e4, the moment for a surprise has finally arrived! Sindarov and his team decided to take a different route, opting for the R&eacute;ti/Zukertort System with 1",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
          "link" : "https://new.uschess.org/news/wcc-round-5-sindarov-strikes-first",
