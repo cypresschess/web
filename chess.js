@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136312039.cms\" />Apart from being a human elite-level player who felt the pressure of the situation that led to the oversight in a high-stakes match, there were other contributing factors.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-was-still-in-the-preparation-mode-what-led-world-chess-champion-to-make-his-first-blunder-against-javokhir-sindarov/articleshow/136312039.cms",
+         "pubDate" : "Tue, 01 Dec 2026 02:59:27",
+         "title" : "'Gukesh was still in preparation mode': What led world champ to make first blunder"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136311821.cms\" />Javokhir Sindarov defeated D Gukesh for the second consecutive time, taking a commanding 4-2 lead in their 14-game World Championship match in Geneva. His aggressive opening and fearless play put Gukesh under pressure. Magnus Carlsen suggested the match could be practically over, while Gukesh admitted to poor calculation and time-management issues.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/its-falling-apart-for-gukesh-as-indian-chess-champ-loses-again-now-trails-2-4-against-sindarov/articleshow/136311821.cms",
+         "pubDate" : "Tue, 01 Dec 2026 02:48:17",
+         "title" : "It's falling apart for Gukesh as Indian chess champ loses again against Sindarov"
+      },
+      {
          "description" : "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -480,22 +496,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-london-chess-classic-round-1",
          "pubDate" : "Wed, 25 Nov 2026 14:38:00",
          "title" : "Abdusattorov, Woodward Start With Wins In London Chess Classic"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136147349.cms\" />In a thrilling encounter at the World Championship match, Javokhir Sindarov and D Gukesh ended their game in a stalemate after 38 intense moves. The opening phase was marked by Gukesh's tactical brilliance, as he skillfully countered Sindarov's strategies. Despite late attempts by Sindarov to steer the game towards complications, Gukesh maintained his focus, leading to a draw that required arbiter intervention due to a claim.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-narrow-escape-indian-gm-survives-scare-to-draw-world-championship-opener/articleshow/136147349.cms",
-         "pubDate" : "Wed, 25 Nov 2026 03:49:30",
-         "title" : "Narrow escape! Indian GM survives scare to draw World Championship opener"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136146091.cms\" />The remark came during the post-match press conference after defending champion Gukesh, playing with black, drew the first game against the Uzbek challenger.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-sindarov-says-indian-chess-players-are-always-meditating-after-first-game-draw-with-gukesh/articleshow/136146091.cms",
-         "pubDate" : "Wed, 25 Nov 2026 02:37:47",
-         "title" : "'They are always meditating': Sindarov notices a pattern among Indian chess players"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136145018.cms\" />Gukesh drew his opening 38-move World Championship game against Javokhir Sindarov despite facing severe time pressure and an aggressive opening attack. Playing with black, he showed excellent defensive skills, neutralised Sindarov's advantage and escaped danger without major mistakes. Although the match ended level, Gukesh gained a psychological victory, boosting his confidence ahead of Game 2.",
