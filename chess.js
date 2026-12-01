@@ -10,6 +10,14 @@ news_feed (
          "title" : "London Chess Classic - Round 6 live"
       },
       {
+         "description" : "GM Fabiano Caruana is back to world number-two on the December FIDE rating list, while GM Magnus Carlsen&#39;s lead at the top has shrunk to just 12 points, his narrowest margin since January 2019. The dramatic Total Chess World Championship Tour Pilo...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/december-2026-fide-rating-list",
+         "pubDate" : "Tue, 01 Dec 2026 10:40:00",
+         "title" : "December FIDE Ratings: Caruana Returns To No. 2 As Carlsen Drops 19 Points"
+      },
+      {
          "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov has a t...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -760,14 +768,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/total-chess-pilot-2026",
          "pubDate" : "Fri, 20 Nov 2026 20:59:00",
          "title" : "Total Chess Pilot 2026 - Games and Results"
-      },
-      {
-         "description" : "GM Denis Lazavik is through to face either GM Wesley So or GM Praggnanandhaa Rameshbabu in the Quarterfinals of the Speed Chess Championship XI after defeating GM Dmitry Andreikin 12-8 in the Round of 16. Lazavik won the first game before drawing ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-lazavik-andreikin",
-         "pubDate" : "Fri, 20 Nov 2026 16:15:00",
-         "title" : "Lazavik Cruises Into Speed Chess Quarterfinals With 12-8 Win Over Andreikin"
       },
       {
          "description" : "The 27th edition of the European Women's Chess Championship will take place from 18-31 March, 2027 in Hersonissos, Crete, Greece. The event was initially scheduled to take place in Malta; however, due to issues that arose with the hosting venue and hotels, and following a joint proposal from the organizers and the Malta Chess Federation to the ECU, the event will be organized in Crete. The event will be played in 11 rounds, swiss system, with the time control of []",
