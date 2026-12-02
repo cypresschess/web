@@ -2,12 +2,20 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov scored wins on Sunday and Monday (games five and six) to get a 4-2 lead with eight games to go. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Y.E. Nisenbaum",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Wed, 02 Dec 2026 14:45:00",
+         "title" : "World Championship: Sindarov v. Gukesh - Game 7 Live!"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136374070.cms\" />",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-7-live-score-geneva-switzerland/liveblog/136374070.cms",
          "pubDate" : "Wed, 02 Dec 2026 12:04:57",
-         "title" : "World Chess C'ship Game 7: Can Gukesh stop Sindarov's winning run?"
+         "title" : "World Chess C'ship Game 7: Gukesh, Sindarov head towards a potentially long battle"
       },
       {
          "description" : "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlp&aacute;n won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde",
@@ -34,6 +42,14 @@ news_feed (
          "title" : "'Too far out of Gukesh's reach': America's Hikaru feels World C'ship is 'over'"
       },
       {
+         "description" : "Things are getting a little superpowered around here. This December, five Endgame Hero Bots are taking over the chessboard. Prove your chess skills against these formidable foes and collect exclusive flair as you defeat them. The fate of the board...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
+         "pubDate" : "Wed, 02 Dec 2026 08:00:00",
+         "title" : "Welcome to the Endgame: Never Meet Your Heroes"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136357571.cms\" />Nine-year-old Tanishka Garg from Bathinda has become Punjab's youngest female chess player to earn FIDE ratings in Classical, Rapid and Blitz formats. The reigning state Under-9 champion began playing at four and has steadily built an impressive record. With her sights set on representing India internationally, Tanishka is preparing for national-level competitions while her family ensures she faces no pressure.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -58,20 +74,20 @@ news_feed (
          "title" : "World Chess C'ship: Being a universal player is a myth, writes Pravin Thipsay"
       },
       {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov has a t...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
+         "pubDate" : "Wed, 02 Dec 2026 00:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 7"
+      },
+      {
          "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/brief-history-sicilian-dragon",
          "pubDate" : "Tue, 01 Dec 2026 23:50:00",
          "title" : "The Sicilian Dragon: A brief history"
-      },
-      {
-         "description" : "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending champion Nodirbek Abdusattorov faces a field that includes Levon Aronian, Vasyl Ivanchuk and Nihal Sarin. The Challengers features a mix of experienced grandmasters and rising stars. Rounds kick off at 4 pm London time (5 pm CET) | Pictured: Gawain Maroroa Jones | Photo: London Chess Classic",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/london-chess-classic-abdusattorov-aronian-ivanchuk-and-the-next-generation",
-         "pubDate" : "Tue, 01 Dec 2026 16:50:00",
-         "title" : "London Chess Classic - Round 6 live"
       },
       {
          "description" : "GM Hikaru Nakamura won Titled Tuesday on December 1 (on an off day in the 2026 Salesforce FIDE World Championship), his second in a row. He became the first player to win consecutive Titled Tuesdays since GM Magnus Carlsen did on September 9-16, 2...",
@@ -88,14 +104,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/december-2026-fide-rating-list",
          "pubDate" : "Tue, 01 Dec 2026 10:40:00",
          "title" : "December FIDE Ratings: Caruana Returns To No. 2 As Carlsen Drops 19 Points"
-      },
-      {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov has a t...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
-         "pubDate" : "Tue, 01 Dec 2026 06:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 7"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136312039.cms\" />Apart from being a human elite-level player who felt the pressure of the situation that led to the oversight in a high-stakes match, there were other contributing factors.",
@@ -776,14 +784,6 @@ news_feed (
          "link" : "https://nextlevelchess.com/the-question-every-chess-player-should-ask-and-nearly-nobody-does/",
          "pubDate" : "Sat, 21 Nov 2026 14:00:00",
          "title" : "The question every chess player should ask (and nearly nobody does)"
-      },
-      {
-         "description" : "FIDE will refer GM Magnus Carlsen&#39;s conduct at the Total Chess World Championship Tour Pilot to its Ethics and Disciplinary Commission (EDC), describing his forfeits as &#34;unacceptable.&#38;rdquo; The tournament&#38;rsquo;s arbiters will also face a separat...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/fide-carlsen-total-chess-forfeits-ethics-commission",
-         "pubDate" : "Sat, 21 Nov 2026 11:13:00",
-         "title" : "FIDE Calls Carlsen's Forfeits 'Unacceptable,' Refers His Conduct To Ethics Commission"
       },
       {
          "description" : " The Total Chess Pilot tournament took place in Budapest Tue 10th Nov to Sat 21st Nov 2026. Three stages. A preliminary blitz, group stages and then a final knockout stage. Games took place across a multiplicity of time controls and weighted results. (Blitz: 3 min + 2 sec per move, starting from move 1 Rapid: 15 min + 10 sec per move, starting from move 1 Fast Classic: 45 min + 30 sec per move, starting from move 1) Alireza Firouzja came from losing on day one to defeat Anish Giri in the final. The event was created by Norwegian organisers to meet what they perceived were Magnus Carlsen's suggestions for the future of chess and then the whole thing was endorsed by the international chess fed",
