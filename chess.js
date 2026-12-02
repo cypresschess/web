@@ -2,6 +2,38 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136357571.cms\" />Nine-year-old Tanishka Garg from Bathinda has become Punjab's youngest female chess player to earn FIDE ratings in Classical, Rapid and Blitz formats. The reigning state Under-9 champion began playing at four and has steadily built an impressive record. With her sights set on representing India internationally, Tanishka is preparing for national-level competitions while her family ensures she faces no pressure.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/9-year-old-tanishka-garg-scripts-another-chess-record-after-earning-fide-ratings-in-all-formats/articleshow/136357571.cms",
+         "pubDate" : "Wed, 02 Dec 2026 04:15:13",
+         "title" : "9-yo Tanishka scripts another chess record after earning FIDE ratings in all formats"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136356070.cms\" />Thankfully, Gukesh knows he has not been playing well and can't blame a somewhat hopeless situation on bad luck.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/can-d-gukesh-show-his-ugly-efficient-version/articleshow/136356070.cms",
+         "pubDate" : "Wed, 02 Dec 2026 03:04:39",
+         "title" : "Can D Gukesh show his ugly, efficient version?"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136355148.cms\" />Gukesh is choosing 'objectively correct' options, while Sindarov is choosing positions which suits his playing style",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-being-a-universal-player-is-a-myth/articleshow/136355148.cms",
+         "pubDate" : "Wed, 02 Dec 2026 02:31:23",
+         "title" : "World Chess C'ship: Being a universal player is a myth, writes Pravin Thipsay"
+      },
+      {
+         "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/brief-history-sicilian-dragon",
+         "pubDate" : "Tue, 01 Dec 2026 23:50:00",
+         "title" : "The Sicilian Dragon: A brief history"
+      },
+      {
          "description" : "While Gukesh and Sindarov are battling for the world championship title in Geneva, the 16th London Chess Classic, featuring a Masters and a Challengers section, is taking place from 25 November to 4 December. Defending champion Nodirbek Abdusattorov faces a field that includes Levon Aronian, Vasyl Ivanchuk and Nihal Sarin. The Challengers features a mix of experienced grandmasters and rising stars. Rounds kick off at 4 pm London time (5 pm CET) | Pictured: Gawain Maroroa Jones | Photo: London Chess Classic",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -490,28 +522,12 @@ news_feed (
          "title" : "When chess starts to sing"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136177079.cms\" />Gukesh opting for the London system is not suspect, but has been played only twice in World Championship matches (Ding beat Nepo in 2022 and Gukesh and Ding split a point in 2024). Though the opening was a mild surprise, Sindarov was up to the task and on the Uzbek's prepared line (7..Qb6), Gukesh laughed, \"I could not recollect what I was doing here. I felt I could have remembered more from my notes ... It was my nostalgic opening from the lockdown days.\"",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/nostalgic-opening-from-lockdown-days-gukesh-explains-london-system-choice/articleshow/136177079.cms",
-         "pubDate" : "Thu, 26 Nov 2026 03:09:57",
-         "title" : "'Nostalgic opening from lockdown days': Gukesh explains London System choice"
-      },
-      {
          "description" : "The second game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw a London System on the board. Daniel King shows the key moments of Game 2 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king2",
          "pubDate" : "Thu, 26 Nov 2026 02:31:25",
          "title" : "Daniel King analyses: London System in Game 2"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136175870.cms\" />The reigning world champion, who is not usually known for agreeing to early draws, opted for a repetition of moves after spending some time in the middle game.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-draws-second-game-against-javokhir-sindarov-in-20-moves-score-tied-1-1/articleshow/136175870.cms",
-         "pubDate" : "Thu, 26 Nov 2026 01:40:41",
-         "title" : "World Chess C'ship: Gukesh draws second game against Sindarov; score tied 1-1"
       },
       {
          "description" : "While Tuesday's game saw a spirited fight despite an early queen trade and peaceful result, Wednesday gave us only a quick draw via threefold repetition on move 20. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> The first big surprise of the game came with GM Gukesh Dommaraju's 3. Bf4, as Gukesh hasn't played the London System in the last several years. It became a very common opening this decade, and its reputation as overly drawish is unearned. Instead, it is an interesting fighting choice in which both sides have many ways to deviate, a lot of which we will learn in today's annotations.However,",
@@ -552,14 +568,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-london-chess-classic-round-1",
          "pubDate" : "Wed, 25 Nov 2026 14:38:00",
          "title" : "Abdusattorov, Woodward Start With Wins In London Chess Classic"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136145018.cms\" />Gukesh drew his opening 38-move World Championship game against Javokhir Sindarov despite facing severe time pressure and an aggressive opening attack. Playing with black, he showed excellent defensive skills, neutralised Sindarov's advantage and escaped danger without major mistakes. Although the match ended level, Gukesh gained a psychological victory, boosting his confidence ahead of Game 2.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-round-1-how-gukesh-won-psychologically-in-38-move-draw-over-javokhir-sindarov/articleshow/136145018.cms",
-         "pubDate" : "Wed, 25 Nov 2026 00:56:21",
-         "title" : "World Chess C'ship Round 1: How Gukesh won in 38-move draw over Sindarov"
       },
       {
          "description" : " Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find good moves. The players eventually steered the game towards a well-played draw.",
