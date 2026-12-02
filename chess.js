@@ -2,12 +2,36 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136374070.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-7-live-score-geneva-switzerland/liveblog/136374070.cms",
+         "pubDate" : "Wed, 02 Dec 2026 12:04:57",
+         "title" : "World Chess C'ship Game 7: Can Gukesh stop Sindarov's winning run?"
+      },
+      {
+         "description" : "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlp&aacute;n won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/remembering-vlastimil-hort",
+         "pubDate" : "Wed, 02 Dec 2026 12:00:00",
+         "title" : "Remembering Vlastimil Hort"
+      },
+      {
          "description" : "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls' Chess. Guess who it was announced would receive the first funding allocation of &pound;25,000 for the next year, with a total of &pound;100,000 for training and travel costs through 2028. Her supporters include Nobel Prize winner Sir Demis Hassabis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
          "pubDate" : "Wed, 02 Dec 2026 09:00:00",
          "title" : "Rachel Reeves champions girls' chess"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136364959.cms\" />American grandmaster Hikaru Nakamura believes the 2026 World Championship Match is almost over after D Gukesh suffered consecutive defeats against Javokhir Sindarov. With the Uzbek leading 4-2 after six games, Nakamura blamed Gukesh's team's opening preparation, saying Sindarov had an easy position to play. He expects Gukesh to take greater risks to revive his title defence.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/too-far-out-of-gukeshs-reach-american-gm-hikaru-nakamura-feels-world-chess-championship-match-is-effectively-over/articleshow/136364959.cms",
+         "pubDate" : "Wed, 02 Dec 2026 08:27:37",
+         "title" : "'Too far out of Gukesh's reach': America's Hikaru feels World C'ship is 'over'"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136357571.cms\" />Nine-year-old Tanishka Garg from Bathinda has become Punjab's youngest female chess player to earn FIDE ratings in Classical, Rapid and Blitz formats. The reigning state Under-9 champion began playing at four and has steadily built an impressive record. With her sights set on representing India internationally, Tanishka is preparing for national-level competitions while her family ensures she faces no pressure.",
@@ -466,14 +490,6 @@ news_feed (
          "title" : "Daniel King analyses: A fighting draw in Game 3"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136206820.cms\" />Gukesh fell behind on the clock for the first time in this phase. The game assumed significance as Gukesh was trying to score at least a psychological point after he gave a soft draw with white pieces in the previous game.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-game-3-on-a-knifes-edge/articleshow/136206820.cms",
-         "pubDate" : "Fri, 27 Nov 2026 01:53:25",
-         "title" : "Gukesh vs Sindarov: Game 3 on a knife's edge"
-      },
-      {
          "description" : "After GM Javokhir Sindarov set the pace during the first two rounds, the defending world champion GM Gukesh Dommaraju took control for the first time this match with an early surprise in Game 3. After a Berlin Defense in Round 1 and a London System in Round 2, we also left Europe for the first time as Gukesh opted for the Rio de Janeiro variation of the Ruy Lopez. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Chess.com's FM Mike \"Fun Master Mike\" Klein makes the opening move. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> On move five, Gukesh was the first to deviate from Game 1, choosing the second most frequent continuation in this positio",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -488,14 +504,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
          "pubDate" : "Thu, 26 Nov 2026 23:40:00",
          "title" : "Gukesh revives an old line of the Berlin in a 60 move draw - 3"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136202706.cms\" />In a gripping clash at the World Chess Championship, D Gukesh showcased impressive strategy with black pieces, managing a hard-fought draw against Javokhir Sindarov. After 60 intense moves, both competitors stood at 1.5 points. Gukesh's adept use of the Berlin Defence successfully thwarted Sindarov's aggressive tactics. Following a well-deserved rest day, the players gear up for Game 4, where Gukesh will shift to white, keeping the championship fiercely contested.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukeshs-berlin-defence-masterclass-holds-sindarov-to-draw-in-game-3-of-world-championship/articleshow/136202706.cms",
-         "pubDate" : "Thu, 26 Nov 2026 19:52:38",
-         "title" : "Gukesh's berlin defence masterclass holds Sindarov to draw in game 3"
       },
       {
          "description" : "The European Corporate Chess Championship 2026 kicks off tomorrow and will take place on 27-28 November in Asnieressur-Seine, France! The event gathers 68 companies, who will compete over 9 rounds, swiss system, with the time control of 15 min + 10 sec increment. The top-seeded teams are: Le 16 Anjou 1 (France), GRECO (Ukraine), Global Ramblers (Czech Republic), Chateau Montaiguillon (France), AGROFERT (Bulgaria), TePe (Sweden), PROBIT 1 (Poland), DGAC (France), ASML 1 (Netherlands) and Le 16 Anjou 2 (France). More []",
