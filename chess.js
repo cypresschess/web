@@ -10,6 +10,14 @@ news_feed (
          "title" : "London Chess Classic - Round 6 live"
       },
       {
+         "description" : "GM Hikaru Nakamura won Titled Tuesday on December 1 (on an off day in the 2026 Salesforce FIDE World Championship), his second in a row. He became the first player to win consecutive Titled Tuesdays since GM Magnus Carlsen did on September 9-16, 2...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
+         "pubDate" : "Tue, 01 Dec 2026 14:41:00",
+         "title" : "Nakamura Comes Back, For Back-To-Back Titled Tuesdays"
+      },
+      {
          "description" : "GM Fabiano Caruana is back to world number-two on the December FIDE rating list, while GM Magnus Carlsen&#39;s lead at the top has shrunk to just 12 points, his narrowest margin since January 2019. The dramatic Total Chess World Championship Tour Pilo...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -48,6 +56,22 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
          "pubDate" : "Tue, 01 Dec 2026 01:23:35",
          "title" : "Daniel King analyses Sindarov's second consecutive win in Geneva"
+      },
+      {
+         "description" : "The Gukesh - Sindarov match wasn't November's only world chess championship! From Nov. 22 through 28, the FIDE World Cadet Championship 2026 pitted elite young talents against each other across six categories (Under-8, -10, and -12 Open and Girls). With only eight spots per section, the 48 finalists qualified through either the FIDE World Cadet Cup, continental nominations, or a nomination from the organizing Georgian federation. Each section consisted of a seven-round round robin at a classical time control. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> The USA delegation. From left: Varun Karthik Turaga, Elizabeth Zhou, Irene Lin, Sarayu Thalapanen",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/5-usa-players-compete-sarayu-thalapaneni-wins-silver-fide-world-cadet-championship",
+         "pubDate" : "Tue, 01 Dec 2026 00:00:00",
+         "title" : "5 USA Players Compete, Sarayu Thalapaneni Wins Silver at FIDE World Cadet Championship"
+      },
+      {
+         "description" : "It was time to take a deep breath. The pre-entries plus the at-the-door entries had all been processed. The turnout set a new record at the fifth State of Confusion Class tournament. Despite some speed bumps, the pairings got posted for the Friday-Saturday-Sunday playing schedule. The announcements were made - the no electronic devices regulations, special tournament rules, the post your results reminder, quiet in the playing room , etc. - and Round 1 got under way on time. Just after the first few opening moves appeared, so did J. J wandered into the TD room to register for the tournament. He knew he was the big cheese in his class - the top class! He was more than a bit upset that Round 1 ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/just-rules-tale-front",
+         "pubDate" : "Tue, 01 Dec 2026 00:00:00",
+         "title" : "Just the Rules: A Tale From The Front"
       },
       {
          "description" : "<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> The overhead view from Fondation Martin Bodmer. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> The best way to protect a lead is to extend that lead. Coming off his first win of the 2026 Salesforce FIDE World Championship, GM Javokhir Sindarov elected to play an energetic, dangerous, and somewhat rare opening as Black against an unexpecting GM Gukesh Dommaraju. Sindarov played brilliantly, creating too many problems for Gukesh and winning again to extend his lead to 4-2 entering the second rest day. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Gukesh set",
@@ -698,22 +722,6 @@ news_feed (
          "title" : "Vishy Anand's Gukesh-Sindarov World Championship Predictions"
       },
       {
-         "description" : "Will India's GM Gukesh Dommaraju be the first repeat world champion since GM Magnus Carlsen abdicated the throne in 2023? Or will Uzbekistan's GM Javokhir Sindarov pick up where his torrid 2026 FIDE Candidates performance left off to become the 19th unified champion? After seven months of speculation, the Salesforce FIDE World Championship finally begins Tuesday, Nov. 24 in Geneva, Switzerland. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> Gukesh became world champion at just 19 years of age, but Sindarov - who turns 21 on the day of the match's 12th game - is not much older. Despite being of the",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/2026-salesforce-fide-world-championship-preview",
-         "pubDate" : "Mon, 23 Nov 2026 00:00:00",
-         "title" : "2026 Salesforce FIDE World Championship Preview"
-      },
-      {
-         "description" : "16-year-old IM Tanitoluwa \"Tani\" Adewumi earned his second GM norm last week at the 2026 Fall 6-Day Norm Invitational hosted by NYC Chess Norms. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> With an undefeated 7/9 score, Adewumi tied for first with Polish GM Pawel Teclaf in the GM Norm tournament. In the IM Norm tournament, Sri Lankan IM IM Susal De Silva and Egyptian IM Kevin George tied for first, also with 7/9 scores. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> IMs Susal de Silva (top) and Kevin George tied for first in the IM norm tournament. (Photos c",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/tani-adewumi-earns-2nd-gm-norm",
-         "pubDate" : "Mon, 23 Nov 2026 00:00:00",
-         "title" : "Tani Adewumi Earns 2nd GM Norm"
-      },
-      {
          "description" : "GM Anna Muzychuk won the blitz portion of the WR Women&#39;s Chess Tour - Grand Final 2026 after defeating GM Kateryna Lagno 2.5-1.5 in the Final. Muzychuk leads the event, but there is a full rapid knockout tournament to go. The second and final day...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -752,14 +760,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/fide-carlsen-total-chess-forfeits-ethics-commission",
          "pubDate" : "Sat, 21 Nov 2026 11:13:00",
          "title" : "FIDE Calls Carlsen's Forfeits 'Unacceptable,' Refers His Conduct To Ethics Commission"
-      },
-      {
-         "description" : "We&#39;re excited to announce the open Beta of Classic, our new online platform featuring some of the world&#39;s most traditional and beloved games. You can now play and learn 10 games, including sudoku, mahjong, Go, solitaire, checkers, and more, all in...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-classic-games-beta",
-         "pubDate" : "Sat, 21 Nov 2026 06:34:49",
-         "title" : "New Classic Games App In Beta, Play And Learn 10 Incredible Games!"
       },
       {
          "description" : " The Total Chess Pilot tournament took place in Budapest Tue 10th Nov to Sat 21st Nov 2026. Three stages. A preliminary blitz, group stages and then a final knockout stage. Games took place across a multiplicity of time controls and weighted results. (Blitz: 3 min + 2 sec per move, starting from move 1 Rapid: 15 min + 10 sec per move, starting from move 1 Fast Classic: 45 min + 30 sec per move, starting from move 1) Alireza Firouzja came from losing on day one to defeat Anish Giri in the final. The event was created by Norwegian organisers to meet what they perceived were Magnus Carlsen's suggestions for the future of chess and then the whole thing was endorsed by the international chess fed",
