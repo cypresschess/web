@@ -2,20 +2,28 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov scored wins on Sunday and Monday (games five and six) to get a 4-2 lead with eight games to go. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Y.E. Nisenbaum",
+         "description" : "The latest version of our database program, ChessBase '27, gives you a clear edge. It provides AI-powered opening training, for any position and any idea. Set an Elo bracket and ask the AI specific questions about positions, your upcoming opponents, your own repertoire. Take advange of the new version and always stay at least one move ahead of your opponents.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-27-openings-explained",
+         "pubDate" : "Wed, 02 Dec 2026 20:00:00",
+         "title" : "ChessBase '27: Openings Explained"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136388930.cms\" />In Game 7 of the World Chess Championship, D Gukesh and Javokhir Sindarov fought to a stalemate, securing Sindarov's two-point lead. The match, characterized by the French Defence, saw both competitors playing it safe. Gukesh attempted to exert pressure, yet Sindarov skillfully managed the complexities of the game. With this draw, Sindarov maintains a 4.5-2.5 edge in the overall championship standings.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-sindarov-play-out-fighting-draw-in-game-7-as-uzbek-extends-world-championship-lead-to-4-5-2-5/articleshow/136388930.cms",
+         "pubDate" : "Wed, 02 Dec 2026 19:06:26",
+         "title" : "Gukesh, Sindarov play out draw in Game 7 as Uzbek extends World Championship lead"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after game seven on Wednesday ended in a draw. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Y.E. Nisenbaum",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Wed, 02 Dec 2026 14:45:00",
-         "title" : "World Championship: Sindarov v. Gukesh - Game 7 Live!"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136374070.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-7-live-score-geneva-switzerland/liveblog/136374070.cms",
-         "pubDate" : "Wed, 02 Dec 2026 12:04:57",
-         "title" : "World Chess C'ship Game 7: Gukesh, Sindarov head towards a potentially long battle"
+         "title" : "World Championship: Game 7 ends in a 48-move draw"
       },
       {
          "description" : "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlp&aacute;n won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde",
@@ -74,12 +82,20 @@ news_feed (
          "title" : "World Chess C'ship: Being a universal player is a myth, writes Pravin Thipsay"
       },
       {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game seven on Wednesday, December 2, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov has a t...",
+         "description" : "GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game seven on Wednesday. In an Exchange French Defense, Gukesh created some chances with the black ...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
          "pubDate" : "Wed, 02 Dec 2026 00:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 7"
+         "title" : "Gukesh Presses With Black, Sindarov Holds With No Mistakes"
+      },
+      {
+         "description" : "Check is in the Mail December 2026Our December issue carries on the tradition of featuring miniature games of correspondence chess. A chess miniature is a short, decisive game won in roughly 25 moves or fewer, typically after a single opening slip or tactical oversight. The selection below, drawn from recent USCF - ICCF correspondence events, shows how little it takes to turn a game when development, king safety, a basic tenant or tactic is neglected. LeBeau, Gabrielle (1800) - Lease, Michael (1800) [B11]USCF/WS/26VP01, 28.01.2026Both players are evenly rated, so the game is likely to turn on a single tactical error. Perry, Brian (2168) - Mclaughlin, Michael (1800) [C65]USCF/EK/26EN05, 19.11",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/check-mail-december-2026-miniature-games-correspondence-chess",
+         "pubDate" : "Wed, 02 Dec 2026 00:00:00",
+         "title" : "Check is in the Mail December 2026: Miniature Games of Correspondence Chess"
       },
       {
          "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
@@ -680,14 +696,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-november-24-2026",
          "pubDate" : "Tue, 24 Nov 2026 12:16:14",
          "title" : "Nakamura Widens Lead In Esports World Cup Qualification Standings"
-      },
-      {
-         "description" : "This week's puzzles come from the Group Stage of the Total Chess Pilot. Check out our coverage here. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study. ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/tactics-tuesday-total-chess-tour-pilot-group-stage",
-         "pubDate" : "Tue, 24 Nov 2026 00:00:00",
-         "title" : "Tactics Tuesday: Total Chess Tour Pilot, Group Stage"
       },
       {
          "description" : " The World Chess Championship 2026 takes place Tue 24th November to Sat 12th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India faces challenger Javokhir Sindarov. I will have live moves. Sindarov has the white pieces in game one.",
