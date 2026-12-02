@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls' Chess. Guess who it was announced would receive the first funding allocation of &pound;25,000 for the next year, with a total of &pound;100,000 for training and travel costs through 2028. Her supporters include Nobel Prize winner Sir Demis Hassabis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
+         "pubDate" : "Wed, 02 Dec 2026 09:00:00",
+         "title" : "Rachel Reeves champions girls' chess"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136357571.cms\" />Nine-year-old Tanishka Garg from Bathinda has become Punjab's youngest female chess player to earn FIDE ratings in Classical, Rapid and Blitz formats. The reigning state Under-9 champion began playing at four and has steadily built an impressive record. With her sights set on representing India internationally, Tanishka is preparing for national-level competitions while her family ensures she faces no pressure.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
