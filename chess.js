@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Following his victories in games five and six, Sindarov remains two points ahead on the scoreboard after Wedenesday's game seven ended in a draw. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "description" : "The eight game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
+         "pubDate" : "Thu, 03 Dec 2026 19:51:08",
+         "title" : "Daniel King analyses Game 8"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136428955.cms\" />In a gripping encounter, defending champion D Gukesh faced formidable challenges against Javokhir Sindarov in their World Chess Championship match. As Game 8 drew to a close, Gukesh could only secure a draw, leaving him two points behind his rival. Despite their closely matched strategies, neither player managed to secure a distinct advantage.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-held-again-another-draw-leaves-champion-in-deep-trouble-against-sindarov/articleshow/136428955.cms",
+         "pubDate" : "Thu, 03 Dec 2026 17:14:19",
+         "title" : "World Chess C'ship: Gukesh held again! Draw leaves champion in trouble vs Sindarov"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Following his victories in games five and six, Sindarov remains two points ahead on the scoreboard after signing draws on Wednesday and Thursday. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Thu, 03 Dec 2026 14:45:00",
-         "title" : "World Championship: Gukesh v. Sindarov - Game 8 Live!"
+         "title" : "World Championship: A safe draw with black for Sindarov"
       },
       {
          "description" : "ECU Board meeting on 2nd December 2026 having considered the recent communications concerning the proposed Extraordinary General Assembly and subsequent electoral proceedings: voted on the following resolutions: &#160;(President and Secretary General abstained the voting) : Resolution 1 Protection of Electoral Integrity and Institutional Independence The ECU Board, This resolution is without prejudice to the legitimate statutory rights of ECU member federations and does not prejudge the findings of any competent disciplinary or judicial authority. Resolution 2 Confidence in the Elected []",
@@ -18,12 +34,12 @@ news_feed (
          "title" : "ECU Board Resolutions"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136416834.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-8-live-score-geneva-switzerland/liveblog/136416834.cms",
-         "pubDate" : "Thu, 03 Dec 2026 11:45:34",
-         "title" : "World Chess C'ship, Game 8: Gukesh under time preesure against Sindarov"
+         "description" : "Challenger GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game eight on Thursday. The challenger equalized with Black against the English Opening ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
+         "pubDate" : "Thu, 03 Dec 2026 09:00:00",
+         "title" : "Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails"
       },
       {
          "description" : "FM Aarit Kapil secured his third and final international master norm in Madeira, Portugal, scoring 5.5/9 with a stunning 2575 rating performance. The 11-year-old finished just half a point short of becoming the youngest player in history to score ...",
@@ -58,14 +74,6 @@ news_feed (
          "title" : "Gukesh steadies the ship with a draw in game 7 - 7"
       },
       {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game eight on Thursday, December 3, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Two points down, ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
-         "pubDate" : "Thu, 03 Dec 2026 00:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 8"
-      },
-      {
          "description" : "Returning to the board after back-to-back losses and a much-needed day off, it was interesting to see which strategy GM Gukesh Dommaraju would choose: look for complications with the black pieces, or try to stop the bleeding with solid play? <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A revitalized Gukesh arrived at the board ready to fight. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> In a bit of a role reversal, GM Javokhir Sindarov was surprised by Gukesh's daring French Defense, angling for a solid line that avoided complications. As he explained, it is a long match and they will surprise each other at some point, so not every game n",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -80,14 +88,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-7",
          "pubDate" : "Wed, 02 Dec 2026 23:50:00",
          "title" : "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead"
-      },
-      {
-         "description" : "The latest version of our database program, ChessBase '27, gives you a clear edge. It provides AI-powered opening training, for any position and any idea. Set an Elo bracket and ask the AI specific questions about positions, your upcoming opponents, your own repertoire. Take advange of the new version and always stay at least one move ahead of your opponents.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chessbase-27-openings-explained",
-         "pubDate" : "Wed, 02 Dec 2026 20:00:00",
-         "title" : "ChessBase '27: Openings Explained"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136388930.cms\" />In Game 7 of the World Chess Championship, D Gukesh and Javokhir Sindarov fought to a stalemate, securing Sindarov's two-point lead. The match, characterized by the French Defence, saw both competitors playing it safe. Gukesh attempted to exert pressure, yet Sindarov skillfully managed the complexities of the game. With this draw, Sindarov maintains a 4.5-2.5 edge in the overall championship standings.",
@@ -394,14 +394,6 @@ news_feed (
          "title" : "AGROFERT wins European Corporate Chess Championship 2026"
       },
       {
-         "description" : "Fresh ideas in the Kan Sicilian: In his new video course, GM Mihail Marin presents a flexible and dynamic Sicilian repertoire with numerous new ideas and in-depth analysis. Christian H&ouml;the reviews the course, which runs for 5 hours and 39 minutes, and takes a closer look at Marin's interesting opening concept.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/review-the-kan-sicilian-wait-watch-and-strike-by-mihail-marin",
-         "pubDate" : "Sun, 29 Nov 2026 07:00:00",
-         "title" : "Review: \"The Kan Sicilian - Wait, Watch, Strike\" by Mihail Marin"
-      },
-      {
          "description" : "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as neither player has made a major mistake in the match so far. The score remains level at 2-2, just as it was after four games in Gukesh's 2024 match against Ding Liren. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -554,22 +546,6 @@ news_feed (
          "title" : "India's century of chess Grandmasters: How a revolution unfolded over 38 years"
       },
       {
-         "description" : "A third consecutive draw was seen at the World Chess Championship in Geneva on Thursday, though game three was the longest and the most engaging encounter of the match so far. Gukesh Dommaraju demonstrated the depth of his preparation in a different line of the Berlin Defence, while Javokhir Sindarov dealt admirably with an uncomfortable position and severe time pressure. The match remains level going into Friday's rest day. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-3",
-         "pubDate" : "Fri, 27 Nov 2026 04:50:00",
-         "title" : "World Championship Game 3: A lively draw ahead of the first rest day"
-      },
-      {
-         "description" : "The third game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Ruy Lopez. Not a Berlin Endgame this time. Daniel King shows the key moments of Game 3 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-3",
-         "pubDate" : "Fri, 27 Nov 2026 02:23:53",
-         "title" : "Daniel King analyses: A fighting draw in Game 3"
-      },
-      {
          "description" : "After GM Javokhir Sindarov set the pace during the first two rounds, the defending world champion GM Gukesh Dommaraju took control for the first time this match with an early surprise in Game 3. After a Berlin Defense in Round 1 and a London System in Round 2, we also left Europe for the first time as Gukesh opted for the Rio de Janeiro variation of the Ruy Lopez. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Chess.com's FM Mike \"Fun Master Mike\" Klein makes the opening move. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> On move five, Gukesh was the first to deviate from Game 1, choosing the second most frequent continuation in this positio",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -610,36 +586,12 @@ news_feed (
          "title" : "Scandinavian Stars Bjerre, Haug Join Martinez In 3 0 Thursday Triumph"
       },
       {
-         "description" : "How ChessBase 27 turns the World Championship into a musical experience. It all started with Ask ChessBase, a fascinating new concept in ChessBase 27 - an AI assistant that has access to the functionality of the chess program it lives in. You can ask it almost anything about the current position or a game. We used it to create musicals about chess.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/when-chess-starts-to-sing",
-         "pubDate" : "Thu, 26 Nov 2026 10:00:00",
-         "title" : "When chess starts to sing"
-      },
-      {
-         "description" : "The second game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw a London System on the board. Daniel King shows the key moments of Game 2 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king2",
-         "pubDate" : "Thu, 26 Nov 2026 02:31:25",
-         "title" : "Daniel King analyses: London System in Game 2"
-      },
-      {
          "description" : "While Tuesday's game saw a spirited fight despite an early queen trade and peaceful result, Wednesday gave us only a quick draw via threefold repetition on move 20. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> The first big surprise of the game came with GM Gukesh Dommaraju's 3. Bf4, as Gukesh hasn't played the London System in the last several years. It became a very common opening this decade, and its reputation as overly drawish is unearned. Instead, it is an interesting fighting choice in which both sides have many ways to deviate, a lot of which we will learn in today's annotations.However,",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
          "link" : "https://new.uschess.org/news/wcc-round-2-quick-trip-london",
          "pubDate" : "Thu, 26 Nov 2026 00:00:00",
          "title" : "WCC Round 2: A Quick Trip to London"
-      },
-      {
-         "description" : "Gukesh Dommaraju and Javokhir Sindarov drew the second game of their World Championship match in Geneva on Wednesday. Playing white for the first time, Gukesh opted for the London System, but found his opponent well-prepared to deal with the relatively cautious opening choice. The defending champion spent considerable time on two key decisions before opting for a threefold repetition. The contenders appear to be testing each other's preparation at this early stage. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-2",
-         "pubDate" : "Wed, 25 Nov 2026 22:35:00",
-         "title" : "World Championship Game 2: A London in Geneva"
       },
       {
          "description" : " Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comfortably placed. Recognising this Gukesh chose a line that led to a three-fold repetition and a draw on move 20; the position was \"super-safe\" for both players according to Sindarov.",
@@ -690,22 +642,6 @@ news_feed (
          "title" : "Gukesh-Sindarov Game 2 Ends Abruptly In 20-Move London System Draw"
       },
       {
-         "description" : "The first game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov got off to a promising start. Sindarov opened with 1.e4, and Gukesh opted for the Berlin Defence. The variation has a reputation for being drawish, but the position soon became sharp and complicated. Gukesh came under pressure and used up a lot of time, but eventually managed to save a draw. Daniel King takes a closer look at the highlights of the game.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis",
-         "pubDate" : "Tue, 24 Nov 2026 22:46:47",
-         "title" : "Daniel King analyses: How Gukesh saved the draw"
-      },
-      {
-         "description" : "The World Chess Championship match between Gukesh Dommaraju and Javokhir Sindarov got under way on Tuesday in Geneva, with the two 20-year-old contenders signing a draw in a tense 38-move encounter. Playing white, Sindarov obtained a considerable advantage on the clock in a Berlin Endgame. Gukesh, however, showed excellent defensive skills, finding precise moves under time pressure to keep the balance. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-1",
-         "pubDate" : "Tue, 24 Nov 2026 21:35:00",
-         "title" : "World Championship Game 1: A draw in the Berlin, not without tension"
-      },
-      {
          "description" : "Coventry University MSc Psychology student Steven Mayne is seeking experienced competitive chess players, including titled players, for a research study exploring mental health help-seeking and competitive pressure in individual and...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -714,28 +650,12 @@ news_feed (
          "title" : "Chess Players Sought for Coventry University Research"
       },
       {
-         "description" : "The World Chess Championship match between Gukesh Dommaraju and Javokhir Sindarov has attracted considerable attention beyond the specialised chess media. The youth of the two contenders, their contrasting results over the past year and the psychological demands of a title match are among the recurring themes in the international coverage. Other articles explore Sindarov's personality, the unusual literary setting in Geneva and the relevance of human chess in the age of artificial intelligence. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-press-review",
-         "pubDate" : "Tue, 24 Nov 2026 14:15:00",
-         "title" : "World Chess Championship: A look at the international press"
-      },
-      {
          "description" : "GM Javokhir Sindarov seemed to get the better of a tense opening battle in game one of the Salesforce FIDE World Championship 2026, but World Champion Gukesh Dommaraju survived pressure on the board and clock to make a draw. Sindarov, who faced th...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-1",
          "pubDate" : "Tue, 24 Nov 2026 13:20:00",
          "title" : "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1"
-      },
-      {
-         "description" : "Kateryna Lagno claimed the winner's trophy at the inaugural WR Women's Chess Tour 2026. She reached the final in both the rapid and the blitz section of the final tournament in Stuttgart but lost on both occasions. Nevertheless, her results were enough to secure overall victory in the inaugural tour organised by Wadim Rosenstein. Anna Muzychuk won the blitz tournament, while Carissa Yip came out on top in the rapid event. | Pictured: (from left to right): blitz winner Anna Muzychuk, overall winner Kateryna Lagno and rapid winner Carissa Yip | Photo: Lennart Ootes",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/wr-women-tour-2026-stuttgart",
-         "pubDate" : "Tue, 24 Nov 2026 12:35:00",
-         "title" : "Kateryna Lagno wins inaugural WR Women's Chess Tour"
       },
       {
          "description" : "The 2026 Salesforce FIDE World Championship also began on November 24, but Titled Tuesday continued apace, with its ongoing role in qualification for one of next year&#39;s biggest chess competitions, the 2027 Esports World Cup (EWC). GM Hikaru Nakamu...",
@@ -752,14 +672,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/world-chess-championship-2026",
          "pubDate" : "Mon, 23 Nov 2026 22:54:00",
          "title" : "World Chess Championship 2026 - Games and Results"
-      },
-      {
-         "description" : "World Championship matches make chess history. Some games are remembered for their beauty, others for dramatic twists, spectacular blunders or their historical significance. As the duel between world champion Gukesh Dommaraju and challenger Javokhir Sindarov gets under way - the 44th World Championship match in the 140-year history of the competition - we look back at 20 remarkable moments from its history. | Pictured: Boris Spassky (left) and Bobby Fischer during the 1972 World Championship match in Reykjavik | Photo: Icelandic Chess Federation",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/wch-matches-highlights-140-years",
-         "pubDate" : "Mon, 23 Nov 2026 20:40:00",
-         "title" : "World Championship matches: Highlights from 140 years of history"
       },
       {
          "description" : "The Salesforce&#160;FIDE World Chess Championship Match 2026 between Dommaraju Gukesh the defending Champion and Javokhir Sindarov the Challenger, starts tomorrow in Geneva, Switzerland! The Match will be played from 24 November 12 December at the Fondation Martin Bodmer in Cologny, a unique heritage library - recognized as World Heritage by UNESCO. The Match will feature 14 classical games, and the first player to reach 7&frac12; points wins the match and the title. If the score is equal []",
