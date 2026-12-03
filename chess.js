@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Following his victories in games five and six, Sindarov remains two points ahead on the scoreboard after Wedenesday's game seven ended in a draw. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Thu, 03 Dec 2026 14:45:00",
+         "title" : "World Championship: Gukesh v. Sindarov - Game 8 Live!"
+      },
+      {
          "description" : "ECU Board meeting on 2nd December 2026 having considered the recent communications concerning the proposed Extraordinary General Assembly and subsequent electoral proceedings: voted on the following resolutions: &#160;(President and Secretary General abstained the voting) : Resolution 1 Protection of Electoral Integrity and Institutional Independence The ECU Board, This resolution is without prejudice to the legitimate statutory rights of ECU member federations and does not prejudge the findings of any competent disciplinary or judicial authority. Resolution 2 Confidence in the Elected []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -15,7 +23,15 @@ news_feed (
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-8-live-score-geneva-switzerland/liveblog/136416834.cms",
          "pubDate" : "Thu, 03 Dec 2026 11:45:34",
-         "title" : "World Chess C'ship, Game 8: Can Gukesh launch a comeback with White vs Sindarov?"
+         "title" : "World Chess C'ship, Game 8: Gukesh under time preesure against Sindarov"
+      },
+      {
+         "description" : "FM Aarit Kapil secured his third and final international master norm in Madeira, Portugal, scoring 5.5/9 with a stunning 2575 rating performance. The 11-year-old finished just half a point short of becoming the youngest player in history to score ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/aarit-kapil-final-im-norm-funchal-open-2026",
+         "pubDate" : "Thu, 03 Dec 2026 07:52:12",
+         "title" : "11-Year-Old Aarit Kapil Scores Final IM Norm, Misses GM Norm Record By Half A Point"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136406197.cms\" />Defending champion D Gukesh is facing a tough challenge at the 2026 World Chess Championship after drawing Game 7 against Uzbek challenger Javokhir Sindarov on Thursday. The match now stands at 4.5-2.5 in Sindarov's favour, giving him a two-point lead. Sindarov had won Games 5 and 6 in a row, putting Gukesh under serious pressure.",
@@ -48,6 +64,14 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
          "pubDate" : "Thu, 03 Dec 2026 00:00:00",
          "title" : "How To Watch FIDE World Championship 2026 Game 8"
+      },
+      {
+         "description" : "Returning to the board after back-to-back losses and a much-needed day off, it was interesting to see which strategy GM Gukesh Dommaraju would choose: look for complications with the black pieces, or try to stop the bleeding with solid play? <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A revitalized Gukesh arrived at the board ready to fight. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> In a bit of a role reversal, GM Javokhir Sindarov was surprised by Gukesh's daring French Defense, angling for a solid line that avoided complications. As he explained, it is a long match and they will surprise each other at some point, so not every game n",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-7-revitalized-gukesh-creates-complications",
+         "pubDate" : "Thu, 03 Dec 2026 00:00:00",
+         "title" : "WCC Round 7: Revitalized Gukesh Creates Complications"
       },
       {
          "description" : "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza",
@@ -658,14 +682,6 @@ news_feed (
          "title" : "Wednesday Workout: Total Chess Tour Pilot, Group Stage"
       },
       {
-         "description" : "Haters of classical chess might have seen that the first game of the 2026 Salesforce FIDE World Championship ended in a draw and, after checking the first couple of moves - as well as the near-perfect accuracy - they would likely presume this was yet another dull \"Berlin draw.\" They'd probably post about it on social media along with the memes of Sindarov yawning at the board (which was surprisingly not AI-generated) along with a petty remark. <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> The first Indian world champion makes the ceremonial move for the second Indian world champion. (Photo c",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-1-gutsy-gukesh-neutralizes-surprising-sindarov",
-         "pubDate" : "Wed, 25 Nov 2026 00:00:00",
-         "title" : "WCC Round 1: Gutsy Gukesh Neutralizes Surprising Sindarov"
-      },
-      {
          "description" : "World Champion Gukesh Dommaraju played the London System in game two of the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov was ready. Once again, Gukesh fell behind on the clock, but just when Sindarov had gone for a ...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -800,14 +816,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-wr-womens-chess-tour-grand-final-day-1",
          "pubDate" : "Sun, 22 Nov 2026 13:59:00",
          "title" : "Muzychuk Wins Blitz Portion Of WR Women's Chess Tour Grand Final"
-      },
-      {
-         "description" : "GM Javokhir Sindarov will start the 2026 Salesforce FIDE World Championship with the white pieces in Geneva on Tuesday after World Champion Gukesh Dommaraju selected a clock containing a black knight at the opening ceremony. Earlier, at the press ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-chess-world-championship-opening-ceremony",
-         "pubDate" : "Sun, 22 Nov 2026 13:21:00",
-         "title" : "Sindarov Gets White As Gukesh Vows To Win World Championship 'All Over Again'"
       },
       {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
