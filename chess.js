@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : " The seventh game of the World Chess Championship in Geneva was drawn in 48 moves. After losing two games in a row Gukesh still came for a fight. He chose the French Defence hoping for a sharp struggle. Sindarov tried to calm things down with the Exchange Variation but they still ended up playing an intricate game which required great accuracy. Sindarov keeps his two point lead, 4.5-2.5.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
+         "pubDate" : "Thu, 3 Dec 2026 00:25:00",
+         "title" : "Gukesh steadies the ship with a draw in game 7 - 7"
+      },
+      {
+         "description" : "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-7",
+         "pubDate" : "Wed, 02 Dec 2026 23:50:00",
+         "title" : "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead"
+      },
+      {
          "description" : "The latest version of our database program, ChessBase '27, gives you a clear edge. It provides AI-powered opening training, for any position and any idea. Set an Elo bracket and ask the AI specific questions about positions, your upcoming opponents, your own repertoire. Take advange of the new version and always stay at least one move ahead of your opponents.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,14 +32,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-sindarov-play-out-fighting-draw-in-game-7-as-uzbek-extends-world-championship-lead-to-4-5-2-5/articleshow/136388930.cms",
          "pubDate" : "Wed, 02 Dec 2026 19:06:26",
          "title" : "Gukesh, Sindarov play out draw in Game 7 as Uzbek extends World Championship lead"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after game seven on Wednesday ended in a draw. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Y.E. Nisenbaum",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Wed, 02 Dec 2026 14:45:00",
-         "title" : "World Championship: Game 7 ends in a 48-move draw"
       },
       {
          "description" : "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlp&aacute;n won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde",
