@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136406197.cms\" />Defending champion D Gukesh is facing a tough challenge at the 2026 World Chess Championship after drawing Game 7 against Uzbek challenger Javokhir Sindarov on Thursday. The match now stands at 4.5-2.5 in Sindarov's favour, giving him a two-point lead. Sindarov had won Games 5 and 6 in a row, putting Gukesh under serious pressure.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/you-turn-up-and-do-things-viswanathan-anands-advice-to-gukesh-amid-world-chess-championship-setback/articleshow/136406197.cms",
+         "pubDate" : "Thu, 03 Dec 2026 07:20:14",
+         "title" : "'You turn up and do things': Anand's advice to Gukesh amid World C'ship setback"
+      },
+      {
          "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 6 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
          "pubDate" : "Thu, 3 Dec 2026 00:25:00",
          "title" : "Gukesh steadies the ship with a draw in game 7 - 7"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game eight on Thursday, December 3, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Two points down, ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
+         "pubDate" : "Thu, 03 Dec 2026 00:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 8"
       },
       {
          "description" : "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza",
@@ -458,14 +474,6 @@ news_feed (
          "title" : "World Chess Championship: Safety-first for Gukesh, Javokhir Sindarov"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136237722.cms\" />The Gukesh-Sindarov match has reached an exciting phase with both players seeking strategic opportunities. Gukesh's choice of the London system in Game 2 surprised many and led to an early draw. In Game 3, Gukesh made an unexpected move in the Berlin defence that caught Sindarov off guard. Both players displayed nearly flawless play, maintaining tension throughout the matches.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-can-derive-edge-from-game-3/articleshow/136237722.cms",
-         "pubDate" : "Sat, 28 Nov 2026 03:56:19",
-         "title" : "Gukesh can derive edge from Game 3"
-      },
-      {
          "description" : "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov&#39;s Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -792,14 +800,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-chess-world-championship-opening-ceremony",
          "pubDate" : "Sun, 22 Nov 2026 13:21:00",
          "title" : "Sindarov Gets White As Gukesh Vows To Win World Championship 'All Over Again'"
-      },
-      {
-         "description" : "GM Hikaru Nakamura&#39;s dynasty of dominance has been extended after he won his 75th career Bullet Brawl title on Saturday. With a score of 183, Nakamura was the convincing winner of $400 first prize. GM Arjun Erigaisi, who was Nakamura&#39;s most dange...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-21-2026",
-         "pubDate" : "Sat, 21 Nov 2026 21:10:00",
-         "title" : "Indomitable Nakamura Captures 75th Bullet Brawl Title"
       },
       {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
