@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 6 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
+         "pubDate" : "Thu, 03 Dec 2026 02:18:51",
+         "title" : "Daniel King analyses Game 7"
+      },
+      {
          "description" : " The seventh game of the World Chess Championship in Geneva was drawn in 48 moves. After losing two games in a row Gukesh still came for a fight. He chose the French Defence hoping for a sharp struggle. Sindarov tried to calm things down with the Exchange Variation but they still ended up playing an intricate game which required great accuracy. Sindarov keeps his two point lead, 4.5-2.5.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
