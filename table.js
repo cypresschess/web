@@ -1,4 +1,5 @@
 jtable([
+"KATY","2026-12-02","44","<a href=https://ratings.uschess.org/event/202612020033 target='_blank'>Katy Kids Chess Beginner Monthly Rated 11.29.26</a>",
 "HOUSTON","2026-11-29","14","<a href=https://ratings.uschess.org/event/202611290273 target='_blank'>Bellaire Sunday Swiss 2026.11.29</a>",
 "SPRING","2026-11-27","13","<a href=https://ratings.uschess.org/event/202611270233 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "CYPRESS","2026-11-27","13","<a href=https://ratings.uschess.org/event/202611270163 target='_blank'>Knights of Cypress</a>",
@@ -98,5 +99,4 @@ jtable([
 "HOUSTON","2026-09-05","9","<a href=https://ratings.uschess.org/event/202609050243 target='_blank'>chesspanda09052026saturday</a>",
 "CYPRESS","2026-09-04","49","<a href=https://ratings.uschess.org/event/202609040283 target='_blank'>Knights of Cypress</a>",
 "SPRING","2026-09-04","21","<a href=https://ratings.uschess.org/event/202609040273 target='_blank'>THE FRIDAY KNIGHTS</a>",
-"SUGAR LAND","2026-09-04","14","<a href=https://ratings.uschess.org/event/202609040233 target='_blank'>FBCC 2026 Labor Day Open</a>",
 ]);
