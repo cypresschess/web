@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "ECU Board meeting on 2nd December 2026 having considered the recent communications concerning the proposed Extraordinary General Assembly and subsequent electoral proceedings: voted on the following resolutions: &#160;(President and Secretary General abstained the voting) : Resolution 1 Protection of Electoral Integrity and Institutional Independence The ECU Board, This resolution is without prejudice to the legitimate statutory rights of ECU member federations and does not prejudge the findings of any competent disciplinary or judicial authority. Resolution 2 Confidence in the Elected []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/ecu-board-resolutions/",
+         "pubDate" : "Thu, 03 Dec 2026 12:25:41",
+         "title" : "ECU Board Resolutions"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136416834.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-vs-sindarov-world-chess-championship-2026-live-updates-d-gukesh-javokhir-sindarov-game-8-live-score-geneva-switzerland/liveblog/136416834.cms",
+         "pubDate" : "Thu, 03 Dec 2026 11:45:34",
+         "title" : "World Chess C'ship, Game 8: Can Gukesh launch a comeback with White vs Sindarov?"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136406197.cms\" />Defending champion D Gukesh is facing a tough challenge at the 2026 World Chess Championship after drawing Game 7 against Uzbek challenger Javokhir Sindarov on Thursday. The match now stands at 4.5-2.5 in Sindarov's favour, giving him a two-point lead. Sindarov had won Games 5 and 6 in a row, putting Gukesh under serious pressure.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -10,7 +26,7 @@ news_feed (
          "title" : "'You turn up and do things': Anand's advice to Gukesh amid World C'ship setback"
       },
       {
-         "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 6 in his video analysis.",
+         "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
@@ -466,14 +482,6 @@ news_feed (
          "title" : "Double gold for India! Ethan Vaz, Savitha Shri crowned World Junior Chess Champions"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136238050.cms\" />D Gukesh and Javokhir Sindarov are engaged in their ongoing World Chess Championship match with three consecutive draws. Both players are demonstrating caution and careful preparation instead of aggressive strategies. Gukesh's exceptional defensive skills have impressed Sindarov, who acknowledged the strong preparations of his opponent. As the competition proceeds into its next phase, there is anticipation for more intense games ahead.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-safety-first-for-gukesh-javokhir-sindarov/articleshow/136238050.cms",
-         "pubDate" : "Sat, 28 Nov 2026 04:13:38",
-         "title" : "World Chess Championship: Safety-first for Gukesh, Javokhir Sindarov"
-      },
-      {
          "description" : "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov&#39;s Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -896,14 +904,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/play-10-grandmasters-in-london/",
          "pubDate" : "Fri, 13 Nov 2026 17:19:00",
          "title" : "Play 10 Grandmasters in London"
-      },
-      {
-         "description" : "The European Youth Chess Championship 2026 concluded yesterday in Hersonissos, Crete, Greece with the magnificent Closing ceremony and Awarding of the Medalists and Winners. The Closing ceremony of the event was held in the open air, in the resort of Hotel Royal &#38; Imperial Belvedere, with spectacular acrobatic and dance performances. The ceremony was attended by the ECU President Mr. Zurab Azmaiparashvili, ECU Secretary General Mr. Theodoros Tsorbatzoglou, representative of the Cretan Periphery Mr. Georgis Pitsoulis, Tournament Director Mr. Nikos []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-youth-chess-champions-2026-crowned-in-crete/",
-         "pubDate" : "Fri, 13 Nov 2026 14:59:45",
-         "title" : "European Youth Chess Champions 2026 crowned"
       }
    ]
 }
