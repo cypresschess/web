@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136438030.cms\" />Game 8 Ends In 42-Move Draw, Challenger Sindarov 5-3 Ahead With Six Games To Go",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-the-clocks-ticking-on-gukeshs-title-hopes-sindarov-5-3-ahead-with-six-games-to-go/articleshow/136438030.cms",
+         "pubDate" : "Fri, 04 Dec 2026 02:28:08",
+         "title" : "World Chess C'ship: Clock's ticking on Gukesh's title hopes; Sindarov leads 5-3"
+      },
+      {
          "description" : " Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -10,12 +18,12 @@ news_feed (
          "title" : "Comfortable draw for Sindarov in Game 8 - 8"
       },
       {
-         "description" : "The eight game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
+         "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
          "pubDate" : "Thu, 03 Dec 2026 19:51:08",
-         "title" : "Daniel King analyses Game 8"
+         "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136428955.cms\" />In a gripping encounter, defending champion D Gukesh faced formidable challenges against Javokhir Sindarov in their World Chess Championship match. As Game 8 drew to a close, Gukesh could only secure a draw, leaving him two points behind his rival. Despite their closely matched strategies, neither player managed to secure a distinct advantage.",
@@ -80,6 +88,14 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
          "pubDate" : "Thu, 3 Dec 2026 00:25:00",
          "title" : "Gukesh steadies the ship with a draw in game 7 - 7"
+      },
+      {
+         "description" : "TLDR: Apply by January 15th. The form to submit is at https://forms.gle/drBqBbD3h8raanJV7 and all neccessary materials are listed below.If you are a current US Chess member and a high school junior or senior, you are eligible to apply for one of two scholarships: the National Scholar Chess Player Award or the 2027 Scholar Chess Player Ambassador Award, for players rated under 2000.The scholarships - five $1,500 National Scholar Awards and one $1,500 Ambassador Award - are provided by the US Chess Trust, with a generous supporting contribution from the National Scholastic Chess Foundation, to recognize and encourage outstanding high school students who promote a positive image of chess. Award",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/2027-scholar-chess-player-awards",
+         "pubDate" : "Thu, 03 Dec 2026 00:00:00",
+         "title" : "2027 Scholar Chess Player Awards"
       },
       {
          "description" : "Returning to the board after back-to-back losses and a much-needed day off, it was interesting to see which strategy GM Gukesh Dommaraju would choose: look for complications with the black pieces, or try to stop the bleeding with solid play? <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A revitalized Gukesh arrived at the board ready to fight. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> In a bit of a role reversal, GM Javokhir Sindarov was surprised by Gukesh's daring French Defense, angling for a solid line that avoided complications. As he explained, it is a long match and they will surprise each other at some point, so not every game n",
@@ -546,14 +562,6 @@ news_feed (
          "title" : "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136218577.cms\" />From Viswanathan Anand's lone breakthrough in 1988 to India's 100th Grandmaster in 2026: how one title became a chess revolution.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/toi-select/immersive-story/beyond-the-score/100-grandmasters-one-chess-revolution-/articleshow/136218577.cms",
-         "pubDate" : "Fri, 27 Nov 2026 11:20:29",
-         "title" : "India's century of chess Grandmasters: How a revolution unfolded over 38 years"
-      },
-      {
          "description" : "After GM Javokhir Sindarov set the pace during the first two rounds, the defending world champion GM Gukesh Dommaraju took control for the first time this match with an early surprise in Game 3. After a Berlin Defense in Round 1 and a London System in Round 2, we also left Europe for the first time as Gukesh opted for the Rio de Janeiro variation of the Ruy Lopez. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Chess.com's FM Mike \"Fun Master Mike\" Klein makes the opening move. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> On move five, Gukesh was the first to deviate from Game 1, choosing the second most frequent continuation in this positio",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -632,14 +640,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/world-chess-championship-off-to-a-promising-start",
          "pubDate" : "Wed, 25 Nov 2026 00:36:00",
          "title" : "World Chess Championship off to a promising start - 1"
-      },
-      {
-         "description" : "This week's puzzles come from the Group Stage of the Total Chess Pilot. Check out our coverage here, and find even more puzzles from this tournament in yesterday's Tactics Tuesday column. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study.",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wednesday-workout-total-chess-tour-pilot-group-stage",
-         "pubDate" : "Wed, 25 Nov 2026 00:00:00",
-         "title" : "Wednesday Workout: Total Chess Tour Pilot, Group Stage"
       },
       {
          "description" : "World Champion Gukesh Dommaraju played the London System in game two of the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov was ready. Once again, Gukesh fell behind on the clock, but just when Sindarov had gone for a ...",
