@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Following his victories in games five and six, Sindarov remains two points ahead on the scoreboard after signing draws on Wednesday and Thursday. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Fri, 04 Dec 2026 14:45:00",
+         "title" : "World Championship: Sindarov v. Gukesh - Game 9 Live!"
+      },
+      {
+         "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/applying-for-a-fide-id-change-of-url/",
+         "pubDate" : "Fri, 04 Dec 2026 13:57:12",
+         "title" : "Applying for a FIDE ID - change of URL"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136454131.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-world-chess-championship-2026-game-9/liveblog/136454131.cms",
+         "pubDate" : "Fri, 04 Dec 2026 12:34:27",
+         "title" : "Gukesh vs Sindarov Live, World Chess Championship 2026, Game 9"
+      },
+      {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 are set to commence tomorrow in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event will kick off with the European Rapid Chess Championship 2026 scheduled to take place on 5-6 December with the participation of nearly 700 players from 42 European federations. The Rapid competition will be played in 11 rounds, swiss system, with the time control of 15 minutes + 10 seconds increment. []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -40,6 +64,14 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
          "pubDate" : "Fri, 04 Dec 2026 00:00:00",
          "title" : "How To Watch FIDE World Championship 2026 Game 9"
+      },
+      {
+         "description" : "After a quick, relatively uneventful draw in Game 8, Jafar Reeves of Prime Chess asked the players would they would say to the fans who wanted to be entertained and are instead being subjected to (mostly) highly technical, level games. \"Get in line,\" GM Gukesh Dommaraju responded with a smile. After testing Sindarov a bit on Wednesday as Black, Gukesh again sought to deviate from theory early after 1. c4 c5 2. b3!?. But Sindarov found a very practical way to dry out the game and protect his lead. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Gukesh focuses before Thursday's game. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> To make things ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-8-get-line",
+         "pubDate" : "Fri, 04 Dec 2026 00:00:00",
+         "title" : "WCC Round 8: \"Get In Line!\""
       },
       {
          "description" : " Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41.",
@@ -506,14 +538,6 @@ news_feed (
          "title" : "Sindarov holds Gukesh with the Petroff Defence in Game 4 - 4"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136253857.cms\" />Defending champion D Gukesh and challenger Javokhir Sindarov drew Game 4 in the World Chess Championship. The match ended in a stalemate after 34 moves, leaving the overall score tied at 2-2. Neither player has achieved a decisive advantage in the first four games of the championship. Sindarov demonstrated patience despite facing clock pressure, managing to neutralise Gukesh's offensive moves.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/fourth-draw-in-a-row-gukesh-sindarov-remain-locked-at-2-2-after-game-4-of-world-chess-championship/articleshow/136253857.cms",
-         "pubDate" : "Sat, 28 Nov 2026 18:21:19",
-         "title" : "Fourth draw in a row! Gukesh, Sindarov remain locked at 2-2 after Game 4 of World C'ship"
-      },
-      {
          "description" : "I did it again. Six months of too much. And this month my brain sent the bill: headaches, nausea, trouble focusing, some days trouble seeing properly. You'd think a brain injury would teach you to slow down. It doesn't, not by itself. As soon as I felt a little better, I felt guilty for not []",
          "iconLink" : "https://cypresschess.github.io/web/studer.png",
          "iconName" : "Next Level<br>Chess",
@@ -570,14 +594,6 @@ news_feed (
          "title" : "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record"
       },
       {
-         "description" : "After GM Javokhir Sindarov set the pace during the first two rounds, the defending world champion GM Gukesh Dommaraju took control for the first time this match with an early surprise in Game 3. After a Berlin Defense in Round 1 and a London System in Round 2, we also left Europe for the first time as Gukesh opted for the Rio de Janeiro variation of the Ruy Lopez. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Chess.com's FM Mike \"Fun Master Mike\" Klein makes the opening move. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> On move five, Gukesh was the first to deviate from Game 1, choosing the second most frequent continuation in this positio",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-3-berlin-brazil-gukesh-unleashes-prep",
-         "pubDate" : "Fri, 27 Nov 2026 00:00:00",
-         "title" : "WCC Round 3: From Berlin to Brazil, Gukesh Unleashes Prep"
-      },
-      {
          "description" : " World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -608,14 +624,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/bjerre-haug-martinez-3-0-thursday-11-26-2026",
          "pubDate" : "Thu, 26 Nov 2026 13:00:00",
          "title" : "Scandinavian Stars Bjerre, Haug Join Martinez In 3 0 Thursday Triumph"
-      },
-      {
-         "description" : "While Tuesday's game saw a spirited fight despite an early queen trade and peaceful result, Wednesday gave us only a quick draw via threefold repetition on move 20. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> The first big surprise of the game came with GM Gukesh Dommaraju's 3. Bf4, as Gukesh hasn't played the London System in the last several years. It became a very common opening this decade, and its reputation as overly drawish is unearned. Instead, it is an interesting fighting choice in which both sides have many ways to deviate, a lot of which we will learn in today's annotations.However,",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-2-quick-trip-london",
-         "pubDate" : "Thu, 26 Nov 2026 00:00:00",
-         "title" : "WCC Round 2: A Quick Trip to London"
       },
       {
          "description" : " Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comfortably placed. Recognising this Gukesh chose a line that led to a three-fold repetition and a draw on move 20; the position was \"super-safe\" for both players according to Sindarov.",
