@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 are set to commence tomorrow in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event will kick off with the European Rapid Chess Championship 2026 scheduled to take place on 5-6 December with the participation of nearly 700 players from 42 European federations. The Rapid competition will be played in 11 rounds, swiss system, with the time control of 15 minutes + 10 seconds increment. []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess960-chess-championships-2026-start-in-portugal/",
+         "pubDate" : "Fri, 04 Dec 2026 09:35:41",
+         "title" : "European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 start in Portugal"
+      },
+      {
          "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -776,14 +784,6 @@ news_feed (
          "link" : "https://www.europechess.org/ecu-e-magazine-september-october-2026/",
          "pubDate" : "Thu, 19 Nov 2026 10:59:50",
          "title" : "ECU E-Magazine September & October 2026"
-      },
-      {
-         "description" : "The ECU Arbiters' Council has launched the 2027 Call of Interest for arbiters wishing to be appointed to European Championships. The Call of Interest has come in advance this year since the Council wishes to finalise all lists before Christmas 2026, in order to start appointing earlier in the 2027 beginning. For this reason, the window to apply has been reduced to 3 weeks and will expire on Saturday, December 5th. Deadline for submissions is: Saturday, 5 December 2026. Among []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/call-of-interest-for-ecu-arbiters-2027/",
-         "pubDate" : "Thu, 19 Nov 2026 09:40:27",
-         "title" : "Call of Interest for ECU Arbiters 2027"
       },
       {
          "description" : "The UK Chess Challenge has announced a new five-year partnership with the J.M. Mouskos Foundation. From 2027, the competition will be known as the Mouskos UK Chess Challenge. The ECF...",
