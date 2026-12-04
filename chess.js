@@ -2,12 +2,36 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
+         "pubDate" : "Fri, 04 Dec 2026 08:23:34",
+         "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136439902.cms\" />With six games left, Gukesh is running out of opportunities to turn the contest around. Sindarov holds a two-point lead and needs just 2.5 more points to win the title.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-shouldnt-be-wasting-games-gukeshs-warning-to-himself-as-sindarov-edges-closer-to-world-chess-championship-crown/articleshow/136439902.cms",
+         "pubDate" : "Fri, 04 Dec 2026 04:29:02",
+         "title" : "'I shouldn't be wasting games': Gukesh warns himself as Sindarov edges closer to crown"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136438030.cms\" />Game 8 Ends In 42-Move Draw, Challenger Sindarov 5-3 Ahead With Six Games To Go",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-the-clocks-ticking-on-gukeshs-title-hopes-sindarov-5-3-ahead-with-six-games-to-go/articleshow/136438030.cms",
          "pubDate" : "Fri, 04 Dec 2026 02:28:08",
          "title" : "World Chess C'ship: Clock's ticking on Gukesh's title hopes; Sindarov leads 5-3"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game nine on Friday, December 4, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads Gukes...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
+         "pubDate" : "Fri, 04 Dec 2026 00:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 9"
       },
       {
          "description" : " Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41.",
@@ -18,28 +42,12 @@ news_feed (
          "title" : "Comfortable draw for Sindarov in Game 8 - 8"
       },
       {
-         "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-         "pubDate" : "Thu, 03 Dec 2026 19:51:08",
-         "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136428955.cms\" />In a gripping encounter, defending champion D Gukesh faced formidable challenges against Javokhir Sindarov in their World Chess Championship match. As Game 8 drew to a close, Gukesh could only secure a draw, leaving him two points behind his rival. Despite their closely matched strategies, neither player managed to secure a distinct advantage.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-held-again-another-draw-leaves-champion-in-deep-trouble-against-sindarov/articleshow/136428955.cms",
          "pubDate" : "Thu, 03 Dec 2026 17:14:19",
          "title" : "World Chess C'ship: Gukesh held again! Draw leaves champion in trouble vs Sindarov"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Following his victories in games five and six, Sindarov remains two points ahead on the scoreboard after signing draws on Wednesday and Thursday. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Thu, 03 Dec 2026 14:45:00",
-         "title" : "World Championship: A safe draw with black for Sindarov"
       },
       {
          "description" : "ECU Board meeting on 2nd December 2026 having considered the recent communications concerning the proposed Extraordinary General Assembly and subsequent electoral proceedings: voted on the following resolutions: &#160;(President and Secretary General abstained the voting) : Resolution 1 Protection of Electoral Integrity and Institutional Independence The ECU Board, This resolution is without prejudice to the legitimate statutory rights of ECU member federations and does not prejudge the findings of any competent disciplinary or judicial authority. Resolution 2 Confidence in the Elected []",
@@ -62,7 +70,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/aarit-kapil-final-im-norm-funchal-open-2026",
-         "pubDate" : "Thu, 03 Dec 2026 07:52:12",
+         "pubDate" : "Thu, 03 Dec 2026 07:52:00",
          "title" : "11-Year-Old Aarit Kapil Scores Final IM Norm, Misses GM Norm Record By Half A Point"
       },
       {
@@ -514,14 +522,6 @@ news_feed (
          "title" : "London Chess Classic: Aronian defeats Adams, becomes sole leader"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136242369.cms\" />India scripted a historic double triumph at the 2026 FIDE World Junior Chess Championship in Caracas, as Ethan Vaz won the Open title with nine points and Savitha Shri claimed the Girls' crown with 9.5 points, remaining unbeaten. India achieved this feat for the first time since 2008. Their victories reflect years of dedication, family sacrifices and perseverance.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/double-gold-for-india-ethan-vaz-savitha-shri-crowned-world-junior-chess-champions/articleshow/136242369.cms",
-         "pubDate" : "Sat, 28 Nov 2026 08:24:14",
-         "title" : "Double gold for India! Ethan Vaz, Savitha Shri crowned World Junior Chess Champions"
-      },
-      {
          "description" : "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov&#39;s Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -728,14 +728,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-predictions",
          "pubDate" : "Mon, 23 Nov 2026 02:57:24",
          "title" : "Vishy Anand's Gukesh-Sindarov World Championship Predictions"
-      },
-      {
-         "description" : "GM Anna Muzychuk won the blitz portion of the WR Women&#39;s Chess Tour - Grand Final 2026 after defeating GM Kateryna Lagno 2.5-1.5 in the Final. Muzychuk leads the event, but there is a full rapid knockout tournament to go. The second and final day...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-wr-womens-chess-tour-grand-final-day-1",
-         "pubDate" : "Sun, 22 Nov 2026 13:59:00",
-         "title" : "Muzychuk Wins Blitz Portion Of WR Women's Chess Tour Grand Final"
       },
       {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
