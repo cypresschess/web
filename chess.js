@@ -2,12 +2,20 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Following his victories in games five and six, Sindarov remains two points ahead on the scoreboard after signing draws on Wednesday and Thursday. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136464083.cms\" />D Gukesh managed to secure a draw against Javokhir Sindarov during their ninth match of the FIDE World Championship. The Indian chess player faced significant challenges but recovered after Sindarov made critical mistakes. Both players exchanged pieces and sought advantages, resulting in a tactical and dramatic contest. Gukesh's draw keeps his hopes alive in the championship, although he remains under pressure.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-d-gukesh-survives-major-scare-to-escape-with-draw-against-javokhir-sindarov/articleshow/136464083.cms",
+         "pubDate" : "Fri, 04 Dec 2026 18:58:45",
+         "title" : "World Chess Championship: Gukesh survives major scare to escape with draw vs Sindarov"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after failing to make the most of clear winning chances in game nine. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Fri, 04 Dec 2026 14:45:00",
-         "title" : "World Championship: Sindarov v. Gukesh - Game 9 Live!"
+         "title" : "World Championship: Game nine, a double-edged battle, ends in a draw"
       },
       {
          "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
@@ -18,12 +26,12 @@ news_feed (
          "title" : "Applying for a FIDE ID - change of URL"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136454131.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-world-chess-championship-2026-game-9/liveblog/136454131.cms",
-         "pubDate" : "Fri, 04 Dec 2026 12:34:27",
-         "title" : "Gukesh vs Sindarov Live, World Chess Championship 2026, Game 9"
+         "description" : "World Champion Gukesh Dommaraju met 1.e4 with the risky 1...g6 in game nine of the Salesforce FIDE World Championship 2026 and got the huge fight he was playing for. It could, and perhaps should, have backfired, after Challenger GM Javokhir Sindar...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
+         "pubDate" : "Fri, 04 Dec 2026 10:00:00",
+         "title" : "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9"
       },
       {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 are set to commence tomorrow in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event will kick off with the European Rapid Chess Championship 2026 scheduled to take place on 5-6 December with the participation of nearly 700 players from 42 European federations. The Rapid competition will be played in 11 rounds, swiss system, with the time control of 15 minutes + 10 seconds increment. []",
@@ -32,6 +40,14 @@ news_feed (
          "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess960-chess-championships-2026-start-in-portugal/",
          "pubDate" : "Fri, 04 Dec 2026 09:35:41",
          "title" : "European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 start in Portugal"
+      },
+      {
+         "description" : "The world&#39;s two highest-rated players were the 3 0 Thursday winners on December 3. GM Magnus Carlsen took the first tournament of the day, but world number-two GM Hikaru Nakamura stole the show by winning the two remaining events, all wins coming ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/carlsen-nakamura-3-0-thursday-12-03-2026",
+         "pubDate" : "Fri, 04 Dec 2026 09:30:00",
+         "title" : "Nakamura Wins Double 3 0 Thursday, Carlsen Takes First Event Of December 3"
       },
       {
          "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
@@ -56,14 +72,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-the-clocks-ticking-on-gukeshs-title-hopes-sindarov-5-3-ahead-with-six-games-to-go/articleshow/136438030.cms",
          "pubDate" : "Fri, 04 Dec 2026 02:28:08",
          "title" : "World Chess C'ship: Clock's ticking on Gukesh's title hopes; Sindarov leads 5-3"
-      },
-      {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game nine on Friday, December 4, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads Gukes...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
-         "pubDate" : "Fri, 04 Dec 2026 00:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 9"
       },
       {
          "description" : "After a quick, relatively uneventful draw in Game 8, Jafar Reeves of Prime Chess asked the players would they would say to the fans who wanted to be entertained and are instead being subjected to (mostly) highly technical, level games. \"Get in line,\" GM Gukesh Dommaraju responded with a smile. After testing Sindarov a bit on Wednesday as Black, Gukesh again sought to deviate from theory early after 1. c4 c5 2. b3!?. But Sindarov found a very practical way to dry out the game and protect his lead. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Gukesh focuses before Thursday's game. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> To make things ",
@@ -738,14 +746,6 @@ news_feed (
          "title" : "Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs"
       },
       {
-         "description" : "We caught up with five-time World Champion Viswanathan Anand ahead of the 2026 World Chess Championship match between reigning World Champion Gukesh Dommaraju and challenger GM Javokhir Sindarov. With Sindarov coming off a spectacular Candidates v...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-predictions",
-         "pubDate" : "Mon, 23 Nov 2026 02:57:24",
-         "title" : "Vishy Anand's Gukesh-Sindarov World Championship Predictions"
-      },
-      {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
          "iconLink" : "https://cypresschess.github.io/web/studer.png",
          "iconName" : "Next Level<br>Chess",
@@ -824,14 +824,6 @@ news_feed (
          "link" : "https://nextlevelchess.com/losing-streak-dont-change-a-thing/",
          "pubDate" : "Sat, 14 Nov 2026 14:00:00",
          "title" : "Losing streak? Don't change a thing."
-      },
-      {
-         "description" : "Chess players will have the opportunity to play alongside ten grandmasters, including former World Blitz Champion Maxime Vachier-Lagrave, at the Royal Automobile Club in London on Saturday 6 March 2027....",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/play-10-grandmasters-in-london/",
-         "pubDate" : "Fri, 13 Nov 2026 17:19:00",
-         "title" : "Play 10 Grandmasters in London"
       }
    ]
 }
