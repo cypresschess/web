@@ -2,12 +2,20 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The 9th game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence. Daniel King shows the key moments of Game 9 in his video analysis.",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136469083.cms\" />Trailing 5-3, Reigning Champ Chooses Rare, Double-Edged Modern Defence",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-takes-risky-road-but-settles-for-draw-in-ninth-game/articleshow/136469083.cms",
+         "pubDate" : "Sat, 05 Dec 2026 02:23:33",
+         "title" : "World Chess C'ship: Gukesh takes risky road but settles for draw in ninth game"
+      },
+      {
+         "description" : "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King shows the key moments of Game 9 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
          "pubDate" : "Fri, 04 Dec 2026 22:04:46",
-         "title" : "Daniel King analyses game 9 of the match in Geneva"
+         "title" : "Daniel King analyses the very exciting game 9 from the match in Geneva"
       },
       {
          "description" : " Gukesh came prepared for a fight in game 9 but instead he almost lost in a very exciting game. Gukesh chose the Modern today in search of a sharp game, a decision that didn't surprise Sindarov given his opponent's need for a win. Gukesh was doing well for a time but went astray starting with 20...Kd7? They exchanged errors 25.Bd2?! Nh5?! and Sindarov was heading for a win when he played 32.e5? that led the game back to equality and a draw on move 41.",
@@ -18,12 +26,28 @@ news_feed (
          "title" : "Gukesh survives to fight another day after a wild game 9 - 9"
       },
       {
+         "description" : "Timur Turlov, the president of the International Chess Federation (FIDE), and his company Freedom Holding Corp., one of chess&#38;rsquo;s biggest financial backers, have been charged with fraud by the U.S. Securities and Exchange Commission (SEC). The...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
+         "pubDate" : "Fri, 04 Dec 2026 19:02:10",
+         "title" : "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136464083.cms\" />D Gukesh managed to secure a draw against Javokhir Sindarov during their ninth match of the FIDE World Championship. The Indian chess player faced significant challenges but recovered after Sindarov made critical mistakes. Both players exchanged pieces and sought advantages, resulting in a tactical and dramatic contest. Gukesh's draw keeps his hopes alive in the championship, although he remains under pressure.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-d-gukesh-survives-major-scare-to-escape-with-draw-against-javokhir-sindarov/articleshow/136464083.cms",
          "pubDate" : "Fri, 04 Dec 2026 18:58:45",
          "title" : "World Chess Championship: Gukesh survives major scare to escape with draw vs Sindarov"
+      },
+      {
+         "description" : "GM Nodirbek Abdusattorov won the Masters section of the London Chess Classic for the second straight year, finishing with 7/9&#38;nbsp;points. He finished undefeated, with wins over GMs Shreyas Royal, Gawain Jones, Levon Aronian, Andy Woodward, and Lu...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane",
+         "pubDate" : "Fri, 04 Dec 2026 18:25:00",
+         "title" : "Abdusattorov Wins London Chess Classic, Yip Scores 3rd GM Norm In Challengers"
       },
       {
          "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after failing to make the most of clear winning chances in game nine. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
@@ -530,14 +554,6 @@ news_feed (
          "title" : "WCC Round 4: Gukesh Applies Pressure"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136257479.cms\" />World Champion D Gukesh shared that he's on the mend from a mild cough during the championship. Since arriving in Geneva, he's feeling much better and is currently on medication. Looking ahead, he expects to shake off the cough shortly. His fourth game against Javokhir Sindarov ended in a draw after 34 moves, with Gukesh mentioning an unexpected opening move that didn't lead to an advantage.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/almost-fully-recovered-d-gukesh-gives-health-update-after-game-4-draw-against-sindarov/articleshow/136257479.cms",
-         "pubDate" : "Sat, 28 Nov 2026 23:32:59",
-         "title" : "'Almost fully recovered': Gukesh gives health update after Game 4 draw against Sindarov"
-      },
-      {
          "description" : "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -738,28 +754,12 @@ news_feed (
          "title" : "Mizzou Defeats UTD In Tiebreaks To Win Collegiate Chess League"
       },
       {
-         "description" : "GM Kateryna Lagno won the WR Women&#39;s Chess Tour - Grand Final 2026 on Monday after finishing second in both the rapid and blitz portions, clinching the inaugural title in the Semifinals. GM Anna Muzychuk won the blitz portion on Sunday, while IM C...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/lagno-wins-2026-wr-womens-chess-tour-grand-final",
-         "pubDate" : "Mon, 23 Nov 2026 12:29:00",
-         "title" : "🏆 Lagno Clinches WR Women's Chess Tour Grand Final, Yip Wins Rapid Portion"
-      },
-      {
          "description" : "European Chess Union The President Rainweidstrasse 2, CH-6333 H&uuml;nenberg See, Switzerland Geneva, 23 November 2026 To the Presidents and Delegates of the member federations of the European Chess Union By email The circulars of Mr. Malcolm Pein and Mr. Michael St&ouml;ttinger Dear Presidents, dear Delegates, On 21 November 2026, you received a circular from Mr. Malcolm Pein, wrongly dated 22 November, on English Chess Federation letterhead, inviting your federation to request an extraordinary General Assembly. On 22 November, Mr. Michael []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
          "link" : "https://www.europechess.org/ecu-president-letter-to-national-chess-federations/",
          "pubDate" : "Mon, 23 Nov 2026 12:15:49",
          "title" : "ECU President Letter to National Chess Federations"
-      },
-      {
-         "description" : "The much-anticipated Salesforce FIDE World Championship is about to start. This Tuesday, two stars from two of the world&#39;s strongest chess powerhouses will clash for the highest title in chess. On one side, Indian GM Gukesh Dommaraju will fight to...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/fide-world-championship-2026-twitch-drops",
-         "pubDate" : "Mon, 23 Nov 2026 09:00:00",
-         "title" : "Watch The Salesforce FIDE World Chess Championship On Twitch To Earn Exclusive Flairs"
       },
       {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
