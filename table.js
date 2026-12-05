@@ -1,6 +1,9 @@
 jtable([
+"CYPRESS","2026-12-04","52","<a href=https://ratings.uschess.org/event/202612040193 target='_blank'>Knights of Cypress</a>",
+"SPRING","2026-12-04","18","<a href=https://ratings.uschess.org/event/202612040153 target='_blank'>The Friday Knights</a>",
 "KATY","2026-12-02","44","<a href=https://ratings.uschess.org/event/202612020033 target='_blank'>Katy Kids Chess Beginner Monthly Rated 11.29.26</a>",
 "HOUSTON","2026-11-29","14","<a href=https://ratings.uschess.org/event/202611290273 target='_blank'>Bellaire Sunday Swiss 2026.11.29</a>",
+"SUGAR LAND","2026-11-27","15","<a href=https://ratings.uschess.org/event/202611270323 target='_blank'>THANKSGIVING OPEN</a>",
 "SPRING","2026-11-27","13","<a href=https://ratings.uschess.org/event/202611270233 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "CYPRESS","2026-11-27","13","<a href=https://ratings.uschess.org/event/202611270163 target='_blank'>Knights of Cypress</a>",
 "HOUSTON","2026-11-27","14","<a href=https://ratings.uschess.org/event/202611270073 target='_blank'>NOV27 DAYLIGHT SWISS</a>",
@@ -96,7 +99,4 @@ jtable([
 "HOUSTON","2026-09-07","4","<a href=https://ratings.uschess.org/event/202609070523 target='_blank'>SEPT11  DAYLIGHT SWISS</a>",
 "HOUSTON","2026-09-06","22","<a href=https://ratings.uschess.org/event/202609060193 target='_blank'>Bellaire Sunday Swiss 2026.09.06</a>",
 "HOUSTON","2026-09-06","23","<a href=https://ratings.uschess.org/event/202609060183 target='_blank'>$1,500 SEPTEMBER CHAMPIONSHIP 2026</a>",
-"HOUSTON","2026-09-05","9","<a href=https://ratings.uschess.org/event/202609050243 target='_blank'>chesspanda09052026saturday</a>",
-"CYPRESS","2026-09-04","49","<a href=https://ratings.uschess.org/event/202609040283 target='_blank'>Knights of Cypress</a>",
-"SPRING","2026-09-04","21","<a href=https://ratings.uschess.org/event/202609040273 target='_blank'>THE FRIDAY KNIGHTS</a>",
 ]);
