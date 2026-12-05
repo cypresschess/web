@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "I got tricked by my brain once again. On Monday I watched game 6 of the World Championship Match together with some students before a Junior Training. With the Engine on and hindsight bias, I saw 13&hellip;Rxf3!! and said \"how did Gukesh not see this coming?\". Knowing it was good, knowing Sindarov played it, knowing []",
+         "iconLink" : "https://cypresschess.github.io/web/studer.png",
+         "iconName" : "Next Level<br>Chess",
+         "link" : "https://nextlevelchess.com/hindsight-bias/",
+         "pubDate" : "Sat, 05 Dec 2026 14:17:16",
+         "title" : "Chess is easy (when you know the answer)"
+      },
+      {
          "description" : "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportunities to score a third victory in a sharp, double-edged position. The challenger retains his two-point lead going into Saturday's rest day, with five games remaining in the match. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -10,12 +18,28 @@ news_feed (
          "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
       },
       {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 10 on Sunday, December 6, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads by two ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1",
+         "pubDate" : "Sat, 05 Dec 2026 06:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 10"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136469083.cms\" />Trailing 5-3, Reigning Champ Chooses Rare, Double-Edged Modern Defence",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-takes-risky-road-but-settles-for-draw-in-ninth-game/articleshow/136469083.cms",
          "pubDate" : "Sat, 05 Dec 2026 02:23:33",
          "title" : "World Chess C'ship: Gukesh takes risky road but settles for draw in ninth game"
+      },
+      {
+         "description" : "Challengers: Yip Earns 3rd GM NormWith a round to spare, IM Carissa Yip earned her third GM norm on Thursday, Dec. 3 in the Challengers section of the 2026 XTX London Chess Classic. Despite a last-round loss to GM Rasmus Svane, Yip tied for first with 6&frac12;/9 and a 2680 performance rating, although Svane earned the qualification spot for next year's Masters section. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Carissa Yip! (Photo courtesy LCC/Lennart Ootes)<br> <br> <br> <br> Yip won all five of her games as White, including three of her first four rounds. After a clean win against the young English IM Supratit Banerjee in the opening round, Yip",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/carissa-yip-earns-3rd-gm-norm-2026-xtx-london-chess-classic",
+         "pubDate" : "Sat, 05 Dec 2026 00:00:00",
+         "title" : "Carissa Yip Earns 3rd GM Norm at 2026 XTX London Chess Classic"
       },
       {
          "description" : "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King shows the key moments of Game 9 in his video analysis.",
@@ -32,6 +56,14 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
          "pubDate" : "Fri, 4 Dec 2026 21:51:00",
          "title" : "Gukesh survives to fight another day after a wild game 9 - 9"
+      },
+      {
+         "description" : "World Champion Gukesh Dommaraju met 1.e4 with the risky 1...g6 in game nine of the Salesforce FIDE World Championship 2026 and got the huge fight he was playing for. It could, and perhaps should, have backfired, after Challenger GM Javokhir Sindar...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
+         "pubDate" : "Fri, 04 Dec 2026 21:00:00",
+         "title" : "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9"
       },
       {
          "description" : "GM Nodirbek Yakubboev emerged victorious in the final regular Freestyle Friday of 2026 on December 4, edging out GMs Pranav V, Parham Maghsoodloo, and Ian Nepomniachtchi on tiebreaks after all four players finished with 8.5/11. The Uzbek grandmas...",
@@ -72,14 +104,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/applying-for-a-fide-id-change-of-url/",
          "pubDate" : "Fri, 04 Dec 2026 13:57:12",
          "title" : "Applying for a FIDE ID - change of URL"
-      },
-      {
-         "description" : "World Champion Gukesh Dommaraju met 1.e4 with the risky 1...g6 in game nine of the Salesforce FIDE World Championship 2026 and got the huge fight he was playing for. It could, and perhaps should, have backfired, after Challenger GM Javokhir Sindar...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
-         "pubDate" : "Fri, 04 Dec 2026 10:00:00",
-         "title" : "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9"
       },
       {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 are set to commence tomorrow in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event will kick off with the European Rapid Chess Championship 2026 scheduled to take place on 5-6 December with the participation of nearly 700 players from 42 European federations. The Rapid competition will be played in 11 rounds, swiss system, with the time control of 15 minutes + 10 seconds increment. []",
@@ -554,14 +578,6 @@ news_feed (
          "title" : "'Chess is equal': Sindarov after 4th draw; Gukesh says 'a lot of more games to come'"
       },
       {
-         "description" : "Round 4 brought an interesting opening surprise with a cleverly hidden tactical idea by GM Gukesh Dommaraju and a composed defensive response from GM Javokhir Sindarov. The game ended in a draw, but the psychological battle between the two players was just as interesting as the chess itself. After four games, the tension in the match is slowly taking on a different dimension. Some spectators may be disappointed that neither player has really set the board on fire yet, but that doesn't mean the pressure isn't building. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> President Andre Vogtlin of the Swiss Chess Federation tries to take Gukesh out of prep w",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-4-gukesh-applies-pressure",
-         "pubDate" : "Sun, 29 Nov 2026 00:00:00",
-         "title" : "WCC Round 4: Gukesh Applies Pressure"
-      },
-      {
          "description" : "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -730,14 +746,6 @@ news_feed (
          "title" : "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1"
       },
       {
-         "description" : "The 2026 Salesforce FIDE World Championship also began on November 24, but Titled Tuesday continued apace, with its ongoing role in qualification for one of next year&#39;s biggest chess competitions, the 2027 Esports World Cup (EWC). GM Hikaru Nakamu...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-november-24-2026",
-         "pubDate" : "Tue, 24 Nov 2026 12:16:14",
-         "title" : "Nakamura Widens Lead In Esports World Cup Qualification Standings"
-      },
-      {
          "description" : " The World Chess Championship 2026 takes place Tue 24th November to Sat 12th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India faces challenger Javokhir Sindarov. I will have live moves. Sindarov has the white pieces in game one.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -824,22 +832,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/celebrating-the-ecf-awards-2026/",
          "pubDate" : "Sun, 15 Nov 2026 09:53:27",
          "title" : "Celebrating the ECF Awards 2026"
-      },
-      {
-         "description" : "The English Chess Federation is pleased to announce that Luis Fern&aacute;ndez Siles has won the ECF Book of the Year 2026 award for The Stories, Games, and Intrigues of Capablanca...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/ecf-book-of-the-year-2026-winner-announced/",
-         "pubDate" : "Sat, 14 Nov 2026 16:00:19",
-         "title" : "ECF Book of the Year 2026 - Winner Announced"
-      },
-      {
-         "description" : "just played a Padel tournament. And I realized how much of an advantage I have over people who never competed professionally. While this little tournament for me was nothing special compared to years competing professionally, for many, it is the only pressure in competitions they ever felt. So when under pressure, once they started losing []",
-         "iconLink" : "https://cypresschess.github.io/web/studer.png",
-         "iconName" : "Next Level<br>Chess",
-         "link" : "https://nextlevelchess.com/losing-streak-dont-change-a-thing/",
-         "pubDate" : "Sat, 14 Nov 2026 14:00:00",
-         "title" : "Losing streak? Don't change a thing."
       }
    ]
 }
