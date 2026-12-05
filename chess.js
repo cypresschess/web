@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & L&oacute;gica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young talents. The company's junior team also picked up two awards, while \"Xadrez Potiguar - Arte Aplicada Femenino\" secured the women's title. The organisers plan to expand the competition over the next four years. | Photos: Brazilian Chess Confederation (CBX)",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
+         "pubDate" : "Sat, 05 Dec 2026 18:30:00",
+         "title" : "Arte & L&oacute;gica win inaugural Brazilian Corporate Chess Championship"
+      },
+      {
+         "description" : "What have you always wanted to know about ChessBase? Come along to the World Championship stand and ask the experts. ChessBase not only provides coverage of the 2026 World Chess Championship between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov, with reports and grandmaster analysis of the games - it is also on site, answering questions about ChessBase products, running workshops and chatting with visitors. | Photos: Anastasia Corotcova, ChessBase (lead photo: Angelika Valkova introduces the ChessBase workshop) / Michal Walusza, FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
+         "pubDate" : "Sat, 05 Dec 2026 16:40:00",
+         "title" : "ChessBase on site: All about the new products at the World Championship stand in Geneva"
+      },
+      {
          "description" : "I got tricked by my brain once again. On Monday I watched game 6 of the World Championship Match together with some students before a Junior Training. With the Engine on and hindsight bias, I saw 13&hellip;Rxf3!! and said \"how did Gukesh not see this coming?\". Knowing it was good, knowing Sindarov played it, knowing []",
          "iconLink" : "https://cypresschess.github.io/web/studer.png",
          "iconName" : "Next Level<br>Chess",
@@ -32,6 +48,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-takes-risky-road-but-settles-for-draw-in-ninth-game/articleshow/136469083.cms",
          "pubDate" : "Sat, 05 Dec 2026 02:23:33",
          "title" : "World Chess C'ship: Gukesh takes risky road but settles for draw in ninth game"
+      },
+      {
+         "description" : "What a game! Trailing 5-3 after failing to generate any chances as White, GM Gukesh Dommaraju decided that it was time to spice things up with the Modern Defense. Gukesh wanted a complicated, double-edged game where he could create serious problems for GM Javokhir Sindarov, and despite the peaceful result, he most certainly got one. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Sindarov gets down to business against Gukesh's Modern Defense. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Beginning with 3. Nc3, Sindarov signaled an intention to enter into a sharp position with opposite-side castling, yet again demonstrating his preference for ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-9-gukesh-gambles",
+         "pubDate" : "Sat, 05 Dec 2026 00:00:00",
+         "title" : "WCC Round 9: Gukesh Gambles"
       },
       {
          "description" : "Challengers: Yip Earns 3rd GM NormWith a round to spare, IM Carissa Yip earned her third GM norm on Thursday, Dec. 3 in the Challengers section of the 2026 XTX London Chess Classic. Despite a last-round loss to GM Rasmus Svane, Yip tied for first with 6&frac12;/9 and a 2680 performance rating, although Svane earned the qualification spot for next year's Masters section. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Carissa Yip! (Photo courtesy LCC/Lennart Ootes)<br> <br> <br> <br> Yip won all five of her games as White, including three of her first four rounds. After a clean win against the young English IM Supratit Banerjee in the opening round, Yip",
@@ -496,14 +520,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/last-minute-entry-golden-finish-chess-prodigy-nakshatra-gumudavelly-makes-india-proud-on-world-stage/articleshow/136278698.cms",
          "pubDate" : "Mon, 30 Nov 2026 01:21:05",
          "title" : "Last-minute entry, golden finish: Nakshatra makes India proud on world stage"
-      },
-      {
-         "description" : "After four days of hard-fought draws, the decisive moment has finally arrived! GM Javokhir Sindarov scored the first win of the 2026 Salesforce FIDE World Championship, taking down GM Gukesh Dommaraju after a massive misevaluation from the reigning world champion. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A pleased Anish Giri after making the opening move 1. e4. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Following two games in which Gukesh employed the Berlin Defense against 1. e4, the moment for a surprise has finally arrived! Sindarov and his team decided to take a different route, opting for the R&eacute;ti/Zukertort System with 1",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-5-sindarov-strikes-first",
-         "pubDate" : "Mon, 30 Nov 2026 00:00:00",
-         "title" : "WCC Round 5: Sindarov Strikes First"
       },
       {
          "description" : "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza",
