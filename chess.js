@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 9th game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence. Daniel King shows the key moments of Game 9 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-8",
+         "pubDate" : "Fri, 04 Dec 2026 22:04:46",
+         "title" : "Daniel King analyses game 9 of the match in Geneva"
+      },
+      {
+         "description" : " Gukesh came prepared for a fight in game 9 but instead he almost lost in a very exciting game. Gukesh chose the Modern today in search of a sharp game, a decision that didn't surprise Sindarov given his opponent's need for a win. Gukesh was doing well for a time but went astray starting with 20...Kd7? They exchanged errors 25.Bd2?! Nh5?! and Sindarov was heading for a win when he played 32.e5? that led the game back to equality and a draw on move 41.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
+         "pubDate" : "Fri, 4 Dec 2026 21:51:00",
+         "title" : "Gukesh survives to fight another day after a wild game 9 - 9"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136464083.cms\" />D Gukesh managed to secure a draw against Javokhir Sindarov during their ninth match of the FIDE World Championship. The Indian chess player faced significant challenges but recovered after Sindarov made critical mistakes. Both players exchanged pieces and sought advantages, resulting in a tactical and dramatic contest. Gukesh's draw keeps his hopes alive in the championship, although he remains under pressure.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
