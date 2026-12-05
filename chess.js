@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportunities to score a third victory in a sharp, double-edged position. The challenger retains his two-point lead going into Saturday's rest day, with five games remaining in the match. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-9",
+         "pubDate" : "Sat, 05 Dec 2026 12:30:00",
+         "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136469083.cms\" />Trailing 5-3, Reigning Champ Chooses Rare, Double-Edged Modern Defence",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -38,7 +46,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
-         "pubDate" : "Fri, 04 Dec 2026 19:02:10",
+         "pubDate" : "Fri, 04 Dec 2026 19:02:00",
          "title" : "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges"
       },
       {
@@ -56,14 +64,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane",
          "pubDate" : "Fri, 04 Dec 2026 18:25:00",
          "title" : "Abdusattorov Wins London Chess Classic, Yip Scores 3rd GM Norm In Challengers"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after failing to make the most of clear winning chances in game nine. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Fri, 04 Dec 2026 14:45:00",
-         "title" : "World Championship: Game nine, a double-edged battle, ends in a draw"
       },
       {
          "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
