@@ -26,6 +26,14 @@ news_feed (
          "title" : "Gukesh survives to fight another day after a wild game 9 - 9"
       },
       {
+         "description" : "GM Nodirbek Yakubboev emerged victorious in the final regular Freestyle Friday of 2026 on December 4, edging out GMs Pranav V, Parham Maghsoodloo, and Ian Nepomniachtchi on tiebreaks after all four players finished with 8.5/11. The Uzbek grandmas...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/yakubboev-wins-freestyle-friday-dec-4-2026",
+         "pubDate" : "Fri, 04 Dec 2026 20:33:00",
+         "title" : "Yakubboev Claims First In Four-Way Freestyle Friday Tie"
+      },
+      {
          "description" : "Timur Turlov, the president of the International Chess Federation (FIDE), and his company Freedom Holding Corp., one of chess&#38;rsquo;s biggest financial backers, have been charged with fraud by the U.S. Securities and Exchange Commission (SEC). The...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -71,7 +79,7 @@ news_feed (
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
          "pubDate" : "Fri, 04 Dec 2026 10:00:00",
-         "title" : "Sindarov Misses Chance To Almost Clinch Match After Gukesh Goes All-Out In Game 9"
+         "title" : "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9"
       },
       {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 are set to commence tomorrow in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event will kick off with the European Rapid Chess Championship 2026 scheduled to take place on 5-6 December with the participation of nearly 700 players from 42 European federations. The Rapid competition will be played in 11 rounds, swiss system, with the time control of 15 minutes + 10 seconds increment. []",
@@ -744,14 +752,6 @@ news_feed (
          "link" : "https://www.europechess.org/world-chess-championship-match-2026-starts-in-switzerland/",
          "pubDate" : "Mon, 23 Nov 2026 15:02:40",
          "title" : "World Chess Championship Match 2026 starts in Switzerland"
-      },
-      {
-         "description" : "The University of Missouri (Mizzou) defeated the defending champions, University of Texas at Dallas (UTD) in an exciting final match of the Collegiate Chess League Fall 2026 (CCL). Mizzou couldn&#39;t hold onto their early lead, allowing the match to ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/ccl-finals-fall-2026",
-         "pubDate" : "Mon, 23 Nov 2026 12:45:00",
-         "title" : "Mizzou Defeats UTD In Tiebreaks To Win Collegiate Chess League"
       },
       {
          "description" : "European Chess Union The President Rainweidstrasse 2, CH-6333 H&uuml;nenberg See, Switzerland Geneva, 23 November 2026 To the Presidents and Delegates of the member federations of the European Chess Union By email The circulars of Mr. Malcolm Pein and Mr. Michael St&ouml;ttinger Dear Presidents, dear Delegates, On 21 November 2026, you received a circular from Mr. Malcolm Pein, wrongly dated 22 November, on English Chess Federation letterhead, inviting your federation to request an extraordinary General Assembly. On 22 November, Mr. Michael []",
