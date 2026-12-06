@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after failing to make the most of clear winning chances in game nine. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Sun, 06 Dec 2026 14:45:00",
+         "title" : "World Championship: Gukesh v. Sindarov - Game 10 Live!"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136500497.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-10/liveblog/136500497.cms",
+         "pubDate" : "Sun, 06 Dec 2026 12:36:16",
+         "title" : "Gukesh vs Sindarov Live, FIDE World Chess Championship, Game 10"
+      },
+      {
          "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -600,14 +616,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-4",
          "pubDate" : "Sun, 29 Nov 2026 06:50:00",
          "title" : "World Championship Game 4: A Petroff, cool opening ideas, a draw"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136259903.cms\" />India enjoyed a successful outing at the FIDE World Cadet Championship 2026 in Batumi, Georgia, with Sarbartho Mani and Nakshatra Gumudavelly winning gold in the Under-10 Open and Girls categories. Divi Bijesh added a bronze in the Under-12 Girls section. AICF President Nitin Narang congratulated the young players and praised their achievements on X.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/indias-next-chess-generation-shines-as-sarbartho-mani-and-nakshatra-gumudavelly-bag-gold-at-world-cadet-championship/articleshow/136259903.cms",
-         "pubDate" : "Sun, 29 Nov 2026 05:44:08",
-         "title" : "World Cadet: India's next chess generation shines as Mani, Gumudavelly bag gold"
       },
       {
          "description" : "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis.",
