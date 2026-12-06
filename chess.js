@@ -10,11 +10,19 @@ news_feed (
          "title" : "Abdusattorov and Svane clinch titles at London Chess Classic"
       },
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136492562.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-thrills-and-missed-chances-galore-in-third-phase/articleshow/136492562.cms",
+         "pubDate" : "Sun, 06 Dec 2026 03:32:03",
+         "title" : "World Chess Championship: Thrills and missed chances galore in third phase"
+      },
+      {
          "description" : "GM Hikaru Nakamura extended his remarkable tournament winning streak to eight straight Chess.com titled events, claiming first place in Saturday&#39;s Bullet Brawl&#38;nbsp;with an impressive score of 203. GM Arjun Erigaisi, who held the lead at the half...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-5-2026",
-         "pubDate" : "Sat, 05 Dec 2026 19:28:05",
+         "pubDate" : "Sat, 05 Dec 2026 19:28:00",
          "title" : "Nakamura Wins 8th Straight Titled Event With Commanding 203 Score"
       },
       {
@@ -608,14 +616,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
          "pubDate" : "Sun, 29 Nov 2026 02:27:52",
          "title" : "Daniel King analyses game 4 of the World Championship match"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136258307.cms\" />D Gukesh and Javokhir Sindarov settled for their fourth consecutive draw in Geneva after a tense Petroff opening encounter lasting under four hours. Gukesh secured a threefold repetition in 34 moves, leaving the 14-game match level at 2-2. Despite creating some pressure, neither player gained a decisive advantage. Ten games remain, with Sindarov playing White in Sunday's fifth game.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/chess-is-equal-if-both-sides-play-well-javokhir-sindarov-after-4th-draw-gukesh-says-a-lot-of-more-games-to-come/articleshow/136258307.cms",
-         "pubDate" : "Sun, 29 Nov 2026 02:09:09",
-         "title" : "'Chess is equal': Sindarov after 4th draw; Gukesh says 'a lot of more games to come'"
       },
       {
          "description" : "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi...",
