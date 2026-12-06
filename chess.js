@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final round, the decisive encounter in the Challengers tournament saw Rasmus Svane and Carissa Yip battle it out for first place. Yip had already secured her third GM norm, but it was Svane who took the tournament title. | Photo: Lennart Ootes / London Chess Classic",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/london-chess-classic-2026-9",
+         "pubDate" : "Sun, 06 Dec 2026 03:35:00",
+         "title" : "Abdusattorov and Svane clinch titles at London Chess Classic"
+      },
+      {
+         "description" : "GM Hikaru Nakamura extended his remarkable tournament winning streak to eight straight Chess.com titled events, claiming first place in Saturday&#39;s Bullet Brawl&#38;nbsp;with an impressive score of 203. GM Arjun Erigaisi, who held the lead at the half...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-5-2026",
+         "pubDate" : "Sat, 05 Dec 2026 19:28:05",
+         "title" : "Nakamura Wins 8th Straight Titled Event With Commanding 203 Score"
+      },
+      {
          "description" : "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & L&oacute;gica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young talents. The company's junior team also picked up two awards, while \"Xadrez Potiguar - Arte Aplicada Femenino\" secured the women's title. The organisers plan to expand the competition over the next four years. | Photos: Brazilian Chess Confederation (CBX)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -32,6 +48,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-9",
          "pubDate" : "Sat, 05 Dec 2026 12:30:00",
          "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
+      },
+      {
+         "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
+         "pubDate" : "Sat, 05 Dec 2026 08:00:00",
+         "title" : "Ask ChessBase on the Mac"
       },
       {
          "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 10 on Sunday, December 6, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads by two ...",
@@ -752,14 +776,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/chess-players-sought-for-coventry-university-research/",
          "pubDate" : "Tue, 24 Nov 2026 16:43:01",
          "title" : "Chess Players Sought for Coventry University Research"
-      },
-      {
-         "description" : "GM Javokhir Sindarov seemed to get the better of a tense opening battle in game one of the Salesforce FIDE World Championship 2026, but World Champion Gukesh Dommaraju survived pressure on the board and clock to make a draw. Sindarov, who faced th...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-1",
-         "pubDate" : "Tue, 24 Nov 2026 13:20:00",
-         "title" : "Gukesh Survives Pressure To Hold Sindarov To Draw In World Championship Game 1"
       },
       {
          "description" : " The World Chess Championship 2026 takes place Tue 24th November to Sat 12th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India faces challenger Javokhir Sindarov. I will have live moves. Sindarov has the white pieces in game one.",
