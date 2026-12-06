@@ -2,20 +2,20 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after failing to make the most of clear winning chances in game nine. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136508033.cms\" />D Gukesh faced Javokhir Sindarov in Game 10 of the World Chess Championship. Gukesh, playing with the white pieces, had a significant winning advantage during the match. However, he struggled with time pressure and allowed Sindarov to escape with a draw. The result results in Sindarov leading the championship 6-4 with four games remaining. Gukesh now needs victories in the upcoming games to retain his title.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-misses-golden-opportunity-against-sindarov-settles-for-draw-in-game-10-of-world-chess-championship/articleshow/136508033.cms",
+         "pubDate" : "Sun, 06 Dec 2026 18:44:01",
+         "title" : "Gukesh misses golden opportunity against Sindarov, settles for Draw in Game 10"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after escaping with a draw in game ten. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Sun, 06 Dec 2026 14:45:00",
-         "title" : "World Championship: Gukesh v. Sindarov - Game 10 Live!"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136500497.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-10/liveblog/136500497.cms",
-         "pubDate" : "Sun, 06 Dec 2026 12:36:16",
-         "title" : "Gukesh vs Sindarov Live, FIDE World Chess Championship, Game 10"
+         "title" : "World Championship: Gukesh misses chances in game ten"
       },
       {
          "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
@@ -42,12 +42,12 @@ news_feed (
          "title" : "World Chess Championship: Thrills and missed chances galore in third phase"
       },
       {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 10 on Sunday, December 6, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads by two ...",
+         "description" : "World Champion Gukesh Dommaraju sacrificed an exchange and was objectively winning for the first time in the Salesforce FIDE World Championship 2026, but GM Javokhir Sindarov fought back brilliantly in game 10. It was even Gukesh who had to play a...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1",
          "pubDate" : "Sun, 06 Dec 2026 02:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 10"
+         "title" : "Sindarov Survives Gukesh Onslaught In Game 10"
       },
       {
          "description" : "GM Hikaru Nakamura extended his remarkable tournament winning streak to eight straight Chess.com titled events, claiming first place in Saturday&#39;s Bullet Brawl&#38;nbsp;with an impressive score of 203. GM Arjun Erigaisi, who held the lead at the half...",
