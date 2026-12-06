@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
+         "pubDate" : "Sun, 06 Dec 2026 08:00:00",
+         "title" : "Ask ChessBase on the Mac"
+      },
+      {
          "description" : "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final round, the decisive encounter in the Challengers tournament saw Rasmus Svane and Carissa Yip battle it out for first place. Yip had already secured her third GM norm, but it was Svane who took the tournament title. | Photo: Lennart Ootes / London Chess Classic",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-thrills-and-missed-chances-galore-in-third-phase/articleshow/136492562.cms",
          "pubDate" : "Sun, 06 Dec 2026 03:32:03",
          "title" : "World Chess Championship: Thrills and missed chances galore in third phase"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 10 on Sunday, December 6, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads by two ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1",
+         "pubDate" : "Sun, 06 Dec 2026 02:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 10"
       },
       {
          "description" : "GM Hikaru Nakamura extended his remarkable tournament winning streak to eight straight Chess.com titled events, claiming first place in Saturday&#39;s Bullet Brawl&#38;nbsp;with an impressive score of 203. GM Arjun Erigaisi, who held the lead at the half...",
@@ -56,22 +72,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-9",
          "pubDate" : "Sat, 05 Dec 2026 12:30:00",
          "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
-      },
-      {
-         "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
-         "pubDate" : "Sat, 05 Dec 2026 08:00:00",
-         "title" : "Ask ChessBase on the Mac"
-      },
-      {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 10 on Sunday, December 6, at 9 a.m. ET / 15:00 CET /&#38;nbsp; 7:30 p.m. IST. Sindarov leads by two ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1",
-         "pubDate" : "Sat, 05 Dec 2026 06:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 10"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136469083.cms\" />Trailing 5-3, Reigning Champ Chooses Rare, Double-Edged Modern Defence",
@@ -856,14 +856,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/j-m-mouskos-foundation-to-sponsor-uk-chess-challenge/",
          "pubDate" : "Tue, 17 Nov 2026 09:20:32",
          "title" : "UK Chess Challenge and J.M. Mouskos Foundation announce five-year partnership"
-      },
-      {
-         "description" : "The English Chess Federation recognised the achievements and contributions of individuals, clubs and organisers across English chess at its Annual General Meeting on Saturday 14 November 2026. The ECF Awards...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/celebrating-the-ecf-awards-2026/",
-         "pubDate" : "Sun, 15 Nov 2026 09:53:27",
-         "title" : "Celebrating the ECF Awards 2026"
       }
    ]
 }
