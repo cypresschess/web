@@ -1,4 +1,8 @@
 jtable([
+"HOUSTON","2026-12-06","8","<a href=https://ratings.uschess.org/event/202612060263 target='_blank'>Bellaire Sunday Swiss 2026.12.06</a>",
+"HOUSTON","2026-12-06","21","<a href=https://ratings.uschess.org/event/202612060243 target='_blank'>Poison Pawns Club Championship 2026</a>",
+"HOUSTON","2026-12-05","19","<a href=https://ratings.uschess.org/event/202612051313 target='_blank'>VVM Open Dec 2026</a>",
+"HOUSTON","2026-12-05","360","<a href=https://ratings.uschess.org/event/202612051073 target='_blank'>MANDARIN IMMERSION MAGNET SCHOOL</a>",
 "CYPRESS","2026-12-04","52","<a href=https://ratings.uschess.org/event/202612040193 target='_blank'>Knights of Cypress</a>",
 "SPRING","2026-12-04","18","<a href=https://ratings.uschess.org/event/202612040153 target='_blank'>The Friday Knights</a>",
 "KATY","2026-12-02","44","<a href=https://ratings.uschess.org/event/202612020033 target='_blank'>Katy Kids Chess Beginner Monthly Rated 11.29.26</a>",
@@ -95,8 +99,4 @@ jtable([
 "HOUSTON","2026-09-12","14","<a href=https://ratings.uschess.org/event/202609120273 target='_blank'>chesspanda09132026saturday</a>",
 "SPRING","2026-09-11","30","<a href=https://ratings.uschess.org/event/202609110223 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "CYPRESS","2026-09-11","61","<a href=https://ratings.uschess.org/event/202609110203 target='_blank'>Knights of Cypress</a>",
-"SUGAR LAND","2026-09-11","22","<a href=https://ratings.uschess.org/event/202609110163 target='_blank'>FBCC 2026 Waffle Week Open</a>",
-"HOUSTON","2026-09-07","4","<a href=https://ratings.uschess.org/event/202609070523 target='_blank'>SEPT11  DAYLIGHT SWISS</a>",
-"HOUSTON","2026-09-06","22","<a href=https://ratings.uschess.org/event/202609060193 target='_blank'>Bellaire Sunday Swiss 2026.09.06</a>",
-"HOUSTON","2026-09-06","23","<a href=https://ratings.uschess.org/event/202609060183 target='_blank'>$1,500 SEPTEMBER CHAMPIONSHIP 2026</a>",
 ]);
