@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after escaping with a draw in game ten. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Mon, 07 Dec 2026 14:45:00",
+         "title" : "World Championship: Sindarov v. Gukesh - Game 11 Live!"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136529101.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-11/liveblog/136529101.cms",
+         "pubDate" : "Mon, 07 Dec 2026 12:11:47",
+         "title" : "Gukesh vs Sindarov World Chess Championship, Game 11"
+      },
+      {
          "description" : " The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 2026: Rasmus Svane edged out Carissa Yip on tie-break after defeating her in the final round, both scored 6&frac12;/9. Yip did score her third and final GM norm. In the Swiss 2026: Marc Andria Maurizzi, Brandon Jacobson, Jules Moussard and Svyatoslav Bazakutsa all scored 7/9. The Super Rapid was held over the final weekend. 800 players in one section and in the early rounds the stars met players who normally wouldn't get the chance. Magnus ",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -10,12 +26,12 @@ news_feed (
          "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
       },
       {
-         "description" : "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained chances of his own before the contenders agreed to a draw on move 43. Another enthralling encounter leaves Sindarov with a two-point lead and four games remaining in the match. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-10",
-         "pubDate" : "Mon, 07 Dec 2026 08:20:00",
-         "title" : "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm"
+         "description" : "Chess is an individual game&#38;mdash;but it doesn&#39;t have to feel lonely. Celebrate the social side of chess with Chess.com&#39;s new activity feed. Keep up with your friends&#39; brilliant moves, impressive win streaks, puzzle milestones, rating gains, and m...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-activity-feed",
+         "pubDate" : "Mon, 07 Dec 2026 08:00:00",
+         "title" : "Celebrate Your Community's Chess Highlights With Our New Activity Feed"
       },
       {
          "description" : "The inaugural edition of European Chess Union's groundbreaking new club competition the European Chess Superleague will take place from 2-10 February 2027 in Bucharest, Romania, &#160;in partnership with Super Foundation (Romania) and the Romanian Chess Federation. Designed to sit at the very pinnacle of European club chess, the Superleague will bring together eight elite teams competing in a full Round Robin format across seven rounds, with no rest day. Participation in the European Chess Superleague was determined by []",
@@ -24,6 +40,30 @@ news_feed (
          "link" : "https://www.europechess.org/european-chess-superleague-2027-invitation/",
          "pubDate" : "Mon, 07 Dec 2026 07:06:03",
          "title" : "European Chess Superleague 2027 - Invitation"
+      },
+      {
+         "description" : "One December 6, the Chess.com community reached a milestone: 300 million members. If it seems as if we just celebrated a mark like this, that may be because we achieved 250,000,000 in February. With up to 500,000 people or more joining every day, ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/chesscom-reaches-300-million-members",
+         "pubDate" : "Mon, 07 Dec 2026 06:39:27",
+         "title" : "Chess.com Surpasses 300 Million Members"
+      },
+      {
+         "description" : "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained chances of his own before the contenders agreed to a draw on move 43. Another enthralling encounter leaves Sindarov with a two-point lead and four games remaining in the match. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-10",
+         "pubDate" : "Mon, 07 Dec 2026 06:20:00",
+         "title" : "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm"
+      },
+      {
+         "description" : "Eleven-year-old British chess prodigy IM Bodhana Sivanandan can now officially call herself an international master after FIDE confirmed her title at the end of November. Last week her incredible achievements also earned her a &#38;pound;100,000 (~$13...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/bodhana-sivanandan-im-title-funding-demis-hassabis",
+         "pubDate" : "Mon, 07 Dec 2026 05:23:00",
+         "title" : "Bodhana Confirmed As Youngest Female IM Ever, Secures $130,000 Backing"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136514015.cms\" />The Indian champion failed to win a more decisive initiative after a draw was agreed in the 10th game of the World Chess Championship at Geneva on Sunday.",
@@ -610,14 +650,6 @@ news_feed (
          "title" : "How Gukesh became his worst enemy, blundered, and lost first game against Sindarov"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136278698.cms\" />Nakshatra Gumudavelly received an unexpected opportunity earlier this month, and the Bengaluru youngster made the most of it on the biggest stage of her young career.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/last-minute-entry-golden-finish-chess-prodigy-nakshatra-gumudavelly-makes-india-proud-on-world-stage/articleshow/136278698.cms",
-         "pubDate" : "Mon, 30 Nov 2026 01:21:05",
-         "title" : "Last-minute entry, golden finish: Nakshatra makes India proud on world stage"
-      },
-      {
          "description" : "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -762,36 +794,12 @@ news_feed (
          "title" : "European Corporate Chess Championship 2026 starts in France"
       },
       {
-         "description" : "World Champion Gukesh Dommaraju&#39;s early surprise of playing the Rio de Janeiro Variation of the Berlin gave him a 50-minute lead on the clock, with GM Javokhir Sindarov ultimately reaching move 40 with just six seconds to spare. The game was a thr...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-3",
-         "pubDate" : "Thu, 26 Nov 2026 13:30:00",
-         "title" : "Gukesh, Sindarov Both Push For Win As Game 3 Ends In Thrilling Draw"
-      },
-      {
-         "description" : "GM Jonas Buhl Bjerre, IM Havard Haug, and GM Jose Martinez were all outright victors of the November 26 3 0 Thursday events, each winning with commanding scores of 10/11. Bjerre&#39;s win was particularly special as it was his first title, and the fi...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/bjerre-haug-martinez-3-0-thursday-11-26-2026",
-         "pubDate" : "Thu, 26 Nov 2026 13:00:00",
-         "title" : "Scandinavian Stars Bjerre, Haug Join Martinez In 3 0 Thursday Triumph"
-      },
-      {
          "description" : " Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comfortably placed. Recognising this Gukesh chose a line that led to a three-fold repetition and a draw on move 20; the position was \"super-safe\" for both players according to Sindarov.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
          "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
          "pubDate" : "Wed, 25 Nov 2026 19:12:00",
          "title" : "Gukesh's London System doesn't surprise Sindarov - 2"
-      },
-      {
-         "description" : "GMs Nodirbek Abdusattorov and Andy Woodward started with wins in round one of the XTX Markets London Chess Classic 2026 on Wednesday. Defending Champion Abdusattorov (with White) defeated GM Shreyas Royal in a Benoni pawn structure with reversed c...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-london-chess-classic-round-1",
-         "pubDate" : "Wed, 25 Nov 2026 14:38:00",
-         "title" : "Abdusattorov, Woodward Start With Wins In London Chess Classic"
       },
       {
          "description" : " Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find good moves. The players eventually steered the game towards a well-played draw.",
