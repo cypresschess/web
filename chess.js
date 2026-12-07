@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 9 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
+         "pubDate" : "Mon, 07 Dec 2026 00:57:56",
+         "title" : "Daniel King analyses game 10 from the match in Geneva"
+      },
+      {
+         "description" : " Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he found himself fighting to hold the draw before the players repeated moves on move 43.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-misses-his-first-true-winning-chances-of-the-match",
+         "pubDate" : "Sun, 6 Dec 2026 23:46:00",
+         "title" : "Gukesh misses his first true winning chances of the match - 10"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136508033.cms\" />D Gukesh faced Javokhir Sindarov in Game 10 of the World Chess Championship. Gukesh, playing with the white pieces, had a significant winning advantage during the match. However, he struggled with time pressure and allowed Sindarov to escape with a draw. The result results in Sindarov leading the championship 6-4 with four games remaining. Gukesh now needs victories in the upcoming games to retain his title.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -42,7 +58,7 @@ news_feed (
          "title" : "World Chess Championship: Thrills and missed chances galore in third phase"
       },
       {
-         "description" : "World Champion Gukesh Dommaraju sacrificed an exchange and was objectively winning for the first time in the Salesforce FIDE World Championship 2026, but GM Javokhir Sindarov fought back brilliantly in game 10. It was even Gukesh who had to play a...",
+         "description" : "World Champion Gukesh Dommaraju sacrificed an exchange and was objectively winning for the first time in the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov fought back brilliantly in game 10. It was even Gukesh who ha...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1",
