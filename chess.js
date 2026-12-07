@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136514015.cms\" />The Indian champion failed to win a more decisive initiative after a draw was agreed in the 10th game of the World Chess Championship at Geneva on Sunday.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-sindarov-defies-gukeshs-hard-press-moves-within-touching-distance-of-title/articleshow/136514015.cms",
+         "pubDate" : "Mon, 07 Dec 2026 03:48:54",
+         "title" : "World Chess C'ship: Sindarov defies Gukesh, moves within touching distance of title"
+      },
+      {
          "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 9 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -600,14 +608,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
          "pubDate" : "Sun, 29 Nov 2026 21:53:00",
          "title" : "Gukesh's carelessness in time trouble costs him game 5 - 5"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136274003.cms\" />Javokhir Sindarov has triumphed over D Gukesh in an intense Game 5 of their championship, securing a 3-2 advantage in the overall 14-game series. This match showcased an intriguing rook endgame, emphasizing Sindarov's tactical brilliance. After a series of four draws, this pivotal victory could redefine the competition. Gukesh's next move will be crucial as he seeks to regain momentum in the ensuing games.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-beats-d-gukesh-in-game-5-to-take-lead-in-world-chess-championship/articleshow/136274003.cms",
-         "pubDate" : "Sun, 29 Nov 2026 18:33:11",
-         "title" : "Javokhir Sindarov beats D Gukesh in Game 5 to take lead in World Chess Championship"
       },
       {
          "description" : "The 7th European Small Nations Individual Chess Championship and the 3rd European Small Nations Individual Women's Chess Championship took place from 21-29 November in Monte-Carlo, Monaco. The events were played as 10-player round-robin tournaments with the players representing the following federations: Andorra, Liechtenstein, Cyprus, Luxembourg, Faroe Islands, Malta, Guernsey, Monaco, Jersey, and San Marino. After nine played rounds in the Open event, FM Nicolas Bourg (LUX, 2293) emerged as the sole winner with the score of 7/9 points. FM Ribera []",
