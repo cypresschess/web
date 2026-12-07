@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained chances of his own before the contenders agreed to a draw on move 43. Another enthralling encounter leaves Sindarov with a two-point lead and four games remaining in the match. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-10",
+         "pubDate" : "Mon, 07 Dec 2026 08:20:00",
+         "title" : "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm"
+      },
+      {
+         "description" : "The inaugural edition of European Chess Union's groundbreaking new club competition the European Chess Superleague will take place from 2-10 February 2027 in Bucharest, Romania, &#160;in partnership with Super Foundation (Romania) and the Romanian Chess Federation. Designed to sit at the very pinnacle of European club chess, the Superleague will bring together eight elite teams competing in a full Round Robin format across seven rounds, with no rest day. Participation in the European Chess Superleague was determined by []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-chess-superleague-2027-invitation/",
+         "pubDate" : "Mon, 07 Dec 2026 07:06:03",
+         "title" : "European Chess Superleague 2027 - Invitation"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136514015.cms\" />The Indian champion failed to win a more decisive initiative after a draw was agreed in the 10th game of the World Chess Championship at Geneva on Sunday.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -10,12 +26,20 @@ news_feed (
          "title" : "World Chess C'ship: Sindarov defies Gukesh, moves within touching distance of title"
       },
       {
-         "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 9 in his video analysis.",
+         "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 10 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
          "pubDate" : "Mon, 07 Dec 2026 00:57:56",
          "title" : "Daniel King analyses game 10 from the match in Geneva"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 11 on Monday, December 7, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. With four games to go, the m...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
+         "pubDate" : "Mon, 07 Dec 2026 00:23:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 11"
       },
       {
          "description" : " Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he found himself fighting to hold the draw before the players repeated moves on move 43.",
@@ -32,14 +56,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-misses-golden-opportunity-against-sindarov-settles-for-draw-in-game-10-of-world-chess-championship/articleshow/136508033.cms",
          "pubDate" : "Sun, 06 Dec 2026 18:44:01",
          "title" : "Gukesh misses golden opportunity against Sindarov, settles for Draw in Game 10"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov remains two points ahead on the scoreboard after escaping with a draw in game ten. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Sun, 06 Dec 2026 14:45:00",
-         "title" : "World Championship: Gukesh misses chances in game ten"
       },
       {
          "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
@@ -786,14 +802,6 @@ news_feed (
          "title" : "World Chess Championship off to a promising start - 1"
       },
       {
-         "description" : "World Champion Gukesh Dommaraju played the London System in game two of the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov was ready. Once again, Gukesh fell behind on the clock, but just when Sindarov had gone for a ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-2",
-         "pubDate" : "Tue, 24 Nov 2026 23:56:00",
-         "title" : "Gukesh-Sindarov Game 2 Ends Abruptly In 20-Move London System Draw"
-      },
-      {
          "description" : "Coventry University MSc Psychology student Steven Mayne is seeking experienced competitive chess players, including titled players, for a research study exploring mental health help-seeking and competitive pressure in individual and...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -864,14 +872,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/two-bronze-medals-for-england-at-the-european-youth-championships/",
          "pubDate" : "Thu, 19 Nov 2026 13:07:51",
          "title" : "Two Bronze medals for England at the European Youth Championships"
-      },
-      {
-         "description" : "The ECU E-Magazine September &#38; October 2026 is out! In this edition of the ECU E-Magazine you may read about: The ECU E-Magazine can be read online with interactive links through the following link, or it can be downloaded below in PDF format.",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/ecu-e-magazine-september-october-2026/",
-         "pubDate" : "Thu, 19 Nov 2026 10:59:50",
-         "title" : "ECU E-Magazine September & October 2026"
       },
       {
          "description" : "The UK Chess Challenge has announced a new five-year partnership with the J.M. Mouskos Foundation. From 2027, the competition will be known as the Mouskos UK Chess Challenge. The ECF...",
