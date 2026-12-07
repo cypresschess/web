@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : " The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 2026: Rasmus Svane edged out Carissa Yip on tie-break after defeating her in the final round, both scored 6&frac12;/9. Yip did score her third and final GM norm. In the Swiss 2026: Marc Andria Maurizzi, Brandon Jacobson, Jules Moussard and Svyatoslav Bazakutsa all scored 7/9. The Super Rapid was held over the final weekend. 800 players in one section and in the early rounds the stars met players who normally wouldn't get the chance. Magnus ",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
+         "pubDate" : "Mon, 7 Dec 2026 09:52:00",
+         "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
+      },
+      {
          "description" : "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained chances of his own before the contenders agreed to a draw on move 43. Another enthralling encounter leaves Sindarov with a two-point lead and four games remaining in the match. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -776,14 +784,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
          "pubDate" : "Wed, 25 Nov 2026 19:12:00",
          "title" : "Gukesh's London System doesn't surprise Sindarov - 2"
-      },
-      {
-         "description" : " The 16th XTX Markets London Chess Classic takes place Tue 24th Nov to Mon 7th Dec 2026. Masters: Vasyl Ivanchuk, Gawain Maroroa Jones, Nodirbek Abdusattorov, Levon Aronian, Ihor Samunenkov, Andy Woodward, Luke J McShane, Shreyas Royal, Michael Adams, Sarin Nihal. Challengers: Carissa Yip, Rinat Jumabayev, Daniel H Fernandez, Dronavalli Harika, Eytan Rozen, Harry Grieve, Roman Dehtiarov, Mateusz Bartel, Rasmus Svane, Supratit Banerjee. On the final weekend is the Super-Rapid tournament where Magnus Carlsen is the major attraction returning to London after many years.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
-         "pubDate" : "Wed, 25 Nov 2026 17:21:00",
-         "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
       },
       {
          "description" : "GMs Nodirbek Abdusattorov and Andy Woodward started with wins in round one of the XTX Markets London Chess Classic 2026 on Wednesday. Defending Champion Abdusattorov (with White) defeated GM Shreyas Royal in a Benoni pawn structure with reversed c...",
