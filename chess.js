@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136555688.cms\" />As Gukesh pushed his passed pawn closer to promotion in the endgame, the commentators switched from Spanish to an exaggerated Indian accent. They made remarks including \"curry masala for dinner\", \"quick curry\" and \"people from Delhi are cheating\". The comments drew criticism, with several viewers questioning the language and tone used during the broadcast.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/curry-masala-to-people-from-delhi-are-cheating-spanish-commentators-racist-remarks-during-gukesh-game-spark-row/articleshow/136555688.cms",
+         "pubDate" : "Tue, 08 Dec 2026 09:52:01",
+         "title" : "Spanish commentators' racist remarks during Gukesh vs Sindarov game spark row"
+      },
+      {
          "description" : "The European Amateur Chess Championship 2027 will take place from 5-14 March, 2027 at the Rikli Balance Hotel Congress Centre, located in the heart of Bled, Slovenia! The event will feature the Rapid and the Standard Championship, and is part of the Bled Chess Festival 2027. European Amateur Rapid Chess Championship 2027 The event will commence with the European Amateur Rapid Chess Championship 2027 scheduled from 5-8 March 2027. The Rapid championship will be played in three rating categories: U1700, []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
          "link" : "https://www.europechess.org/european-amateur-chess-championship-2027-invitation/",
          "pubDate" : "Tue, 08 Dec 2026 07:42:29",
          "title" : "European Amateur Chess Championship 2027 - Invitation"
+      },
+      {
+         "description" : "GMs Parham Maghsoodloo and Alexandra Kosteniuk have secured places in the 2027 FIDE Freestyle Chess World Championships after winning the first of two online qualifiers. Maghsoodloo defeated GM Sam Sevian 2-0 in the Open final, while Kosteniuk ove...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/maghsoodloo-kosteniuk-qualify-for-2027-fide-freestyle-world-championship",
+         "pubDate" : "Tue, 08 Dec 2026 04:03:00",
+         "title" : "Maghsoodloo, Kosteniuk Qualify As 2027 Freestyle World Championships Are Postponed"
       },
       {
          "description" : "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis.",
@@ -626,14 +642,6 @@ news_feed (
          "title" : "Sindarov senses his chance and moves in for the kill - 6"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136304496.cms\" />In a gripping encounter, Indian Grandmaster D Gukesh suffered a setback against Uzbek player Javokhir Sindarov in Game 6, ultimately resigning after the 25th move. This loss puts Sindarov ahead 4-2 in the match. Starting with a Sicilian Defence, Gukesh's aggressive strategy faltered when Sindarov executed a critical rook sacrifice, maintaining relentless pressure. Gukesh must now navigate a difficult road to keep his championship aspirations alive.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-resigns-after-25th-move-in-whites-trails-2-4-against-javokhir-sindarov-in-world-chess-championship/articleshow/136304496.cms",
-         "pubDate" : "Mon, 30 Nov 2026 17:47:31",
-         "title" : "Gukesh resigns with White, trails 2-4 vs Sindarov after Game 6 at World Championship"
-      },
-      {
          "description" : "The new English Chess Federation (ECF) Junior Academy, beginning in January 2027, is the successor of the preceding ECF Academy (2015-22), and aims to build on the successfully tried and...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -778,14 +786,6 @@ news_feed (
          "title" : "London Chess Classic: Aronian defeats Adams, becomes sole leader"
       },
       {
-         "description" : "World Champion Gukesh Dommaraju again sprang a surprise on move five, this time with White against GM Javokhir Sindarov&#39;s Petroff Defense, but the challenger stayed calm, found all the necessary moves, and it was ultimately Gukesh who claimed a fo...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-4",
-         "pubDate" : "Sat, 28 Nov 2026 03:30:00",
-         "title" : "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise"
-      },
-      {
          "description" : "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and a Chess Olympiad. Moreover, a Candidates Tournament held there remains one of the great tournaments in chess history to this day. | Photos: Dagobert Kohlmeyer / Dutch National Archives (cover photo: 1953 Candidates Tournament in Zurich) / Maia Chiburdanidze's private archive / Biel Chess Festival",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -896,14 +896,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/two-bronze-medals-for-england-at-the-european-youth-championships/",
          "pubDate" : "Thu, 19 Nov 2026 13:07:51",
          "title" : "Two Bronze medals for England at the European Youth Championships"
-      },
-      {
-         "description" : "The UK Chess Challenge has announced a new five-year partnership with the J.M. Mouskos Foundation. From 2027, the competition will be known as the Mouskos UK Chess Challenge. The ECF...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/j-m-mouskos-foundation-to-sponsor-uk-chess-challenge/",
-         "pubDate" : "Tue, 17 Nov 2026 09:20:32",
-         "title" : "UK Chess Challenge and J.M. Mouskos Foundation announce five-year partnership"
       }
    ]
 }
