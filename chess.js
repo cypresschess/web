@@ -2,12 +2,20 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The European Amateur Chess Championship 2027 will take place from 5-14 March, 2027 at the Rikli Balance Hotel Congress Centre, located in the heart of Bled, Slovenia! The event will feature the Rapid and the Standard Championship, and is part of the Bled Chess Festival 2027. European Amateur Rapid Chess Championship 2027 The event will commence with the European Amateur Rapid Chess Championship 2027 scheduled from 5-8 March 2027. The Rapid championship will be played in three rating categories: U1700, []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-amateur-chess-championship-2027-invitation/",
+         "pubDate" : "Tue, 08 Dec 2026 07:42:29",
+         "title" : "European Amateur Chess Championship 2027 - Invitation"
+      },
+      {
          "description" : "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
          "pubDate" : "Tue, 08 Dec 2026 03:40:30",
-         "title" : "Daniel King analyses game 11 from the match in Geneva"
+         "title" : "Daniel King analyses Gukesh's first victory in Geneva"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136546146.cms\" />FIDE president Timur Turlov is facing a no-confidence push following a US SEC lawsuit accusing his company, Freedom Holding, of misleading investors. The allegations have raised concerns over FIDE's financial dependence on its biggest sponsor. While several national federations are demanding his resignation, Turlov has rejected the charges and vowed to stay on. His removal requires support from at least 40 federations and a two-thirds majority vote.",
@@ -24,6 +32,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-finally-wins-how-world-champion-stunned-javokhir-sindarov-dealt-him-a-birthday-eve-blow/articleshow/136545816.cms",
          "pubDate" : "Tue, 08 Dec 2026 02:22:23",
          "title" : "Gukesh finally wins! How world champion stunned Sindarov with a birthday-eve blow"
+      },
+      {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 12 on Tuesday, December 8, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. After winning game 11, Guke...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
+         "pubDate" : "Mon, 07 Dec 2026 23:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 12"
       },
       {
          "description" : " Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play.",
@@ -770,14 +786,6 @@ news_feed (
          "title" : "Sindarov Holds Draw In Game 4 As Gukesh Again Springs Early Surprise"
       },
       {
-         "description" : "GM Hikaru Nakamura turned up at the Freestyle Friday on November 27 and won the event with a 10/11 score after saving himself from many tough situations, while GM Sina Movahed, IM Sergey Sklokin-Bagiyan, and FM Artin Ashraf all improved their chan...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/freestyle-friday-november-27-2026",
-         "pubDate" : "Sat, 28 Nov 2026 03:16:37",
-         "title" : "Nakamura Wins A Crucial Freestyle Friday"
-      },
-      {
          "description" : "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and a Chess Olympiad. Moreover, a Candidates Tournament held there remains one of the great tournaments in chess history to this day. | Photos: Dagobert Kohlmeyer / Dutch National Archives (cover photo: 1953 Candidates Tournament in Zurich) / Maia Chiburdanidze's private archive / Biel Chess Festival",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -872,14 +880,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/total-chess-pilot-2026",
          "pubDate" : "Fri, 20 Nov 2026 20:59:00",
          "title" : "Total Chess Pilot 2026 - Games and Results"
-      },
-      {
-         "description" : "The 27th edition of the European Women's Chess Championship will take place from 18-31 March, 2027 in Hersonissos, Crete, Greece. The event was initially scheduled to take place in Malta; however, due to issues that arose with the hosting venue and hotels, and following a joint proposal from the organizers and the Malta Chess Federation to the ECU, the event will be organized in Crete. The event will be played in 11 rounds, swiss system, with the time control of []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-womens-chess-championship-2027-official-invitation/",
-         "pubDate" : "Fri, 20 Nov 2026 09:17:12",
-         "title" : "European Women's Chess Championship 2027 - Official invitation"
       },
       {
          "description" : "Congratulations to GM Keith Arkell, who won the silver medal in the Open 65 and Over section at the FIDE World Senior Chess Championships in Vrnjačka Banja, Serbia.&#160;Keith scored an...",
