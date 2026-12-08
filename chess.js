@@ -2,12 +2,84 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136570343.cms\" />Defending champion D Gukesh suffered a heavy defeat against Javokhir Sindarov in Game 12 of the World Chess Championship on Tuesday. The Uzbek challenger now leads 7-5 and is just one draw away from becoming the new world champion.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-d-gukesh-on-brink-of-losing-world-title-after-crushing-defeat-to-javokhir-sindarov/articleshow/136570343.cms",
+         "pubDate" : "Tue, 08 Dec 2026 17:43:42",
+         "title" : "World Chess C'ship: Gukesh on brink of losing world title after crushing defeat to Sindarov"
+      },
+      {
+         "description" : " After his amazing comeback with a win in Game 11, Gukesh went looking for more in Game 12. The Petroff led to a solid position for Black and equality. Gukesh tried for more; between 23.Reg1?!, 25.Kc1? and 26.Kd2? he went from equal to lost in just four moves. Javokhir Sindarov, on his 21st birthday, made no mistake in taking his chance, finishing things with a Queen sacrifice on move 33. Sindarov now leads 7-5 and only needs one draw from the final two games to become World Champion. The final rest day is on Wednesday.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
+         "pubDate" : "Tue, 8 Dec 2026 17:24:00",
+         "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov won game twelve on Tuesday, on his 21st birthday, and now only needs a half point to claim the title. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Tue, 08 Dec 2026 14:45:00",
+         "title" : "World Championship: Sindarov wins, now a draw away from overall victory"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136565099.cms\" />Chess.com commentator Pepe Cuenca said he wanted to personally address the controversy and apologise for his remarks during Monday's broadcast. The Spanish commentator faced criticism after clips from the Spanish-language coverage went viral, with viewers accusing him and fellow commentators of making racially insensitive comments about Indian world champion Gukesh.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/im-truly-sorry-commentator-pepe-cuenca-issues-public-apology-over-racist-remarks-during-gukesh-game/articleshow/136565099.cms",
+         "pubDate" : "Tue, 08 Dec 2026 14:37:37",
+         "title" : "'I'm truly sorry': Commentator apologises over racist remarks during Gukesh game"
+      },
+      {
+         "description" : "A tense Titled Tuesday went the way of GM Pranesh M on December 8, as he started 8/8 and beat out GM Alireza Firouzja on tiebreaks, despite losing their head-to-head encounter. Pranesh made up for that loss by winning his last game against erstwhi...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/pranesh-wins-titled-tuesday-december-8-2026",
+         "pubDate" : "Tue, 08 Dec 2026 12:24:19",
+         "title" : "Pranesh Climbs In CCT Standings For Esports World Cup Qualification"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136555688.cms\" />As Gukesh pushed his passed pawn closer to promotion in the endgame, the commentators switched from Spanish to an exaggerated Indian accent. They made remarks including \"curry masala for dinner\", \"quick curry\" and \"people from Delhi are cheating\". The comments drew criticism, with several viewers questioning the language and tone used during the broadcast.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/curry-masala-to-people-from-delhi-are-cheating-spanish-commentators-racist-remarks-during-gukesh-game-spark-row/articleshow/136555688.cms",
          "pubDate" : "Tue, 08 Dec 2026 09:52:01",
          "title" : "Spanish commentators' racist remarks during Gukesh vs Sindarov game spark row"
+      },
+      {
+         "description" : "Challenger Javokhir Sindarov won game 12 of the Salesforce FIDE World Championship 2026 on his 21st birthday to regain a two-point lead over World Champion Gukesh Dommaraju. In a sterile-looking middlegame, Gukesh ran into trouble after bringing h...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
+         "pubDate" : "Tue, 08 Dec 2026 09:50:00",
+         "title" : "Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match"
+      },
+      {
+         "description" : "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn rook endgame, making the most of his opponent's eventual mistake. The result brings Gukesh within a point of the challenger, with three games remaining and the Indian set to have white in two of them. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-11",
+         "pubDate" : "Tue, 08 Dec 2026 09:20:00",
+         "title" : "World Championship Game 11: Gukesh breaks through with black"
+      },
+      {
+         "description" : "Grandmasters, the documentary offering an inside look at GMs Magnus Carlsen, Wesley So, Hans Niemann, and the struggle over chess&#39; future, is now available to rent or buy in the U.S. In October, the film screened at 92 AMC theaters across the Uni...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/grandmasters-documentary-digital-release-december-8",
+         "pubDate" : "Tue, 08 Dec 2026 08:31:38",
+         "title" : "'Grandmasters' Documentary Now Available On Digital Platforms In U.S"
+      },
+      {
+         "description" : "Step into the darkness! The Chess.com Fog of War Championship is taking place on December 17 and 18. The event features a $2,500 prize fund and marks the final edition of this year&#39;s Chess.com Community Championships. Since launching in 2020, Fog...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-chesscom-fog-of-war-championship-2026",
+         "pubDate" : "Tue, 08 Dec 2026 08:00:00",
+         "title" : "Chess.com Fog Of War Championship Kicks Off December 17"
       },
       {
          "description" : "The European Amateur Chess Championship 2027 will take place from 5-14 March, 2027 at the Rikli Balance Hotel Congress Centre, located in the heart of Bled, Slovenia! The event will feature the Rapid and the Standard Championship, and is part of the Bled Chess Festival 2027. European Amateur Rapid Chess Championship 2027 The event will commence with the European Amateur Rapid Chess Championship 2027 scheduled from 5-8 March 2027. The Rapid championship will be played in three rating categories: U1700, []",
@@ -50,12 +122,12 @@ news_feed (
          "title" : "Gukesh finally wins! How world champion stunned Sindarov with a birthday-eve blow"
       },
       {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 12 on Tuesday, December 8, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. After winning game 11, Guke...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
-         "pubDate" : "Mon, 07 Dec 2026 23:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 12"
+         "description" : "Yesterday, I wrote that Game 10 was about as stellar a performance as we could expect from GM Gukesh Dommaraju. In his annotations, GM Awonder Liang highlighted how difficult it is to be a player, such as GM Javokhir Sindarov, who does not give his opponent's second chances. Today, we eat our words. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> It took 11 games, but Gukesh has scored a victory in the 2026 Salesforce Fide World Championship. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> As WGM Sabina Foisor writes in her annotations below, Gukesh delivered a masterclass in tacit aggression. By playing the more stable 3. &hellip; c6 (instead ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-11-patient-gukesh-strikes-back",
+         "pubDate" : "Tue, 08 Dec 2026 00:00:00",
+         "title" : "WCC Round 11: Patient Gukesh Strikes Back"
       },
       {
          "description" : " Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play.",
@@ -80,14 +152,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
          "pubDate" : "Mon, 07 Dec 2026 15:15:00",
          "title" : "Gukesh Is Back As He Beats Sindarov In Game 11"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov has a one-point lead with three games to go, as Gukesh scored his first win of the match on Monday. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Mon, 07 Dec 2026 14:45:00",
-         "title" : "World Championship: Gukesh wins with black, cuts deficit to one point with three games to go"
       },
       {
          "description" : "GMs Magnus Carlsen, Maxime Vachier-Lagrave, and Nihal Sarin shared first place with an undefeated 9/10 at the XTX Markets London Chess Classic Super Rapid 2026 on Sunday. The co-winners finished the event without direct encounters with each other....",
@@ -594,36 +658,12 @@ news_feed (
          "title" : "December FIDE Ratings: Caruana Returns To No. 2 As Carlsen Drops 19 Points"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136312039.cms\" />Apart from being a human elite-level player who felt the pressure of the situation that led to the oversight in a high-stakes match, there were other contributing factors.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-was-still-in-the-preparation-mode-what-led-world-chess-champion-to-make-his-first-blunder-against-javokhir-sindarov/articleshow/136312039.cms",
-         "pubDate" : "Tue, 01 Dec 2026 02:59:27",
-         "title" : "'Gukesh was still in preparation mode': What led world champ to make first blunder"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136311821.cms\" />Javokhir Sindarov defeated D Gukesh for the second consecutive time, taking a commanding 4-2 lead in their 14-game World Championship match in Geneva. His aggressive opening and fearless play put Gukesh under pressure. Magnus Carlsen suggested the match could be practically over, while Gukesh admitted to poor calculation and time-management issues.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/its-falling-apart-for-gukesh-as-indian-chess-champ-loses-again-now-trails-2-4-against-sindarov/articleshow/136311821.cms",
-         "pubDate" : "Tue, 01 Dec 2026 02:48:17",
-         "title" : "It's falling apart for Gukesh as Indian chess champ loses again against Sindarov"
-      },
-      {
          "description" : "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
          "pubDate" : "Tue, 01 Dec 2026 01:23:35",
          "title" : "Daniel King analyses Sindarov's second consecutive win in Geneva"
-      },
-      {
-         "description" : "The Gukesh - Sindarov match wasn't November's only world chess championship! From Nov. 22 through 28, the FIDE World Cadet Championship 2026 pitted elite young talents against each other across six categories (Under-8, -10, and -12 Open and Girls). With only eight spots per section, the 48 finalists qualified through either the FIDE World Cadet Cup, continental nominations, or a nomination from the organizing Georgian federation. Each section consisted of a seven-round round robin at a classical time control. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> The USA delegation. From left: Varun Karthik Turaga, Elizabeth Zhou, Irene Lin, Sarayu Thalapanen",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/5-usa-players-compete-sarayu-thalapaneni-wins-silver-fide-world-cadet-championship",
-         "pubDate" : "Tue, 01 Dec 2026 00:00:00",
-         "title" : "5 USA Players Compete, Sarayu Thalapaneni Wins Silver at FIDE World Cadet Championship"
       },
       {
          "description" : "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed a remarkable exchange sacrifice on move 13, prompting comparisons with Garry Kasparov's attacking style. The 25-move victory leaves the defending champion with a difficult task ahead, with eight classical games remaining in the match. | Photo: FIDE / Y.E. Nisenbaum",
@@ -666,28 +706,12 @@ news_feed (
          "title" : "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead"
       },
       {
-         "description" : "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He&#39;s trailed by half a point by defending champion GM Nodirbek Abdusattorov, wh...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
-         "pubDate" : "Mon, 30 Nov 2026 09:58:00",
-         "title" : "Aronian, Yip Lead London Chess Classic After Round 5"
-      },
-      {
          "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
          "link" : "https://www.europechess.org/invitation-for-bids-european-chess-championships-2028-2029/",
          "pubDate" : "Mon, 30 Nov 2026 07:19:53",
          "title" : "INVITATION FOR BIDS: European Chess Championships 2028-2029"
-      },
-      {
-         "description" : "Fifteen-year-old GM Ethan Vaz won the 2026 World Junior Championship in Caracas, Venezuela, and broke a 38-year-old record to become the youngest World Junior Champion in history. 19-year-old IM Savitha Shri took the Girls&#39; title, giving India the...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/vaz-savitha-shri-win-world-junior-championship-2026",
-         "pubDate" : "Mon, 30 Nov 2026 05:49:12",
-         "title" : "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles"
       },
       {
          "description" : "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis.",
@@ -744,22 +768,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
          "pubDate" : "Sun, 29 Nov 2026 02:27:52",
          "title" : "Daniel King analyses game 4 of the World Championship match"
-      },
-      {
-         "description" : "Challenger GM Javokhir Sindarov has taken a 3-2 lead against World Champion Gukesh Dommaraju after scoring the first win in game five of the Salesforce FIDE World Championship 2026. Gukesh reached an equal heavy-piece endgame, but with under 10 mi...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-5",
-         "pubDate" : "Sat, 28 Nov 2026 23:00:00",
-         "title" : "Challenger Sindarov Scores 1st Win After Endgame Blunder By Gukesh"
-      },
-      {
-         "description" : "GM Hikaru Nakamura achieved one of the most astonishing feats in Bullet Brawl history on Saturday, winning the tournament despite missing more than 30 minutes of the event to record a YouTube recap of the Salesforce FIDE World Championship 2026. ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-nov-28-2026",
-         "pubDate" : "Sat, 28 Nov 2026 21:55:00",
-         "title" : "Nakamura Skips More Than 30 Minutes Of Bullet Brawl, Still Wins"
       },
       {
          "description" : " Gukesh again showed another striking idea when he uncorked 9.Qb1 in an already very rare sideline of the Petroff. The game eventually fizzled out into a draw by repetition on move 34. Both players are showing they are in good form with accurate well-prepared chess.",
