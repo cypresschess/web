@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
+         "description" : " Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
+         "pubDate" : "Mon, 7 Dec 2026 22:36:00",
+         "title" : "Gukesh right back in the match after victory in game 11 - 11"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136541279.cms\" />D Gukesh clinched a pivotal victory over Javokhir Sindarov in Game 11 of their championship showdown. This win has narrowed Sindarov's lead to a mere point, intensifying the competition. Gukesh, after falling behind by two points, exemplified resilience with his strategic play during the protracted endgame. With three games left, both competitors are poised for victory. The upcoming match is set for December 8, which coincidentally marks Sindarov's 21st birthday.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-beats-javokhir-sindarov-in-68-move-thriller-to-keep-world-championship-title-hopes-alive/articleshow/136541279.cms",
          "pubDate" : "Mon, 07 Dec 2026 20:02:37",
          "title" : "Gukesh beats Javokhir Sindarov to keep World Championship title hopes alive"
+      },
+      {
+         "description" : "World Champion Gukesh Dommaraju is right back in the&#38;nbsp;Salesforce FIDE World Championship 2026 after beating GM Javokhir Sindarov in game 11 to cut the gap to a single point with three games to go. Sindarov seemed to be playing a rock-solid gam...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
+         "pubDate" : "Mon, 07 Dec 2026 15:15:00",
+         "title" : "Gukesh Is Back As He Beats Sindarov In Game 11"
       },
       {
          "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov has a one-point lead with three games to go, as Gukesh scored his first win of the match on Monday. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
@@ -18,12 +34,12 @@ news_feed (
          "title" : "World Championship: Gukesh wins with black, cuts deficit to one point with three games to go"
       },
       {
-         "description" : "World Champion Gukesh Dommaraju is right back in the&#38;nbsp;Salesforce FIDE World Championship 2026 after beating GM Javokhir Sindarov in game 11 to cut the gap to a single point with three games to go. Sindarov seemed to be playing a rock-solid gam...",
+         "description" : "GMs Magnus Carlsen, Maxime Vachier-Lagrave, and Nihal Sarin shared first place with an undefeated 9/10 at the XTX Markets London Chess Classic Super Rapid 2026 on Sunday. The co-winners finished the event without direct encounters with each other....",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
-         "pubDate" : "Mon, 07 Dec 2026 11:23:00",
-         "title" : "Gukesh Is Back As He Beats Sindarov In Game 11"
+         "link" : "https://www.chess.com/news/view/vachier-lagrave-carlsen-nihal-win-2026-london-chess-classic-super-rapid",
+         "pubDate" : "Mon, 07 Dec 2026 14:10:00",
+         "title" : "Carlsen, Vachier-Lagrave, Nihal Share 1st In London Super Rapid"
       },
       {
          "description" : " The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 2026: Rasmus Svane edged out Carissa Yip on tie-break after defeating her in the final round, both scored 6&frac12;/9. Yip did score her third and final GM norm. In the Swiss 2026: Marc Andria Maurizzi, Brandon Jacobson, Jules Moussard and Svyatoslav Bazakutsa all scored 7/9. The Super Rapid was held over the final weekend. 800 players in one section and in the early rounds the stars met players who normally wouldn't get the chance. Magnus ",
@@ -768,14 +784,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
          "pubDate" : "Fri, 27 Nov 2026 23:40:00",
          "title" : "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match"
-      },
-      {
-         "description" : "GM Alireza Firouzja powered to a 6-1 lead in his Speed Chess Championship XI match against GM Vladislav Artemiev and then eased to an 11-7 victory to book a spot in the Quarterfinals against GM Javokhir Sindarov or GM Fabiano Caruana. The match se...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-firouzja-artemiev",
-         "pubDate" : "Fri, 27 Nov 2026 17:00:00",
-         "title" : "Firouzja Demolishes Artemiev in 5-Minute Chess, Then Sets Unusual Bullet Record"
       },
       {
          "description" : " World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation.",
