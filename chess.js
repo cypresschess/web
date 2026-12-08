@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
+         "pubDate" : "Tue, 08 Dec 2026 03:40:30",
+         "title" : "Daniel King analyses game 11 from the match in Geneva"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136546146.cms\" />FIDE president Timur Turlov is facing a no-confidence push following a US SEC lawsuit accusing his company, Freedom Holding, of misleading investors. The allegations have raised concerns over FIDE's financial dependence on its biggest sponsor. While several national federations are demanding his resignation, Turlov has rejected the charges and vowed to stay on. His removal requires support from at least 40 federations and a two-thirds majority vote.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/explained-why-fide-president-timur-turlov-faces-a-no-confidence-push-amid-world-chess-championship/articleshow/136546146.cms",
+         "pubDate" : "Tue, 08 Dec 2026 02:46:57",
+         "title" : "Explained: Why FIDE president faces a no-confidence push amid World Chess C'ship"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136545816.cms\" />Dommaraju Gukesh revived his World Championship title defence with a crucial first classical victory over Javokhir Sindarov, cutting the Uzbek's lead to 6-5 with three games remaining. Turning a seemingly draw-bound position into a winning rook-and-pawn endgame, the Indian capitalised on Sindarov's late inaccuracies to secure a memorable victory and breathe new life into the title contest.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-finally-wins-how-world-champion-stunned-javokhir-sindarov-dealt-him-a-birthday-eve-blow/articleshow/136545816.cms",
+         "pubDate" : "Tue, 08 Dec 2026 02:22:23",
+         "title" : "Gukesh finally wins! How world champion stunned Sindarov with a birthday-eve blow"
+      },
+      {
          "description" : " Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -642,28 +666,12 @@ news_feed (
          "title" : "Vaz Becomes Youngest-Ever World Junior Champion At 15 As India Sweeps Titles"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136280694.cms\" />Sarbartho Mani and Nakshatra Gumudavelly clinched gold in the U-10 Open and Girls categories respectively at the World Cadet Chess Championship in Batumi, Georgia. Mani secured the title on tie-break scores after finishing level on points with Iran's Kisha Mahboobi, while Gumudavelly topped the girls' section with an unbeaten campaign, adding to India's impressive run of junior chess titles.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-can-now-be-called-a-world-champion-chess-prodigy-sarbartho-mani-after-world-cadet-title/articleshow/136280694.cms",
-         "pubDate" : "Mon, 30 Nov 2026 03:43:06",
-         "title" : "'I can now be called a World champion': Chess prodigy Mani after Cadet title"
-      },
-      {
          "description" : "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
          "pubDate" : "Mon, 30 Nov 2026 02:35:56",
          "title" : "Daniel King goes over the first decisive game of the match in Geneva"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136279007.cms\" />World champion Dommaraju Gukesh suffered his first defeat against Javokhir Sindarov after a costly strategic blunder in their World Championship clash on Sunday. Despite holding a manageable position, Gukesh voluntarily traded queens while short on time, allowing Sindarov's attacking initiative to take over. The mistake proved decisive, turning a tense battle into a painful loss for the defending champion.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/how-gukesh-became-his-worst-enemy-blundered-and-lost-his-first-world-chess-championship-game-against-sindarov/articleshow/136279007.cms",
-         "pubDate" : "Mon, 30 Nov 2026 01:51:17",
-         "title" : "How Gukesh became his worst enemy, blundered, and lost first game against Sindarov"
       },
       {
          "description" : "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza",
