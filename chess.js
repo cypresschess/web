@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The Kasparov Chess Foundation (KCF) Academy opens its fourth season on 9 January 2027. The 24-week online program combines a structured curriculum at four rating levels, weekly workshops, and Sunday masterclasses with Garry Kasparov, Veselin Topalov, and other leading grandmasters.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/train-systematically-learn-from-the-chess-elite",
+         "pubDate" : "Wed, 09 Dec 2026 16:45:00",
+         "title" : "Train systematically, learn from the chess elite"
+      },
+      {
+         "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 took place from 4-9 December in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event commenced with the European Rapid Chess Championship 2026 which was played on 5-6 December with the participation of nearly 700 players coming from 43 European federations. After 11 played rounds, GM Denis Lazavik (FIDE, 2626) emerged as the sole winner of the Rapid Championship with the score of 9.5/11 points. []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess-champions-2026-crowned/",
+         "pubDate" : "Wed, 09 Dec 2026 14:36:08",
+         "title" : "European Rapid, Blitz and Fischer Random Chess Champions 2026 crowned"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136587235.cms\" />Defending champion D Gukesh faces a critical challenge against Javokhir Sindarov, who is tantalisingly close to victory, only half a point away. In this intense 14-game match, Sindarov currently leads by 7-5. Gukesh expressed disappointment over a missed draw opportunity in the twelfth game but remains resolute in his efforts.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -10,12 +26,28 @@ news_feed (
          "title" : "'Will fight till the end': Gukesh refuses to give up as Sindarov closes in on title"
       },
       {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 13 on Thursday, December 10, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. Down two points with two ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+         "pubDate" : "Wed, 09 Dec 2026 07:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 13"
+      },
+      {
          "description" : "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dubious plan, allowing Sindarov to finish the game with a memorable queen sacrifice. The Uzbek grandmaster now needs just half a point from the remaining two games to claim the world title. | Photo: Nils Rohde / ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-12",
          "pubDate" : "Wed, 09 Dec 2026 06:25:00",
          "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
+      },
+      {
+         "description" : "GoofyGen has become one of chess&#39; most viral creators by challenging strangers to one-vs.-one games anywhere and everywhere&#38;mdash;from classrooms, to chess academies, to cricket stadiums. He&#39;s sat across the board from five-time World Champion Vi...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-goofygen-bot",
+         "pubDate" : "Wed, 09 Dec 2026 06:00:00",
+         "title" : "Play Chess Against The New GoofyGen Bot!"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136580685.cms\" />At five, Aarit Kapil stunned his father by winning all nine games in his first online tournament and pocketing Rs 15,000. Six years later, the New Delhi youngster has become India's second-youngest International Master. From an extraordinary early start to catching GM Srinath Narayanan's attention, discover the story behind his rapid rise and ambitions.",
@@ -658,14 +690,6 @@ news_feed (
          "title" : "Nakamura Comes Back, For Back-To-Back Titled Tuesdays"
       },
       {
-         "description" : "GM Fabiano Caruana is back to world number-two on the December FIDE rating list, while GM Magnus Carlsen&#39;s lead at the top has shrunk to just 12 points, his narrowest margin since January 2019. The dramatic Total Chess World Championship Tour Pilo...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/december-2026-fide-rating-list",
-         "pubDate" : "Tue, 01 Dec 2026 10:40:00",
-         "title" : "December FIDE Ratings: Caruana Returns To No. 2 As Carlsen Drops 19 Points"
-      },
-      {
          "description" : "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -704,14 +728,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
          "pubDate" : "Mon, 30 Nov 2026 11:54:35",
          "title" : "ChessBase 27: The Opening Catalog"
-      },
-      {
-         "description" : "Challenger GM Javokhir Sindarov has taken a two-point lead, 4-2 against World Champion Gukesh Dommaraju, after winning game six of the Salesforce FIDE World Championship 2026 on Monday with the black pieces. Directly out of the opening, Sindarov p...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
-         "pubDate" : "Mon, 30 Nov 2026 09:59:00",
-         "title" : "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead"
       },
       {
          "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
@@ -872,14 +888,6 @@ news_feed (
          "link" : "https://www.europechess.org/world-chess-championship-match-2026-starts-in-switzerland/",
          "pubDate" : "Mon, 23 Nov 2026 15:02:40",
          "title" : "World Chess Championship Match 2026 starts in Switzerland"
-      },
-      {
-         "description" : "European Chess Union The President Rainweidstrasse 2, CH-6333 H&uuml;nenberg See, Switzerland Geneva, 23 November 2026 To the Presidents and Delegates of the member federations of the European Chess Union By email The circulars of Mr. Malcolm Pein and Mr. Michael St&ouml;ttinger Dear Presidents, dear Delegates, On 21 November 2026, you received a circular from Mr. Malcolm Pein, wrongly dated 22 November, on English Chess Federation letterhead, inviting your federation to request an extraordinary General Assembly. On 22 November, Mr. Michael []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/ecu-president-letter-to-national-chess-federations/",
-         "pubDate" : "Mon, 23 Nov 2026 12:15:49",
-         "title" : "ECU President Letter to National Chess Federations"
       },
       {
          "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
