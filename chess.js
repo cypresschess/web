@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chess-for-an-unknown-mind-2",
+         "pubDate" : "Wed, 09 Dec 2026 18:30:00",
+         "title" : "Chess for an Unknown Mind (2)"
+      },
+      {
          "description" : "The Kasparov Chess Foundation (KCF) Academy opens its fourth season on 9 January 2027. The 24-week online program combines a structured curriculum at four rating levels, weekly workshops, and Sunday masterclasses with Garry Kasparov, Veselin Topalov, and other leading grandmasters.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -72,6 +80,14 @@ news_feed (
          "link" : "https://www.chess.com/news/view/frederik-svane-wins-president-cup-top-chess-siblings",
          "pubDate" : "Wed, 09 Dec 2026 00:40:00",
          "title" : "Frederik Svane Wins President Cup As Brothers Top Sibling Rankings"
+      },
+      {
+         "description" : "GM Javokhir Sindarov most likely secured the 2026 Salesforce FIDE World Chess Championship on his 21st birthday with a win over reigning champion GM Gukesh Dommaraju on Tuesday, Dec. 8. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Javokhir Sindarov is one miracle away from becoming world champion. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> The heavyweight from Uzbekistan extended his lead to 7-5 with his third win of the match, and now, just to force a Game 14, Gukesh must win on demand Thursday. If successful, he will then have to win on demand again on Friday to force a playoff. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-12-best-birthday-ever",
+         "pubDate" : "Wed, 09 Dec 2026 00:00:00",
+         "title" : "WCC Round 12: Best Birthday Ever?"
       },
       {
          "description" : "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis.",
@@ -664,14 +680,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
          "pubDate" : "Wed, 02 Dec 2026 00:00:00",
          "title" : "Gukesh Presses With Black, Sindarov Holds With No Mistakes"
-      },
-      {
-         "description" : "Check is in the Mail December 2026Our December issue carries on the tradition of featuring miniature games of correspondence chess. A chess miniature is a short, decisive game won in roughly 25 moves or fewer, typically after a single opening slip or tactical oversight. The selection below, drawn from recent USCF - ICCF correspondence events, shows how little it takes to turn a game when development, king safety, a basic tenant or tactic is neglected. LeBeau, Gabrielle (1800) - Lease, Michael (1800) [B11]USCF/WS/26VP01, 28.01.2026Both players are evenly rated, so the game is likely to turn on a single tactical error. Perry, Brian (2168) - Mclaughlin, Michael (1800) [C65]USCF/EK/26EN05, 19.11",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/check-mail-december-2026-miniature-games-correspondence-chess",
-         "pubDate" : "Wed, 02 Dec 2026 00:00:00",
-         "title" : "Check is in the Mail December 2026: Miniature Games of Correspondence Chess"
       },
       {
          "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
