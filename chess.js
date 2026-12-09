@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dubious plan, allowing Sindarov to finish the game with a memorable queen sacrifice. The Uzbek grandmaster now needs just half a point from the remaining two games to claim the world title. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-12",
+         "pubDate" : "Wed, 09 Dec 2026 06:25:00",
+         "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136580685.cms\" />At five, Aarit Kapil stunned his father by winning all nine games in his first online tournament and pocketing Rs 15,000. Six years later, the New Delhi youngster has become India's second-youngest International Master. From an extraordinary early start to catching GM Srinath Narayanan's attention, discover the story behind his rapid rise and ambitions.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/from-a-5-year-old-pocketing-15k-to-becoming-indias-2nd-youngest-im-after-praggnanandhaa-the-rise-of-chess-prodigy-aarit-kapil/articleshow/136580685.cms",
+         "pubDate" : "Wed, 09 Dec 2026 05:25:53",
+         "title" : "From a 5-yo pocketing 15k to India's 2nd-youngest IM after Pragg: Rise of Aarit Kapil"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136576892.cms\" />Javokhir Sindarov bounced back from a heartbreaking defeat to deliver a crushing blow to reigning champion D Gukesh in Game 12 of the World Championship match. On his 21st birthday, the Uzbek challenger produced a stunning queen sacrifice to win and stretch his lead to 7-5. With two games remaining, Gukesh faces a monumental fight to retain his crown.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -32,14 +48,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
          "pubDate" : "Tue, 8 Dec 2026 17:24:00",
          "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov won game twelve on Tuesday, on his 21st birthday, and now only needs a half point to claim the title. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Tue, 08 Dec 2026 14:45:00",
-         "title" : "World Championship: Sindarov wins, now a draw away from overall victory"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136565099.cms\" />Chess.com commentator Pepe Cuenca said he wanted to personally address the controversy and apologise for his remarks during Monday's broadcast. The Spanish commentator faced criticism after clips from the Spanish-language coverage went viral, with viewers accusing him and fellow commentators of making racially insensitive comments about Indian world champion Gukesh.",
@@ -600,14 +608,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
          "pubDate" : "Wed, 02 Dec 2026 08:00:00",
          "title" : "Welcome to the Endgame: Never Meet Your Heroes"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136356070.cms\" />Thankfully, Gukesh knows he has not been playing well and can't blame a somewhat hopeless situation on bad luck.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/can-d-gukesh-show-his-ugly-efficient-version/articleshow/136356070.cms",
-         "pubDate" : "Wed, 02 Dec 2026 03:04:39",
-         "title" : "Can D Gukesh show his ugly, efficient version?"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136355148.cms\" />Gukesh is choosing 'objectively correct' options, while Sindarov is choosing positions which suits his playing style",
