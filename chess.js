@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136576892.cms\" />Javokhir Sindarov bounced back from a heartbreaking defeat to deliver a crushing blow to reigning champion D Gukesh in Game 12 of the World Championship match. On his 21st birthday, the Uzbek challenger produced a stunning queen sacrifice to win and stretch his lead to 7-5. With two games remaining, Gukesh faces a monumental fight to retain his crown.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-suffers-shocking-defeat-against-javokhir-sindarov-in-game-12-is-there-any-hope-of-comeback/articleshow/136576892.cms",
+         "pubDate" : "Wed, 09 Dec 2026 01:17:09",
+         "title" : "D Gukesh suffers shocking defeat in Game 12: Is there any hope of comeback?"
+      },
+      {
          "description" : "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -72,14 +80,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-11",
          "pubDate" : "Tue, 08 Dec 2026 09:20:00",
          "title" : "World Championship Game 11: Gukesh breaks through with black"
-      },
-      {
-         "description" : "Grandmasters, the documentary offering an inside look at GMs Magnus Carlsen, Wesley So, Hans Niemann, and the struggle over chess&#39; future, is now available to rent or buy in the U.S. In October, the film screened at 92 AMC theaters across the Uni...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/grandmasters-documentary-digital-release-december-8",
-         "pubDate" : "Tue, 08 Dec 2026 08:31:38",
-         "title" : "'Grandmasters' Documentary Now Available On Digital Platforms In U.S"
       },
       {
          "description" : "Step into the darkness! The Chess.com Fog of War Championship is taking place on December 17 and 18. The event features a $2,500 prize fund and marks the final edition of this year&#39;s Chess.com Community Championships. Since launching in 2020, Fog...",
@@ -602,14 +602,6 @@ news_feed (
          "title" : "Welcome to the Endgame: Never Meet Your Heroes"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136357571.cms\" />Nine-year-old Tanishka Garg from Bathinda has become Punjab's youngest female chess player to earn FIDE ratings in Classical, Rapid and Blitz formats. The reigning state Under-9 champion began playing at four and has steadily built an impressive record. With her sights set on representing India internationally, Tanishka is preparing for national-level competitions while her family ensures she faces no pressure.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/9-year-old-tanishka-garg-scripts-another-chess-record-after-earning-fide-ratings-in-all-formats/articleshow/136357571.cms",
-         "pubDate" : "Wed, 02 Dec 2026 04:15:13",
-         "title" : "9-yo Tanishka scripts another chess record after earning FIDE ratings in all formats"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136356070.cms\" />Thankfully, Gukesh knows he has not been playing well and can't blame a somewhat hopeless situation on bad luck.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -712,6 +704,14 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
          "pubDate" : "Mon, 30 Nov 2026 09:59:00",
          "title" : "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead"
+      },
+      {
+         "description" : "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He&#39;s trailed by half a point by defending champion GM Nodirbek Abdusattorov, wh...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
+         "pubDate" : "Mon, 30 Nov 2026 09:58:00",
+         "title" : "Aronian, Yip Lead London Chess Classic After Round 5"
       },
       {
          "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
