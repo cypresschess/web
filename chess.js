@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136587235.cms\" />Defending champion D Gukesh faces a critical challenge against Javokhir Sindarov, who is tantalisingly close to victory, only half a point away. In this intense 14-game match, Sindarov currently leads by 7-5. Gukesh expressed disappointment over a missed draw opportunity in the twelfth game but remains resolute in his efforts.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-will-fight-till-the-end-gukesh-refuses-to-give-up-as-sindarov-moves-within-half-a-point-of-world-title/articleshow/136587235.cms",
+         "pubDate" : "Wed, 09 Dec 2026 09:23:00",
+         "title" : "'Will fight till the end': Gukesh refuses to give up as Sindarov closes in on title"
+      },
+      {
          "description" : "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dubious plan, allowing Sindarov to finish the game with a memorable queen sacrifice. The Uzbek grandmaster now needs just half a point from the remaining two games to claim the world title. | Photo: Nils Rohde / ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -26,6 +34,14 @@ news_feed (
          "title" : "D Gukesh suffers shocking defeat in Game 12: Is there any hope of comeback?"
       },
       {
+         "description" : "GM Frederik Svane scored a magnificent 7.5/9 to win the Fifth International President Cup Masters in Tashkent, Uzbekistan last weekend, finishing two points clear of the field. His 2865 performance helped lift him and his older brother, GM Rasmus ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/frederik-svane-wins-president-cup-top-chess-siblings",
+         "pubDate" : "Wed, 09 Dec 2026 00:40:00",
+         "title" : "Frederik Svane Wins President Cup As Brothers Top Sibling Rankings"
+      },
+      {
          "description" : "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -42,7 +58,7 @@ news_feed (
          "title" : "World Chess C'ship: Gukesh on brink of losing world title after crushing defeat to Sindarov"
       },
       {
-         "description" : " After his amazing comeback with a win in Game 11, Gukesh went looking for more in Game 12. The Petroff led to a solid position for Black and equality. Gukesh tried for more; between 23.Reg1?!, 25.Kc1? and 26.Kd2? he went from equal to lost in just four moves. Javokhir Sindarov, on his 21st birthday, made no mistake in taking his chance, finishing things with a Queen sacrifice on move 33. Sindarov now leads 7-5 and only needs one draw from the final two games to become World Champion. The final rest day is on Wednesday.",
+         "description" : " After his amazing comeback with a win in Game 11, Gukesh wanted to capitalise on this momentum in Game 12. The Petroff led to a solid position for Black and equality. Gukesh tried for more; between 23.Reg1?!, 25.Kc1? and 26.Kd2? he went from equal to lost in just four moves. Javokhir Sindarov, on his 21st birthday, made no mistake in taking his chance, finishing things with a Queen sacrifice on move 33. Sindarov now leads 7-5 and only needs one draw from the final two games to become World Champion. The final rest day is on Wednesday and game 13 on Thursday.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
@@ -610,14 +626,6 @@ news_feed (
          "title" : "Welcome to the Endgame: Never Meet Your Heroes"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136355148.cms\" />Gukesh is choosing 'objectively correct' options, while Sindarov is choosing positions which suits his playing style",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-being-a-universal-player-is-a-myth/articleshow/136355148.cms",
-         "pubDate" : "Wed, 02 Dec 2026 02:31:23",
-         "title" : "World Chess C'ship: Being a universal player is a myth, writes Pravin Thipsay"
-      },
-      {
          "description" : "GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game seven on Wednesday. In an Exchange French Defense, Gukesh created some chances with the black ...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -704,14 +712,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-6",
          "pubDate" : "Mon, 30 Nov 2026 09:59:00",
          "title" : "Sindarov Wins Brilliancy With Rook Sacrifice, Takes 2-Point Lead"
-      },
-      {
-         "description" : "GM Levon Aronian leads the XTX Markets London Chess Classic 2026 on 4/5, after picking up wins over English GMs Shreyas Royal, Michael Adams, and Gawain Maroroa Jones. He&#39;s trailed by half a point by defending champion GM Nodirbek Abdusattorov, wh...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-london-chess-classic-rounds-2-5",
-         "pubDate" : "Mon, 30 Nov 2026 09:58:00",
-         "title" : "Aronian, Yip Lead London Chess Classic After Round 5"
       },
       {
          "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
