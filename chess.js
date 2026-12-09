@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-12",
+         "pubDate" : "Tue, 08 Dec 2026 22:32:40",
+         "title" : "Daniel King analyses Sindarov's crucial victory in game 12"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136570343.cms\" />Defending champion D Gukesh suffered a heavy defeat against Javokhir Sindarov in Game 12 of the World Chess Championship on Tuesday. The Uzbek challenger now leads 7-5 and is just one draw away from becoming the new world champion.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -34,14 +42,6 @@ news_feed (
          "title" : "'I'm truly sorry': Commentator apologises over racist remarks during Gukesh game"
       },
       {
-         "description" : "A tense Titled Tuesday went the way of GM Pranesh M on December 8, as he started 8/8 and beat out GM Alireza Firouzja on tiebreaks, despite losing their head-to-head encounter. Pranesh made up for that loss by winning his last game against erstwhi...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/pranesh-wins-titled-tuesday-december-8-2026",
-         "pubDate" : "Tue, 08 Dec 2026 12:24:19",
-         "title" : "Pranesh Climbs In CCT Standings For Esports World Cup Qualification"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136555688.cms\" />As Gukesh pushed his passed pawn closer to promotion in the endgame, the commentators switched from Spanish to an exaggerated Indian accent. They made remarks including \"curry masala for dinner\", \"quick curry\" and \"people from Delhi are cheating\". The comments drew criticism, with several viewers questioning the language and tone used during the broadcast.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -56,6 +56,14 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
          "pubDate" : "Tue, 08 Dec 2026 09:50:00",
          "title" : "Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match"
+      },
+      {
+         "description" : "A tense Titled Tuesday went the way of GM Pranesh M on December 8, as he started 8/8 and beat out GM Alireza Firouzja on tiebreaks, despite losing their head-to-head encounter. Pranesh made up for that loss by winning his last game against erstwhi...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/pranesh-wins-titled-tuesday-december-8-2026",
+         "pubDate" : "Tue, 08 Dec 2026 09:35:00",
+         "title" : "Pranesh Climbs In CCT Standings For Esports World Cup Qualification"
       },
       {
          "description" : "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn rook endgame, making the most of his opponent's eventual mistake. The result brings Gukesh within a point of the challenger, with three games remaining and the Indian set to have white in two of them. | Photo: FIDE / Michal Walusza",
