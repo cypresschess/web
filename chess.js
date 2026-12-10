@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136635465.cms\" />Javokhir Sindarov clinched the World Chess Championship title after a tense draw in the 13th game against D Gukesh, becoming the 19th undisputed champion. His journey was marked by exceptional performances, highlighted by a crucial victory in an earlier round. While Gukesh struggled to regain his footing as defending champion, Sindarov's triumph further cements his status as a rising star in the chess world.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-dethroned-javokhir-sindarov-seals-world-championship-crown-with-draw/articleshow/136635465.cms",
+         "pubDate" : "Thu, 10 Dec 2026 19:46:24",
+         "title" : "D Gukesh dethroned! Javokhir Sindarov seals World Championship crown with draw"
+      },
+      {
          "description" : "The Board has been reviewing the operation and efficacy of its arrangements for hearing complaints for some time. As part of this review it has made a number of amendments...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -18,20 +26,20 @@ news_feed (
          "title" : "World Championship: Sindarov v. Gukesh - Game 13 Live!"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136624473.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13/liveblog/136624473.cms",
-         "pubDate" : "Thu, 10 Dec 2026 12:39:43",
-         "title" : "World Chess Championship: Gukesh's title defence hangs by a thread"
-      },
-      {
          "description" : "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan), and we catch Sindarov's win on his birthday live on camera. Yesterday was a rest day. Is today, the last day of the tournament?",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
          "pubDate" : "Thu, 10 Dec 2026 12:01:52",
          "title" : "ChessBase in Geneva - The greatest birthday present! (2)"
+      },
+      {
+         "description" : "GM Javokhir Sindarov is officially the 19th undisputed world champion of chess after holding 18th World Champion Gukesh Dommaraju&#38;nbsp; to a draw in game 13 of the Salesforce FIDE World Championship 2026 on Thursday. Gukesh generated serious pract...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+         "pubDate" : "Thu, 10 Dec 2026 11:30:00",
+         "title" : "👑 Sindarov Crowned 19th Undisputed World Champion With Game To Spare"
       },
       {
          "description" : "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women's sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible.",
@@ -80,14 +88,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/igor-novikov-1962-2026",
          "pubDate" : "Thu, 10 Dec 2026 01:00:00",
          "title" : "Igor Novikov (1962-2026)"
-      },
-      {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 13 on Thursday, December 10, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. Down two points with two ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-         "pubDate" : "Thu, 10 Dec 2026 00:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 13"
       },
       {
          "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
