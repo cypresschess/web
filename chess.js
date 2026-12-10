@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan), and we catch Sindarov's win on his birthday live on camera. Yesterday was a rest day. Is today, the last day of the tournament?",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
+         "pubDate" : "Thu, 10 Dec 2026 12:01:52",
+         "title" : "ChessBase in Geneva - The greatest birthday present! (2)"
+      },
+      {
          "description" : "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women's sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -42,6 +50,14 @@ news_feed (
          "title" : "Igor Novikov (1962-2026)"
       },
       {
+         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 13 on Thursday, December 10, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. Down two points with two ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
+         "pubDate" : "Thu, 10 Dec 2026 00:00:00",
+         "title" : "How To Watch FIDE World Championship 2026 Game 13"
+      },
+      {
          "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -80,14 +96,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/i-will-fight-till-the-end-gukesh-refuses-to-give-up-as-sindarov-moves-within-half-a-point-of-world-title/articleshow/136587235.cms",
          "pubDate" : "Wed, 09 Dec 2026 09:23:00",
          "title" : "'Will fight till the end': Gukesh refuses to give up as Sindarov closes in on title"
-      },
-      {
-         "description" : "The Salesforce FIDE World Championship 2026 between defending World Champion Gukesh Dommaraju and Challenger GM Javokhir Sindarov continues with game 13 on Thursday, December 10, at 9 a.m. ET / 15:00 CET / 7:30 p.m. IST. Down two points with two ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-         "pubDate" : "Wed, 09 Dec 2026 07:00:00",
-         "title" : "How To Watch FIDE World Championship 2026 Game 13"
       },
       {
          "description" : "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dubious plan, allowing Sindarov to finish the game with a memorable queen sacrifice. The Uzbek grandmaster now needs just half a point from the remaining two games to claim the world title. | Photo: Nils Rohde / ChessBase",
