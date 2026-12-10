@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/igor-novikov-1962-2026",
+         "pubDate" : "Thu, 10 Dec 2026 01:00:00",
+         "title" : "Igor Novikov (1962-2026)"
+      },
+      {
          "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/train-systematically-learn-from-the-chess-elite",
          "pubDate" : "Wed, 09 Dec 2026 16:45:00",
          "title" : "Train systematically, learn from the chess elite"
+      },
+      {
+         "description" : "GM Praggnanandhaa Rameshbabu pulled off a record comeback to win his Round of 16 Speed Chess Championship XI match against GM Wesley So 12-11. So led by five points&#38;mdash;8.5-3.5&#38;mdash;in the 3+1 section, but Praggnanandhaa won the last two games ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa",
+         "pubDate" : "Wed, 09 Dec 2026 14:53:00",
+         "title" : "Praggnanandhaa Pulls Off Record Speed Chess Comeback To Defeat So"
       },
       {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 took place from 4-9 December in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event commenced with the European Rapid Chess Championship 2026 which was played on 5-6 December with the participation of nearly 700 players coming from 43 European federations. After 11 played rounds, GM Denis Lazavik (FIDE, 2626) emerged as the sole winner of the Rapid Championship with the score of 9.5/11 points. []",
@@ -80,6 +96,14 @@ news_feed (
          "link" : "https://www.chess.com/news/view/frederik-svane-wins-president-cup-top-chess-siblings",
          "pubDate" : "Wed, 09 Dec 2026 00:40:00",
          "title" : "Frederik Svane Wins President Cup As Brothers Top Sibling Rankings"
+      },
+      {
+         "description" : "The last US Chess national event in Orlando was just over 18 months ago, for SuperNationals VIII, and it is good to be back. As awesome as that event was, nothing beats the clear skies and 70 degree highs of Orlando in December. \"The City Beautiful,\" indeed! The 2026 US Chess Grade (K-12) National Championships begin Friday, Dec. 11, but side events begin tomorrow and staff are already setting everything up for the 2,300+ participants who will be competing across 13 sections, three days, and seven rounds against other chessplayers in their grade.At the time of writing, we have 2,366 registered players. The 3rd, 4th, and 5th Grade sections are so big that, as explained in a recent announcemen",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/2026-us-chess-grade-k-12-national-championships-preview",
+         "pubDate" : "Wed, 09 Dec 2026 00:00:00",
+         "title" : "2026 US Chess Grade (K-12) National Championships Preview"
       },
       {
          "description" : "GM Javokhir Sindarov most likely secured the 2026 Salesforce FIDE World Chess Championship on his 21st birthday with a win over reigning champion GM Gukesh Dommaraju on Tuesday, Dec. 8. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Javokhir Sindarov is one miracle away from becoming world champion. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> The heavyweight from Uzbekistan extended his lead to 7-5 with his third win of the match, and now, just to force a Game 14, Gukesh must win on demand Thursday. If successful, he will then have to win on demand again on Friday to force a playoff. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <",
@@ -618,14 +642,6 @@ news_feed (
          "title" : "2027 Scholar Chess Player Awards"
       },
       {
-         "description" : "Returning to the board after back-to-back losses and a much-needed day off, it was interesting to see which strategy GM Gukesh Dommaraju would choose: look for complications with the black pieces, or try to stop the bleeding with solid play? <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> A revitalized Gukesh arrived at the board ready to fight. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> In a bit of a role reversal, GM Javokhir Sindarov was surprised by Gukesh's daring French Defense, angling for a solid line that avoided complications. As he explained, it is a long match and they will surprise each other at some point, so not every game n",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-7-revitalized-gukesh-creates-complications",
-         "pubDate" : "Thu, 03 Dec 2026 00:00:00",
-         "title" : "WCC Round 7: Revitalized Gukesh Creates Complications"
-      },
-      {
          "description" : "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -688,14 +704,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/brief-history-sicilian-dragon",
          "pubDate" : "Tue, 01 Dec 2026 23:50:00",
          "title" : "The Sicilian Dragon: A brief history"
-      },
-      {
-         "description" : "GM Hikaru Nakamura won Titled Tuesday on December 1 (on an off day in the 2026 Salesforce FIDE World Championship), his second in a row. He became the first player to win consecutive Titled Tuesdays since GM Magnus Carlsen did on September 9-16, 2...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/nakamura-wins-titled-tuesday-december-1-2026",
-         "pubDate" : "Tue, 01 Dec 2026 14:41:00",
-         "title" : "Nakamura Comes Back, For Back-To-Back Titled Tuesdays"
       },
       {
          "description" : "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
