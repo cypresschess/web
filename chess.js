@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The Board has been reviewing the operation and efficacy of its arrangements for hearing complaints for some time. As part of this review it has made a number of amendments...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/amendments-to-complaints-procedure-regulation-no-5/",
+         "pubDate" : "Thu, 10 Dec 2026 16:08:16",
+         "title" : "Amendments to Complaints Procedure (Regulation No.5)"
+      },
+      {
+         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov won game twelve on Tuesday, on his 21st birthday, and now only needs a half point to claim the title. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
+         "pubDate" : "Thu, 10 Dec 2026 14:45:00",
+         "title" : "World Championship: Sindarov v. Gukesh - Game 13 Live!"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136624473.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-vs-javokhir-sindarov-live-updates-fide-world-chess-championship-2026-game-13/liveblog/136624473.cms",
+         "pubDate" : "Thu, 10 Dec 2026 12:39:43",
+         "title" : "World Chess Championship: Gukesh's title defence hangs by a thread"
+      },
+      {
          "description" : "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan), and we catch Sindarov's win on his birthday live on camera. Yesterday was a rest day. Is today, the last day of the tournament?",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +40,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
          "pubDate" : "Thu, 10 Dec 2026 09:00:00",
          "title" : "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg"
+      },
+      {
+         "description" : "GM Hikaru Nakamura turned 39 on Wednesday, December 9, and gave himself a present, once again setting the standard for Chess.com blitz ratings. The record everyone else is chasing is now up to 3506. Hikaru is UNBELIEVABLE - breaking the all time...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record",
+         "pubDate" : "Thu, 10 Dec 2026 07:32:19",
+         "title" : "Nakamura Bests Own All-Time Chess.com Blitz Record On Birthday"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136614112.cms\" />GM Abhijeet Gupta won his second National Chess Championship title, finishing unbeaten with nine points from 11 rounds in Varanasi to claim the Rs 6 lakh prize. Aronyak Ghosh and Adhiban Baskaran secured second and third place respectively with 8.5 points each. Seven other players also scored 8.5 points, with tie-break scores deciding their final rankings.",
@@ -618,14 +650,6 @@ news_feed (
          "title" : "Comfortable draw for Sindarov in Game 8 - 8"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136428955.cms\" />In a gripping encounter, defending champion D Gukesh faced formidable challenges against Javokhir Sindarov in their World Chess Championship match. As Game 8 drew to a close, Gukesh could only secure a draw, leaving him two points behind his rival. Despite their closely matched strategies, neither player managed to secure a distinct advantage.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-held-again-another-draw-leaves-champion-in-deep-trouble-against-sindarov/articleshow/136428955.cms",
-         "pubDate" : "Thu, 03 Dec 2026 17:14:19",
-         "title" : "World Chess C'ship: Gukesh held again! Draw leaves champion in trouble vs Sindarov"
-      },
-      {
          "description" : "ECU Board meeting on 2nd December 2026 having considered the recent communications concerning the proposed Extraordinary General Assembly and subsequent electoral proceedings: voted on the following resolutions: &#160;(President and Secretary General abstained the voting) : Resolution 1 Protection of Electoral Integrity and Institutional Independence The ECU Board, This resolution is without prejudice to the legitimate statutory rights of ECU member federations and does not prejudge the findings of any competent disciplinary or judicial authority. Resolution 2 Confidence in the Elected []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -704,14 +728,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
          "pubDate" : "Wed, 02 Dec 2026 08:00:00",
          "title" : "Welcome to the Endgame: Never Meet Your Heroes"
-      },
-      {
-         "description" : "GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game seven on Wednesday. In an Exchange French Defense, Gukesh created some chances with the black ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-7",
-         "pubDate" : "Wed, 02 Dec 2026 00:00:00",
-         "title" : "Gukesh Presses With Black, Sindarov Holds With No Mistakes"
       },
       {
          "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
@@ -936,22 +952,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/total-chess-pilot-2026",
          "pubDate" : "Fri, 20 Nov 2026 20:59:00",
          "title" : "Total Chess Pilot 2026 - Games and Results"
-      },
-      {
-         "description" : "Congratulations to GM Keith Arkell, who won the silver medal in the Open 65 and Over section at the FIDE World Senior Chess Championships in Vrnjačka Banja, Serbia.&#160;Keith scored an...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/keith-arkell-wins-silver-at-world-senior-championships/",
-         "pubDate" : "Thu, 19 Nov 2026 13:12:17",
-         "title" : "Keith Arkell wins Silver at World Senior Championships"
-      },
-      {
-         "description" : "England's junior players returned from the European Youth Chess Championships in Hersonissos, Crete, with two bronze medals after nine rounds.&#160;Harry Chan won bronze in the Open Under 8 section with...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/two-bronze-medals-for-england-at-the-european-youth-championships/",
-         "pubDate" : "Thu, 19 Nov 2026 13:07:51",
-         "title" : "Two Bronze medals for England at the European Youth Championships"
       }
    ]
 }
