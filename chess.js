@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136608420.cms\" />Reigning Champ Must Win Both Games To Force Tie-Break While Sindarov Needs Only Half A Point",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-how-are-gukeshs-chances-looking-after-game-12-horror/articleshow/136608420.cms",
+         "pubDate" : "Thu, 10 Dec 2026 01:39:12",
+         "title" : "World Championship: How are Gukesh's chances looking after Game 12 horror?"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136608214.cms\" />",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarovs-job-made-easier-by-gukesh-indian-grandmaster-pravin-thipsay/articleshow/136608214.cms",
+         "pubDate" : "Thu, 10 Dec 2026 01:24:42",
+         "title" : "'Javokhir Sindarov's job made easier by Gukesh'"
+      },
+      {
          "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -610,14 +626,6 @@ news_feed (
          "title" : "11-Year-Old Aarit Kapil Scores Final IM Norm, Misses GM Norm Record By Half A Point"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136406197.cms\" />Defending champion D Gukesh is facing a tough challenge at the 2026 World Chess Championship after drawing Game 7 against Uzbek challenger Javokhir Sindarov on Thursday. The match now stands at 4.5-2.5 in Sindarov's favour, giving him a two-point lead. Sindarov had won Games 5 and 6 in a row, putting Gukesh under serious pressure.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/you-turn-up-and-do-things-viswanathan-anands-advice-to-gukesh-amid-world-chess-championship-setback/articleshow/136406197.cms",
-         "pubDate" : "Thu, 03 Dec 2026 07:20:14",
-         "title" : "'You turn up and do things': Anand's advice to Gukesh amid World C'ship setback"
-      },
-      {
          "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -672,14 +680,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
          "pubDate" : "Wed, 02 Dec 2026 09:00:00",
          "title" : "Rachel Reeves champions girls' chess"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136364959.cms\" />American grandmaster Hikaru Nakamura believes the 2026 World Championship Match is almost over after D Gukesh suffered consecutive defeats against Javokhir Sindarov. With the Uzbek leading 4-2 after six games, Nakamura blamed Gukesh's team's opening preparation, saying Sindarov had an easy position to play. He expects Gukesh to take greater risks to revive his title defence.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/too-far-out-of-gukeshs-reach-american-gm-hikaru-nakamura-feels-world-chess-championship-match-is-effectively-over/articleshow/136364959.cms",
-         "pubDate" : "Wed, 02 Dec 2026 08:27:37",
-         "title" : "'Too far out of Gukesh's reach': America's Hikaru feels World C'ship is 'over'"
       },
       {
          "description" : "Things are getting a little superpowered around here. This December, five Endgame Hero Bots are taking over the chessboard. Prove your chess skills against these formidable foes and collect exclusive flair as you defeat them. The fate of the board...",
