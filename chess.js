@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women's sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
+         "pubDate" : "Thu, 10 Dec 2026 09:00:00",
+         "title" : "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136614112.cms\" />GM Abhijeet Gupta won his second National Chess Championship title, finishing unbeaten with nine points from 11 rounds in Varanasi to claim the Rs 6 lakh prize. Aronyak Ghosh and Adhiban Baskaran secured second and third place respectively with 8.5 points each. Seven other players also scored 8.5 points, with tie-break scores deciding their final rankings.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/grandmaster-abhijeet-gupta-wins-63rd-national-chess-championship-with-unbeaten-record/articleshow/136614112.cms",
+         "pubDate" : "Thu, 10 Dec 2026 07:21:21",
+         "title" : "GM Abhijeet Gupta wins 63rd National Chess Championship with unbeaten record"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136608420.cms\" />Reigning Champ Must Win Both Games To Force Tie-Break While Sindarov Needs Only Half A Point",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -656,14 +672,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-7",
          "pubDate" : "Wed, 02 Dec 2026 23:50:00",
          "title" : "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136388930.cms\" />In Game 7 of the World Chess Championship, D Gukesh and Javokhir Sindarov fought to a stalemate, securing Sindarov's two-point lead. The match, characterized by the French Defence, saw both competitors playing it safe. Gukesh attempted to exert pressure, yet Sindarov skillfully managed the complexities of the game. With this draw, Sindarov maintains a 4.5-2.5 edge in the overall championship standings.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-sindarov-play-out-fighting-draw-in-game-7-as-uzbek-extends-world-championship-lead-to-4-5-2-5/articleshow/136388930.cms",
-         "pubDate" : "Wed, 02 Dec 2026 19:06:26",
-         "title" : "Gukesh, Sindarov play out draw in Game 7 as Uzbek extends World Championship lead"
       },
       {
          "description" : "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlp&aacute;n won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde",
