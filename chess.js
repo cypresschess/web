@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with A Sicilian Alapin. Daniel King shows the key moments of Game 12 in his video analysis.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
+         "pubDate" : "Fri, 11 Dec 2026 00:10:52",
+         "title" : "Daniel King analyses Game 13"
+      },
+      {
+         "description" : " Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, saying later that he was fighting for a draw. At one stage it seemed like the worst was over but Gukesh created problems right into the endgame and only after 56...Qe4+ (56...Bf8!) did Sindarov become safe. Sindarov looked subdued at the end of the game, although surely elated inside.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
+         "pubDate" : "Thu, 10 Dec 2026 23:32:00",
+         "title" : "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136635465.cms\" />Javokhir Sindarov clinched the World Chess Championship title after a tense draw in the 13th game against D Gukesh, becoming the 19th undisputed champion. His journey was marked by exceptional performances, highlighted by a crucial victory in an earlier round. While Gukesh struggled to regain his footing as defending champion, Sindarov's triumph further cements his status as a rising star in the chess world.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -18,12 +34,12 @@ news_feed (
          "title" : "Amendments to Complaints Procedure (Regulation No.5)"
       },
       {
-         "description" : "The 2026 World Chess Championship match in Switzerland is seeing India's Gukesh Dommaraju defending the title he won in Singapore two years ago against Uzbekistan's Javokhir Sindarov. Both players are 20 years old, making it the youngest World Championship encounter in history. Sindarov won game twelve on Tuesday, on his 21st birthday, and now only needs a half point to claim the title. | Live action is here for every round, starting at 15.00 CET (9.00 ET, 19.30 IST) | Photo: Michal Walusza",
+         "description" : "The 2026 World Chess Championship match in Switzerland saw India's Gukesh Dommaraju, the defending champion, facing Uzbekistan's Javokhir Sindarov, the challenger. The match was decided in 13 games, as Sindarov was crowned the 19th undisputed world chess champion after scoring three wins and losing once to obtain an overall 7&frac12;-5&frac12; victory. | Photo: Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Thu, 10 Dec 2026 14:45:00",
-         "title" : "World Championship: Sindarov v. Gukesh - Game 13 Live!"
+         "title" : "World Championship: Draw agreed, Sindarov clinches world title!"
       },
       {
          "description" : "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan), and we catch Sindarov's win on his birthday live on camera. Yesterday was a rest day. Is today, the last day of the tournament?",
@@ -34,7 +50,7 @@ news_feed (
          "title" : "ChessBase in Geneva - The greatest birthday present! (2)"
       },
       {
-         "description" : "GM Javokhir Sindarov is officially the 19th undisputed world champion of chess after holding 18th World Champion Gukesh Dommaraju&#38;nbsp; to a draw in game 13 of the Salesforce FIDE World Championship 2026 on Thursday. Gukesh generated serious pract...",
+         "description" : "GM Javokhir Sindarov became the undisputed 19th chess world champion on Thursday after holding a draw in game 13 against 18th World Champion Gukesh Dommaraju in the Salesforce FIDE World Championship 2026. It was an incredible fight where Gukesh g...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
@@ -88,6 +104,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/igor-novikov-1962-2026",
          "pubDate" : "Thu, 10 Dec 2026 01:00:00",
          "title" : "Igor Novikov (1962-2026)"
+      },
+      {
+         "description" : "Submit Your Photos to the Chess in Education Committee's Storytelling ContestThe US Chess Chess in Education Committee is looking for schools, organizations, and individuals around the country that use chess as an educational tool to build community and uplift people to submit photos that tell a story. Entries should be mailed to Click here to show email address. Send three photos that show how you, your school, or your organization uses chess for community engagement. Please give a description of the activity, name of individual submitting, best contact email, phone number, name of school or organization, and discuss the impact made. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <b",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/chess-education-storytelling-contest",
+         "pubDate" : "Thu, 10 Dec 2026 00:00:00",
+         "title" : "Chess in Education Storytelling Contest"
       },
       {
          "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
@@ -688,14 +712,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
          "pubDate" : "Thu, 3 Dec 2026 00:25:00",
          "title" : "Gukesh steadies the ship with a draw in game 7 - 7"
-      },
-      {
-         "description" : "TLDR: Apply by January 15th. The form to submit is at https://forms.gle/drBqBbD3h8raanJV7 and all neccessary materials are listed below.If you are a current US Chess member and a high school junior or senior, you are eligible to apply for one of two scholarships: the National Scholar Chess Player Award or the 2027 Scholar Chess Player Ambassador Award, for players rated under 2000.The scholarships - five $1,500 National Scholar Awards and one $1,500 Ambassador Award - are provided by the US Chess Trust, with a generous supporting contribution from the National Scholastic Chess Foundation, to recognize and encourage outstanding high school students who promote a positive image of chess. Award",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/2027-scholar-chess-player-awards",
-         "pubDate" : "Thu, 03 Dec 2026 00:00:00",
-         "title" : "2027 Scholar Chess Player Awards"
       },
       {
          "description" : "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza",
