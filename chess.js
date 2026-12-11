@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-in-geneva-the-moment-sindarov-became-world-champion-3",
+         "pubDate" : "Fri, 11 Dec 2026 10:30:00",
+         "title" : "ChessBase in Geneva - The Moment Sindarov Became World Champion (3)"
+      },
+      {
+         "description" : "The ECF Online website has a new URL https://englishchess.org.uk/Online/ so please update your bookmarks to continue using the website. In both cases (Lichess and Chess.com) you will need...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
+         "pubDate" : "Fri, 11 Dec 2026 09:05:37",
+         "title" : "ECF Online chess - change of URL for the online site"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646429.cms\" />Arjun Erigaisi clarified he was not involved in Javokhir Sindarov's preparation for the World Championship match against D Gukesh, saying he would not help a friend competing against an Indian. Sindarov defeated Gukesh 7.5-5.5 to win the title but praised the Indian's talent and fighting spirit, urging him to return stronger.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
