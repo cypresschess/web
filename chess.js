@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/what-s-on-the-telly-1",
+         "pubDate" : "Fri, 11 Dec 2026 16:45:00",
+         "title" : "What's on the Telly? (1)"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136660991.cms\" />A heartwarming video of Javokhir Sindarov's grandmother hugging D Gukesh after the World Chess Championship has gone viral, winning hearts across the chess community. The gesture came after the Indian lost his title to the Uzbek grandmaster, with fellow players and legends also praising Gukesh's fighting spirit and composure.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/watch-sindarovs-grandmother-hugs-gukesh-wins-hearts-after-world-championship-heartbreak/articleshow/136660991.cms",
+         "pubDate" : "Fri, 11 Dec 2026 15:51:52",
+         "title" : "Watch: Sindarov's granny hugs Gukesh, wins hearts after World C'ship heartbreak"
+      },
+      {
          "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +32,14 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
          "pubDate" : "Fri, 11 Dec 2026 09:05:37",
          "title" : "ECF Online chess - change of URL for the online site"
+      },
+      {
+         "description" : "New World Champion Javokhir Sindarov has revealed the team that helped him win the title in an exclusive Chess.com video. Among his seconds was IM Kirill Shevchenko, who has been rebuilding his chess career following his suspension for cheating in...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
+         "pubDate" : "Fri, 11 Dec 2026 08:01:00",
+         "title" : "Sindarov Reveals Team Behind World Title, Including Shevchenko, In New Chess.com Video"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646429.cms\" />Arjun Erigaisi clarified he was not involved in Javokhir Sindarov's preparation for the World Championship match against D Gukesh, saying he would not help a friend competing against an Indian. Sindarov defeated Gukesh 7.5-5.5 to win the title but praised the Indian's talent and fighting spirit, urging him to return stronger.",
@@ -50,14 +74,6 @@ news_feed (
          "title" : "'I was devastated': Gukesh rues 'just a few silly mistakes' after losing World C'ship"
       },
       {
-         "description" : "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by a 7&frac12;-5&frac12; score. Gukesh fought until the very end, while both players showed tremendous respect for each other at a memorable post-match press conference. | Photo: Nils Rohde / ChessBase",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-13",
-         "pubDate" : "Fri, 11 Dec 2026 03:50:00",
-         "title" : "Javokhir Sindarov becomes the 19th undisputed world chess champion!"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136640009.cms\" />Dommaraju Gukesh's reign as world chess champion came to an end as Uzbekistan's Javokhir Sindarov clinched the title with a 7.5-5.5 victory on Thursday. However, Gukesh refused to surrender without a fight, pushing his opponent through a gruelling 69-move battle in Game 13. While Sindarov displayed remarkable composure to seal the crown, Gukesh's resilience and fighting spirit won admiration.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -80,6 +96,22 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
          "pubDate" : "Fri, 11 Dec 2026 00:10:52",
          "title" : "Daniel King analyses the final game of the 2026 World Championship in Geneva"
+      },
+      {
+         "description" : "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by a 7&frac12;-5&frac12; score. Gukesh fought until the very end, while both players showed tremendous respect for each other at a memorable post-match press conference. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-13",
+         "pubDate" : "Fri, 11 Dec 2026 00:05:00",
+         "title" : "Javokhir Sindarov becomes the 19th undisputed world chess champion!"
+      },
+      {
+         "description" : "<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Left: A packed playing hall in Geneva. (Photo courtesy FIDE/Yoav Nisenbaum)<br> Right: US Chess President John Fernandez makes Gukesh's opening move as GM Alexandra Kosteniuk looks on. (Photo courtesy FIDE/Michal Walusza)<br> <br> Looking only at the final score, future chess fans will see that GM Javokhir Sindarov dethroned GM Gukesh Dommaraju with a round to spare. They might conclude that the match was nothing special, or that Gukesh was unable to put up much of a fight. <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
+         "pubDate" : "Fri, 11 Dec 2026 00:00:00",
+         "title" : "WCC Round 13: Sindarov the 19th"
       },
       {
          "description" : " Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, saying later that he was fighting for a draw. At one stage it seemed like the worst was over but Gukesh created problems right into the endgame and only after 56...Qe4+ (56...Bf8!) did Sindarov become safe. Sindarov looked subdued at the end of the game, although surely elated inside.",
@@ -482,14 +514,6 @@ news_feed (
          "title" : "Bodhana Confirmed As Youngest Female IM Ever, Secures $130,000 Backing"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136514015.cms\" />The Indian champion failed to win a more decisive initiative after a draw was agreed in the 10th game of the World Chess Championship at Geneva on Sunday.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-sindarov-defies-gukeshs-hard-press-moves-within-touching-distance-of-title/articleshow/136514015.cms",
-         "pubDate" : "Mon, 07 Dec 2026 03:48:54",
-         "title" : "World Chess C'ship: Sindarov defies Gukesh, moves within touching distance of title"
-      },
-      {
          "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 10 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -682,14 +706,6 @@ news_feed (
          "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
       },
       {
-         "description" : "After a quick, relatively uneventful draw in Game 8, Jafar Reeves of Prime Chess asked the players would they would say to the fans who wanted to be entertained and are instead being subjected to (mostly) highly technical, level games. \"Get in line,\" GM Gukesh Dommaraju responded with a smile. After testing Sindarov a bit on Wednesday as Black, Gukesh again sought to deviate from theory early after 1. c4 c5 2. b3!?. But Sindarov found a very practical way to dry out the game and protect his lead. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Gukesh focuses before Thursday's game. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> To make things ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-8-get-line",
-         "pubDate" : "Fri, 04 Dec 2026 00:00:00",
-         "title" : "WCC Round 8: \"Get In Line!\""
-      },
-      {
          "description" : " Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -760,14 +776,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
          "pubDate" : "Wed, 02 Dec 2026 09:00:00",
          "title" : "Rachel Reeves champions girls' chess"
-      },
-      {
-         "description" : "Things are getting a little superpowered around here. This December, five Endgame Hero Bots are taking over the chessboard. Prove your chess skills against these formidable foes and collect exclusive flair as you defeat them. The fate of the board...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/chesscom-bots-december-2026-endgame-heroes",
-         "pubDate" : "Wed, 02 Dec 2026 08:00:00",
-         "title" : "Welcome to the Endgame: Never Meet Your Heroes"
       },
       {
          "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
