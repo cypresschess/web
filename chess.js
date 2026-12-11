@@ -2,12 +2,52 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642242.cms\" />Magnus Carlsen congratulated Javokhir Sindarov on becoming World Chess Champion, while praising D Gukesh for his fighting spirit despite losing 7.5-5.5. Carlsen called the match thoroughly enjoyable, while former champion Garry Kasparov also applauded Sindarov's strong play and ability to handle pressure. The 19-year-old Uzbek secured the title after drawing the 13th game.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/inspired-fight-by-gukesh-world-no-1-magnus-carlsen-after-javokhir-sindarov-crowned-new-world-chess-champion/articleshow/136642242.cms",
+         "pubDate" : "Fri, 11 Dec 2026 04:23:49",
+         "title" : "'Inspired fight by Gukesh': World No. 1 Carlsen after Sindarov becomes world champion"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136641795.cms\" />D Gukesh blamed a few \"silly mistakes\", particularly two defeats with white pieces, for his 5.5-7.5 loss to Javokhir Sindarov in the World Chess Championship. The Indian admitted feeling \"exhausted and devastated\" but remained proud of his fightback. Meanwhile, 19-year-old Sindarov described the final games as stressful and expressed happiness at winning the world title",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-was-devastated-d-gukesh-rues-just-a-few-silly-mistakes-after-losing-world-chess-championship-crown-to-javokhir-sindarov/articleshow/136641795.cms",
+         "pubDate" : "Fri, 11 Dec 2026 03:51:34",
+         "title" : "'I was devastated': Gukesh rues 'just a few silly mistakes' after losing World C'ship"
+      },
+      {
+         "description" : "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by a 7&frac12;-5&frac12; score. Gukesh fought until the very end, while both players showed tremendous respect for each other at a memorable post-match press conference. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-championship-2026-13",
+         "pubDate" : "Fri, 11 Dec 2026 03:50:00",
+         "title" : "Javokhir Sindarov becomes the 19th undisputed world chess champion!"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136640009.cms\" />Dommaraju Gukesh's reign as world chess champion came to an end as Uzbekistan's Javokhir Sindarov clinched the title with a 7.5-5.5 victory on Thursday. However, Gukesh refused to surrender without a fight, pushing his opponent through a gruelling 69-move battle in Game 13. While Sindarov displayed remarkable composure to seal the crown, Gukesh's resilience and fighting spirit won admiration.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-loses-crown-but-not-without-a-fight-how-javokhir-sindarov-survived-69-move-test/articleshow/136640009.cms",
+         "pubDate" : "Fri, 11 Dec 2026 01:44:35",
+         "title" : "Gukesh loses crown, but not without a fight: How Sindarov survived 69-move test"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136639587.cms\" />Dommaraju Gukesh revealed that a conversation with Virat Kohli helped him overcome a career slump and regain confidence ahead of his title defence. Despite losing the World Championship to Javokhir Sindarov 7.5-5.5, Gukesh expressed pride in his fighting spirit, acknowledged the challenges he overcame and said he would take a break before planning his comeback.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/virat-kohli-was-very-kind-to-agree-to-talk-to-me-d-gukesh-reaveals-how-the-india-cricketer-helped-him/articleshow/136639587.cms",
+         "pubDate" : "Fri, 11 Dec 2026 01:09:20",
+         "title" : "'Kohli was very kind to agree to talk to me': Gukesh reveals cricketer's role"
+      },
+      {
          "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with A Sicilian Alapin. Daniel King shows the key moments of Game 12 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
          "pubDate" : "Fri, 11 Dec 2026 00:10:52",
-         "title" : "Daniel King analyses Game 13"
+         "title" : "Daniel King analyses the final game of the 2026 World Championship in Geneva"
       },
       {
          "description" : " Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, saying later that he was fighting for a draw. At one stage it seemed like the worst was over but Gukesh created problems right into the endgame and only after 56...Qe4+ (56...Bf8!) did Sindarov become safe. Sindarov looked subdued at the end of the game, although surely elated inside.",
@@ -530,14 +570,6 @@ news_feed (
          "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136469083.cms\" />Trailing 5-3, Reigning Champ Chooses Rare, Double-Edged Modern Defence",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-gukesh-takes-risky-road-but-settles-for-draw-in-ninth-game/articleshow/136469083.cms",
-         "pubDate" : "Sat, 05 Dec 2026 02:23:33",
-         "title" : "World Chess C'ship: Gukesh takes risky road but settles for draw in ninth game"
-      },
-      {
          "description" : "What a game! Trailing 5-3 after failing to generate any chances as White, GM Gukesh Dommaraju decided that it was time to spice things up with the Modern Defense. Gukesh wanted a complicated, double-edged game where he could create serious problems for GM Javokhir Sindarov, and despite the peaceful result, he most certainly got one. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Sindarov gets down to business against Gukesh's Modern Defense. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Beginning with 3. Nc3, Sindarov signaled an intention to enter into a sharp position with opposite-side castling, yet again demonstrating his preference for ",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -594,14 +626,6 @@ news_feed (
          "title" : "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136464083.cms\" />D Gukesh managed to secure a draw against Javokhir Sindarov during their ninth match of the FIDE World Championship. The Indian chess player faced significant challenges but recovered after Sindarov made critical mistakes. Both players exchanged pieces and sought advantages, resulting in a tactical and dramatic contest. Gukesh's draw keeps his hopes alive in the championship, although he remains under pressure.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-d-gukesh-survives-major-scare-to-escape-with-draw-against-javokhir-sindarov/articleshow/136464083.cms",
-         "pubDate" : "Fri, 04 Dec 2026 18:58:45",
-         "title" : "World Chess Championship: Gukesh survives major scare to escape with draw vs Sindarov"
-      },
-      {
          "description" : "GM Nodirbek Abdusattorov won the Masters section of the London Chess Classic for the second straight year, finishing with 7/9&#38;nbsp;points. He finished undefeated, with wins over GMs Shreyas Royal, Gawain Jones, Levon Aronian, Andy Woodward, and Lu...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -640,22 +664,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
          "pubDate" : "Fri, 04 Dec 2026 08:23:34",
          "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136439902.cms\" />With six games left, Gukesh is running out of opportunities to turn the contest around. Sindarov holds a two-point lead and needs just 2.5 more points to win the title.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-shouldnt-be-wasting-games-gukeshs-warning-to-himself-as-sindarov-edges-closer-to-world-chess-championship-crown/articleshow/136439902.cms",
-         "pubDate" : "Fri, 04 Dec 2026 04:29:02",
-         "title" : "'I shouldn't be wasting games': Gukesh warns himself as Sindarov edges closer to crown"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136438030.cms\" />Game 8 Ends In 42-Move Draw, Challenger Sindarov 5-3 Ahead With Six Games To Go",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-the-clocks-ticking-on-gukeshs-title-hopes-sindarov-5-3-ahead-with-six-games-to-go/articleshow/136438030.cms",
-         "pubDate" : "Fri, 04 Dec 2026 02:28:08",
-         "title" : "World Chess C'ship: Clock's ticking on Gukesh's title hopes; Sindarov leads 5-3"
       },
       {
          "description" : "After a quick, relatively uneventful draw in Game 8, Jafar Reeves of Prime Chess asked the players would they would say to the fans who wanted to be entertained and are instead being subjected to (mostly) highly technical, level games. \"Get in line,\" GM Gukesh Dommaraju responded with a smile. After testing Sindarov a bit on Wednesday as Black, Gukesh again sought to deviate from theory early after 1. c4 c5 2. b3!?. But Sindarov found a very practical way to dry out the game and protect his lead. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Gukesh focuses before Thursday's game. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> To make things ",
