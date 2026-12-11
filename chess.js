@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646429.cms\" />Arjun Erigaisi clarified he was not involved in Javokhir Sindarov's preparation for the World Championship match against D Gukesh, saying he would not help a friend competing against an Indian. Sindarov defeated Gukesh 7.5-5.5 to win the title but praised the Indian's talent and fighting spirit, urging him to return stronger.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/did-indias-arjun-erigaisi-help-javokhir-sindarov-prepare-for-world-chess-championship-clash-against-gukesh/articleshow/136646429.cms",
+         "pubDate" : "Fri, 11 Dec 2026 07:29:07",
+         "title" : "Did India's Arjun help Sindarov prepare for World C'ship clash vs Gukesh?"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136643918.cms\" />Javokhir Sindarov defeated D Gukesh 7.5-5.5 to become the 2026 World Chess Champion, ending India's title reign. The 21-year-old Uzbek secured the crown after drawing Game 13. Despite finishing runner-up, Gukesh will earn USD 1.05 million (Rs 9.71 crore), while Sindarov takes home USD 1.45 million (Rs 13.45 crore) from the USD 2.5 million prize fund.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-pockets-over-rs-13-crore-how-much-did-gukesh-win-in-prize-money-despite-losing-world-chess-championship-crown/articleshow/136643918.cms",
+         "pubDate" : "Fri, 11 Dec 2026 06:12:27",
+         "title" : "Sindarov gets Rs 13cr! How much did Gukesh win desite losing world title?"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642242.cms\" />Magnus Carlsen congratulated Javokhir Sindarov on becoming World Chess Champion, while praising D Gukesh for his fighting spirit despite losing 7.5-5.5. Carlsen called the match thoroughly enjoyable, while former champion Garry Kasparov also applauded Sindarov's strong play and ability to handle pressure. The 19-year-old Uzbek secured the title after drawing the 13th game.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -10,7 +26,7 @@ news_feed (
          "title" : "'Inspired fight by Gukesh': World No. 1 Carlsen after Sindarov becomes world champion"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136641795.cms\" />D Gukesh blamed a few \"silly mistakes\", particularly two defeats with white pieces, for his 5.5-7.5 loss to Javokhir Sindarov in the World Chess Championship. The Indian admitted feeling \"exhausted and devastated\" but remained proud of his fightback. Meanwhile, 19-year-old Sindarov described the final games as stressful and expressed happiness at winning the world title",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136641795.cms\" />D Gukesh blamed a few \"silly mistakes\", particularly two defeats with white pieces, for his 5.5-7.5 loss to Javokhir Sindarov in the World Chess Championship. The Indian admitted feeling \"exhausted and devastated\" but remained proud of his fightback. Meanwhile, 21-year-old Sindarov described the final games as stressful and expressed happiness at winning the world title",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/i-was-devastated-d-gukesh-rues-just-a-few-silly-mistakes-after-losing-world-chess-championship-crown-to-javokhir-sindarov/articleshow/136641795.cms",
@@ -42,7 +58,7 @@ news_feed (
          "title" : "'Kohli was very kind to agree to talk to me': Gukesh reveals cricketer's role"
       },
       {
-         "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with A Sicilian Alapin. Daniel King shows the key moments of Game 12 in his video analysis.",
+         "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
@@ -490,14 +506,6 @@ news_feed (
          "title" : "Gukesh misses his first true winning chances of the match - 10"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136508033.cms\" />D Gukesh faced Javokhir Sindarov in Game 10 of the World Chess Championship. Gukesh, playing with the white pieces, had a significant winning advantage during the match. However, he struggled with time pressure and allowed Sindarov to escape with a draw. The result results in Sindarov leading the championship 6-4 with four games remaining. Gukesh now needs victories in the upcoming games to retain his title.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-misses-golden-opportunity-against-sindarov-settles-for-draw-in-game-10-of-world-chess-championship/articleshow/136508033.cms",
-         "pubDate" : "Sun, 06 Dec 2026 18:44:01",
-         "title" : "Gukesh misses golden opportunity against Sindarov, settles for Draw in Game 10"
-      },
-      {
          "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -512,14 +520,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/london-chess-classic-2026-9",
          "pubDate" : "Sun, 06 Dec 2026 03:35:00",
          "title" : "Abdusattorov and Svane clinch titles at London Chess Classic"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136492562.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-thrills-and-missed-chances-galore-in-third-phase/articleshow/136492562.cms",
-         "pubDate" : "Sun, 06 Dec 2026 03:32:03",
-         "title" : "World Chess Championship: Thrills and missed chances galore in third phase"
       },
       {
          "description" : "World Champion Gukesh Dommaraju sacrificed an exchange and was objectively winning for the first time in the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov fought back brilliantly in game 10. It was even Gukesh who ha...",
