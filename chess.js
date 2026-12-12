@@ -18,6 +18,22 @@ news_feed (
          "title" : "Watch: Sindarov's granny hugs Gukesh, wins hearts after World C'ship heartbreak"
       },
       {
+         "description" : "In the December 11 quarterfinals of the knockout stage of the Freestyle Friday Championship (FFC), GMs Jan-Krzysztof Duda, Nodirbek Yakubboev, and Ian Nepomniachtchi advanced in the open bracket, while IM Polina Shuvalova, IM Le Thao Nguyen Pham, ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
+         "pubDate" : "Fri, 11 Dec 2026 12:57:51",
+         "title" : "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis"
+      },
+      {
+         "description" : "GM Hikaru Nakamura missed the first 3 0 Thursday on December 10, as he covered the last game of the World Chess Championship. GM Amin Tabatabaei played aggressive chess to take the opening tournament. After eight hours of streaming, Nakamura tried...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/tabatabaei-nakamura-3-0-thursday-12-10-2026",
+         "pubDate" : "Fri, 11 Dec 2026 12:37:24",
+         "title" : "Nakamura Takes Two 3 0 Thursdays, Wins 10 Straight Titled Events"
+      },
+      {
          "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -210,12 +226,12 @@ news_feed (
          "title" : "Igor Novikov (1962-2026)"
       },
       {
-         "description" : "Submit Your Photos to the Chess in Education Committee's Storytelling ContestThe US Chess Chess in Education Committee is looking for schools, organizations, and individuals around the country that use chess as an educational tool to build community and uplift people to submit photos that tell a story. Entries should be mailed to Click here to show email address. Send three photos that show how you, your school, or your organization uses chess for community engagement. Please give a description of the activity, name of individual submitting, best contact email, phone number, name of school or organization, and discuss the impact made. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <b",
+         "description" : "Submit Your Photos to the Chess in Education Committee's Storytelling ProgramThe US Chess Chess in Education Committee is looking for schools, organizations, and individuals around the country that use chess as an educational tool to build community and uplift people to submit photos that tell a story. Entries should be mailed to Click here to show email address. Send three photos that show how you, your school, or your organization uses chess for community engagement. Please give a description of the activity, name of individual submitting, best contact email, phone number, name of school or organization, and discuss the impact made. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <b",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/chess-education-storytelling-contest",
+         "link" : "https://new.uschess.org/news/chess-education-storytelling-program",
          "pubDate" : "Thu, 10 Dec 2026 00:00:00",
-         "title" : "Chess in Education Storytelling Contest"
+         "title" : "Chess in Education Storytelling Program"
       },
       {
          "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
@@ -722,22 +738,6 @@ news_feed (
          "title" : "ECU Board Resolutions"
       },
       {
-         "description" : "Challenger GM Javokhir Sindarov continues to lead World Champion Gukesh Dommaraju by two points in the Salesforce FIDE World Championship 2026 after a draw in game eight on Thursday. The challenger equalized with Black against the English Opening ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-8",
-         "pubDate" : "Thu, 03 Dec 2026 09:00:00",
-         "title" : "Sindarov Holds Quick Draw, Pressure Builds As Gukesh Trails"
-      },
-      {
-         "description" : "FM Aarit Kapil secured his third and final international master norm in Madeira, Portugal, scoring 5.5/9 with a stunning 2575 rating performance. The 11-year-old finished just half a point short of becoming the youngest player in history to score ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/aarit-kapil-final-im-norm-funchal-open-2026",
-         "pubDate" : "Thu, 03 Dec 2026 07:52:00",
-         "title" : "11-Year-Old Aarit Kapil Scores Final IM Norm, Misses GM Norm Record By Half A Point"
-      },
-      {
          "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -992,14 +992,6 @@ news_feed (
          "link" : "https://nextlevelchess.com/the-question-every-chess-player-should-ask-and-nearly-nobody-does/",
          "pubDate" : "Sat, 21 Nov 2026 14:00:00",
          "title" : "The question every chess player should ask (and nearly nobody does)"
-      },
-      {
-         "description" : " The Total Chess Pilot tournament took place in Budapest Tue 10th Nov to Sat 21st Nov 2026. Three stages. A preliminary blitz, group stages and then a final knockout stage. Games took place across a multiplicity of time controls and weighted results. (Blitz: 3 min + 2 sec per move, starting from move 1 Rapid: 15 min + 10 sec per move, starting from move 1 Fast Classic: 45 min + 30 sec per move, starting from move 1) Alireza Firouzja came from losing on day one to defeat Anish Giri in the final. The event was created by Norwegian organisers to meet what they perceived were Magnus Carlsen's suggestions for the future of chess and then the whole thing was endorsed by the international chess fed",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/total-chess-pilot-2026",
-         "pubDate" : "Fri, 20 Nov 2026 20:59:00",
-         "title" : "Total Chess Pilot 2026 - Games and Results"
       }
    ]
 }
