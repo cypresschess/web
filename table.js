@@ -1,4 +1,6 @@
 jtable([
+"SUGAR LAND","2026-12-12","10","<a href=https://ratings.uschess.org/event/202612120023 target='_blank'>FBCC 2025 National Have a Bagel Day</a>",
+"HOUSTON","2026-12-11","17","<a href=https://ratings.uschess.org/event/202612110163 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "HOUSTON","2026-12-06","8","<a href=https://ratings.uschess.org/event/202612060263 target='_blank'>Bellaire Sunday Swiss 2026.12.06</a>",
 "HOUSTON","2026-12-06","21","<a href=https://ratings.uschess.org/event/202612060243 target='_blank'>Poison Pawns Club Championship 2026</a>",
 "HOUSTON","2026-12-05","19","<a href=https://ratings.uschess.org/event/202612051313 target='_blank'>VVM Open Dec 2026</a>",
@@ -97,6 +99,4 @@ jtable([
 "SPRING","2026-09-18","28","<a href=https://ratings.uschess.org/event/202609180173 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "HOUSTON","2026-09-13","14","<a href=https://ratings.uschess.org/event/202609130293 target='_blank'>Bellaire Sunday Swiss 2026.09.13</a>",
 "HOUSTON","2026-09-13","5","<a href=https://ratings.uschess.org/event/202609130073 target='_blank'>SEPT 13  SUNDAY SWISS</a>",
-"KATY","2026-09-12","29","<a href=https://ratings.uschess.org/event/202609120653 target='_blank'>HG - Katy City Championship 2026</a>",
-"HOUSTON","2026-09-12","14","<a href=https://ratings.uschess.org/event/202609120273 target='_blank'>chesspanda09132026saturday</a>",
 ]);
