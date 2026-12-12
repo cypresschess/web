@@ -2,12 +2,36 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
+         "pubDate" : "Sat, 12 Dec 2026 16:08:05",
+         "title" : "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)"
+      },
+      {
+         "description" : "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership was apparent long before the Uzbek won the world title. In this interview, Vidonyak offers interesting insights into their collaboration, the course of the World Championship match and what went on behind the scenes in Geneva. | Photo: FIDE / Y.E. Nisenbaum (Vidonyak, Bibisara Assaubayeva and Sindarov)",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
+         "pubDate" : "Sat, 12 Dec 2026 14:35:00",
+         "title" : "Roman Vidonyak - Interview with a world champion's coach"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136675113.cms\" />Indian chess grandmaster D Gukesh revealed how a lengthy phone conversation with Virat Kohli helped him overcome a difficult phase in his career. Kohli advised him to prioritise personal well-being over titles and achievements. Gukesh said the conversation changed his outlook towards success, teaching him to focus on his responsibilities and accept outcomes peacefully.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
          "pubDate" : "Sat, 12 Dec 2026 07:45:05",
          "title" : "'Leave the rest to God': Gukesh reveals details of 'eye-opening' call with Kohli"
+      },
+      {
+         "description" : "21-year-old GM Javokhir Sindarov has become only the 19th undisputed world champion in chess history after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026 in Geneva, Switzerland. Let&#39;s take a look at some of th...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions",
+         "pubDate" : "Sat, 12 Dec 2026 07:27:00",
+         "title" : "Sindarov Beats Gukesh To Become Chess World Champion: 11 Conclusions"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670949.cms\" />Uzbek coach Jakhongir Vakhidov has helped develop players including Javokhir Sindarov and Nodirbek Yakubboev in chess. His coaching began with guidance from his mother Feruza and later his father, grandmaster Tair Vahidov. Vakhidov competed at the 2022 Olympiad while serving as a coach for Uzbekistan's team. His son won against the Netherlands, helping Uzbekistan secure gold and prompting celebrations that delayed their conversation until Tashkent.",
@@ -34,7 +58,7 @@ news_feed (
          "title" : "Shortcomings in Gukesh's style of play not seriously discussed"
       },
       {
-         "description" : "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed &#34;Messi of Chess&#34; completed the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest Argentinian national champ...",
+         "description" : "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed &#34;Messi of Chess&#34; won the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest Argentinian national champion in...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
@@ -690,14 +714,6 @@ news_feed (
          "title" : "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges"
       },
       {
-         "description" : "GM Nodirbek Abdusattorov won the Masters section of the London Chess Classic for the second straight year, finishing with 7/9&#38;nbsp;points. He finished undefeated, with wins over GMs Shreyas Royal, Gawain Jones, Levon Aronian, Andy Woodward, and Lu...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/london-chess-classic-abdusattorov-yip-svane",
-         "pubDate" : "Fri, 04 Dec 2026 18:25:00",
-         "title" : "Abdusattorov Wins London Chess Classic, Yip Scores 3rd GM Norm In Challengers"
-      },
-      {
          "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -984,14 +1000,6 @@ news_feed (
          "link" : "https://www.europechess.org/world-chess-championship-match-2026-starts-in-switzerland/",
          "pubDate" : "Mon, 23 Nov 2026 15:02:40",
          "title" : "World Chess Championship Match 2026 starts in Switzerland"
-      },
-      {
-         "description" : "Ask the right question, and you get the right answer. That's easy for tactical exercises. You know there is a tactic. So you can simply ask yourself: \"Which move could decide the game here?\" You might not do it consciously, but that's what your brain automatically searches for. And once you find a move that []",
-         "iconLink" : "https://cypresschess.github.io/web/studer.png",
-         "iconName" : "Next Level<br>Chess",
-         "link" : "https://nextlevelchess.com/the-question-every-chess-player-should-ask-and-nearly-nobody-does/",
-         "pubDate" : "Sat, 21 Nov 2026 14:00:00",
-         "title" : "The question every chess player should ask (and nearly nobody does)"
       }
    ]
 }
