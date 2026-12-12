@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "On 10 December, Javokhir Sindarov held game 13 to reach 7&frac12; points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5&frac12;. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
+         "pubDate" : "Sat, 12 Dec 2026 20:00:00",
+         "title" : "Gukesh, the day after: \"I don't have any regrets\""
+      },
+      {
          "description" : "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -56,6 +64,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/shortcomings-in-gukeshs-style-of-play-not-seriously-discussed/articleshow/136670681.cms",
          "pubDate" : "Sat, 12 Dec 2026 02:00:13",
          "title" : "Shortcomings in Gukesh's style of play not seriously discussed"
+      },
+      {
+         "description" : "We're off to the races at the 2026 US Chess Grade (K-12) National Championships, with Thursday's side events and Friday's first two rounds in the books. According to some rough back-of-envelope math, 403 out of the 2,419 participants made it through Friday's first two rounds with unblemished 2/2 scores, including 55 2nd Grade players (out of 241) and 47 7th Grade participants (out of 247). <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> All photos by Photography in Motion unless otherwise specified. <br> <br> <br> <br> The four largest sections (3rd Grade through 6th Grade) all eclipsed the threshold of 256 participants, meaning accelerated pairings we",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/hardaway-headlines-orlando-grade-nationals-begin-orlando",
+         "pubDate" : "Sat, 12 Dec 2026 00:00:00",
+         "title" : "Hardaway Headlines Orlando as Grade Nationals Begin"
       },
       {
          "description" : "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed &#34;Messi of Chess&#34; won the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest Argentinian national champion in...",
