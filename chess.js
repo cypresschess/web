@@ -2,6 +2,38 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670949.cms\" />Uzbek coach Jakhongir Vakhidov has helped develop players including Javokhir Sindarov and Nodirbek Yakubboev in chess. His coaching began with guidance from his mother Feruza and later his father, grandmaster Tair Vahidov. Vakhidov competed at the 2022 Olympiad while serving as a coach for Uzbekistan's team. His son won against the Netherlands, helping Uzbekistan secure gold and prompting celebrations that delayed their conversation until Tashkent.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/v-for-vakhidov-the-father-son-duo-behind-javokhir-sindarovs-world-championship-triumph/articleshow/136670949.cms",
+         "pubDate" : "Sat, 12 Dec 2026 02:32:40",
+         "title" : "'V' for Vakhidov: The father-son duo behind Sindarov's World Championship triumph"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670814.cms\" />Both Gukesh and Sindarov underlined that it's possible to play dignified streetfights and their warmth towards each other was a cold shoulder to those who wanted to see cheap thrills. The theatrics on the 64 squares were so strong that they didn't need to stoop low to attract eyeballs.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-defence-the-new-endgame-of-chess-how-uzbek-outplayed-d-gukesh/articleshow/136670814.cms",
+         "pubDate" : "Sat, 12 Dec 2026 02:16:53",
+         "title" : "Sindarov defence, the new endgame of chess: How Uzbek outplayed D Gukesh"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670681.cms\" />The match started with a lot of presumptions and opinions. Rather, all the opinions were based on the presumptions. That the player might have moulded their styles wasn't really given much thought. However, as the match progressed, several unexpected facts came forth.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/shortcomings-in-gukeshs-style-of-play-not-seriously-discussed/articleshow/136670681.cms",
+         "pubDate" : "Sat, 12 Dec 2026 02:00:13",
+         "title" : "Shortcomings in Gukesh's style of play not seriously discussed"
+      },
+      {
+         "description" : "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed &#34;Messi of Chess&#34; completed the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest Argentinian national champ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
+         "pubDate" : "Fri, 11 Dec 2026 17:01:19",
+         "title" : "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13"
+      },
+      {
          "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -426,22 +458,6 @@ news_feed (
          "title" : "Daniel King analyses Gukesh's first victory in Geneva"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136546146.cms\" />FIDE president Timur Turlov is facing a no-confidence push following a US SEC lawsuit accusing his company, Freedom Holding, of misleading investors. The allegations have raised concerns over FIDE's financial dependence on its biggest sponsor. While several national federations are demanding his resignation, Turlov has rejected the charges and vowed to stay on. His removal requires support from at least 40 federations and a two-thirds majority vote.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/explained-why-fide-president-timur-turlov-faces-a-no-confidence-push-amid-world-chess-championship/articleshow/136546146.cms",
-         "pubDate" : "Tue, 08 Dec 2026 02:46:57",
-         "title" : "Explained: Why FIDE president faces a no-confidence push amid World Chess C'ship"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136545816.cms\" />Dommaraju Gukesh revived his World Championship title defence with a crucial first classical victory over Javokhir Sindarov, cutting the Uzbek's lead to 6-5 with three games remaining. Turning a seemingly draw-bound position into a winning rook-and-pawn endgame, the Indian capitalised on Sindarov's late inaccuracies to secure a memorable victory and breathe new life into the title contest.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-finally-wins-how-world-champion-stunned-javokhir-sindarov-dealt-him-a-birthday-eve-blow/articleshow/136545816.cms",
-         "pubDate" : "Tue, 08 Dec 2026 02:22:23",
-         "title" : "Gukesh finally wins! How world champion stunned Sindarov with a birthday-eve blow"
-      },
-      {
          "description" : "Yesterday, I wrote that Game 10 was about as stellar a performance as we could expect from GM Gukesh Dommaraju. In his annotations, GM Awonder Liang highlighted how difficult it is to be a player, such as GM Javokhir Sindarov, who does not give his opponent's second chances. Today, we eat our words. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> It took 11 games, but Gukesh has scored a victory in the 2026 Salesforce Fide World Championship. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> As WGM Sabina Foisor writes in her annotations below, Gukesh delivered a masterclass in tacit aggression. By playing the more stable 3. &hellip; c6 (instead ",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -456,14 +472,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
          "pubDate" : "Mon, 7 Dec 2026 22:36:00",
          "title" : "Gukesh right back in the match after victory in game 11 - 11"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136541279.cms\" />D Gukesh clinched a pivotal victory over Javokhir Sindarov in Game 11 of their championship showdown. This win has narrowed Sindarov's lead to a mere point, intensifying the competition. Gukesh, after falling behind by two points, exemplified resilience with his strategic play during the protracted endgame. With three games left, both competitors are poised for victory. The upcoming match is set for December 8, which coincidentally marks Sindarov's 21st birthday.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-beats-javokhir-sindarov-in-68-move-thriller-to-keep-world-championship-title-hopes-alive/articleshow/136541279.cms",
-         "pubDate" : "Mon, 07 Dec 2026 20:02:37",
-         "title" : "Gukesh beats Javokhir Sindarov to keep World Championship title hopes alive"
       },
       {
          "description" : "World Champion Gukesh Dommaraju is right back in the&#38;nbsp;Salesforce FIDE World Championship 2026 after beating GM Javokhir Sindarov in game 11 to cut the gap to a single point with three games to go. Sindarov seemed to be playing a rock-solid gam...",
@@ -704,14 +712,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess960-chess-championships-2026-start-in-portugal/",
          "pubDate" : "Fri, 04 Dec 2026 09:35:41",
          "title" : "European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 start in Portugal"
-      },
-      {
-         "description" : "The world&#39;s two highest-rated players were the 3 0 Thursday winners on December 3. GM Magnus Carlsen took the first tournament of the day, but world number-two GM Hikaru Nakamura stole the show by winning the two remaining events, all wins coming ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/carlsen-nakamura-3-0-thursday-12-03-2026",
-         "pubDate" : "Fri, 04 Dec 2026 09:30:00",
-         "title" : "Nakamura Wins Double 3 0 Thursday, Carlsen Takes First Event Of December 3"
       },
       {
          "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
