@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136675113.cms\" />Indian chess grandmaster D Gukesh revealed how a lengthy phone conversation with Virat Kohli helped him overcome a difficult phase in his career. Kohli advised him to prioritise personal well-being over titles and achievements. Gukesh said the conversation changed his outlook towards success, teaching him to focus on his responsibilities and accept outcomes peacefully.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
+         "pubDate" : "Sat, 12 Dec 2026 07:45:05",
+         "title" : "'Leave the rest to God': Gukesh reveals details of 'eye-opening' call with Kohli"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670949.cms\" />Uzbek coach Jakhongir Vakhidov has helped develop players including Javokhir Sindarov and Nodirbek Yakubboev in chess. His coaching began with guidance from his mother Feruza and later his father, grandmaster Tair Vahidov. Vakhidov competed at the 2022 Olympiad while serving as a coach for Uzbekistan's team. His son won against the Netherlands, helping Uzbekistan secure gold and prompting celebrations that delayed their conversation until Tashkent.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -30,7 +38,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
-         "pubDate" : "Fri, 11 Dec 2026 17:01:19",
+         "pubDate" : "Fri, 11 Dec 2026 17:01:00",
          "title" : "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13"
       },
       {
@@ -392,14 +400,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/im-truly-sorry-commentator-pepe-cuenca-issues-public-apology-over-racist-remarks-during-gukesh-game/articleshow/136565099.cms",
          "pubDate" : "Tue, 08 Dec 2026 14:37:37",
          "title" : "'I'm truly sorry': Commentator apologises over racist remarks during Gukesh game"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136555688.cms\" />As Gukesh pushed his passed pawn closer to promotion in the endgame, the commentators switched from Spanish to an exaggerated Indian accent. They made remarks including \"curry masala for dinner\", \"quick curry\" and \"people from Delhi are cheating\". The comments drew criticism, with several viewers questioning the language and tone used during the broadcast.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/curry-masala-to-people-from-delhi-are-cheating-spanish-commentators-racist-remarks-during-gukesh-game-spark-row/articleshow/136555688.cms",
-         "pubDate" : "Tue, 08 Dec 2026 09:52:01",
-         "title" : "Spanish commentators' racist remarks during Gukesh vs Sindarov game spark row"
       },
       {
          "description" : "Challenger Javokhir Sindarov won game 12 of the Salesforce FIDE World Championship 2026 on his 21st birthday to regain a two-point lead over World Champion Gukesh Dommaraju. In a sterile-looking middlegame, Gukesh ran into trouble after bringing h...",
