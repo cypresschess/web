@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Looking for an interesting over-the-board chess tournament to play, attend, or simply watch? There are plenty being staged all over the world, and we bring you ten remarkable chess events across five continents, taking place in December 2026 and January 2027. We do this in cooperation with MyChess.events, a comprehensive global platform that helps players discover upcoming events, check dates, venues, formats, prize funds and registration details.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/upcoming-tournaments-and-events-6",
+         "pubDate" : "Sun, 13 Dec 2026 13:00:00",
+         "title" : "Upcoming tournaments and events"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136697383.cms\" />Former Olympic champion Abhinav Bindra has praised D Gukesh for accepting his World Championship defeat against Javokhir Sindarov with dignity. Bindra admired Gukesh's honesty about his disappointment and his sportsmanship in acknowledging Sindarov's performance. He said the young Indian had taught an important lesson about handling failure, respecting opponents and valuing athletes beyond their victories.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-taught-india-how-to-dream-olympic-gold-medallist-abhinav-bindra/articleshow/136697383.cms",
+         "pubDate" : "Sun, 13 Dec 2026 09:08:37",
+         "title" : "'Gukesh taught India how to dream': Olympic gold medallist Abhinav Bindra"
+      },
+      {
          "description" : "The Dragon Variation enjoys legendary cult status. Some players devote their entire chess careers to studying it, exploring its possibilities and pitfalls. Those who wish to avoid the most dangerous lines of the Yugoslav Attack often turn to more positional alternatives within the same family of openings. One of these is the Hyper-Accelerated Dragon, which Robert Ris has presented in a repertoire course. Lukas K&ouml;pl, himself a long-time advocate of the white side of the opening, draws on his own experience in reviewing the video course.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -440,14 +456,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-12",
          "pubDate" : "Tue, 08 Dec 2026 22:32:40",
          "title" : "Daniel King analyses Sindarov's crucial victory in game 12"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136570343.cms\" />Defending champion D Gukesh suffered a heavy defeat against Javokhir Sindarov in Game 12 of the World Chess Championship on Tuesday. The Uzbek challenger now leads 7-5 and is just one draw away from becoming the new world champion.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-d-gukesh-on-brink-of-losing-world-title-after-crushing-defeat-to-javokhir-sindarov/articleshow/136570343.cms",
-         "pubDate" : "Tue, 08 Dec 2026 17:43:42",
-         "title" : "World Chess C'ship: Gukesh on brink of losing world title after crushing defeat to Sindarov"
       },
       {
          "description" : " After his amazing comeback with a win in Game 11, Gukesh wanted to capitalise on this momentum in Game 12. The Petroff led to a solid position for Black and equality. Gukesh tried for more; between 23.Reg1?!, 25.Kc1? and 26.Kd2? he went from equal to lost in just four moves. Javokhir Sindarov, on his 21st birthday, made no mistake in taking his chance, finishing things with a Queen sacrifice on move 33. Sindarov now leads 7-5 and only needs one draw from the final two games to become World Champion. The final rest day is on Wednesday and game 13 on Thursday.",
