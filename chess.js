@@ -34,6 +34,14 @@ news_feed (
          "title" : "USD 10,000 spent on knife, thousands more on gun skins: Curious world of Sindarov"
       },
       {
+         "description" : "The United States Chess Federation is pleased to announce the 2027 All-America Chess Team. Team members will receive team jackets and plaques by mail.The All-America Chess Team was created in 1987 to honor the very best players ages 18 and under. The team, one of the highest national honors attainable by a young chess player, is selected on the basis of age, rating, and chess activity during that year, similar to the selection process of \"all conference\" sports teams. This year's candidates were selected based on their age as of January 1, 2026, and their peak post-tournament rating from July 1, 2025 through June 30, 2026. Since this award is a \"post-season\" selection, the minimum rating lim",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/2027-us-chess-federation-all-america-chess-team-announced",
+         "pubDate" : "Sun, 13 Dec 2026 00:00:00",
+         "title" : "2027 US Chess Federation All-America Chess Team Announced"
+      },
+      {
          "description" : "On 10 December, Javokhir Sindarov held game 13 to reach 7&frac12; points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5&frac12;. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -704,14 +712,6 @@ news_feed (
          "link" : "https://new.uschess.org/news/wcc-round-9-gukesh-gambles",
          "pubDate" : "Sat, 05 Dec 2026 00:00:00",
          "title" : "WCC Round 9: Gukesh Gambles"
-      },
-      {
-         "description" : "Challengers: Yip Earns 3rd GM NormWith a round to spare, IM Carissa Yip earned her third GM norm on Thursday, Dec. 3 in the Challengers section of the 2026 XTX London Chess Classic. Despite a last-round loss to GM Rasmus Svane, Yip tied for first with 6&frac12;/9 and a 2680 performance rating, although Svane earned the qualification spot for next year's Masters section. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Carissa Yip! (Photo courtesy LCC/Lennart Ootes)<br> <br> <br> <br> Yip won all five of her games as White, including three of her first four rounds. After a clean win against the young English IM Supratit Banerjee in the opening round, Yip",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/carissa-yip-earns-3rd-gm-norm-2026-xtx-london-chess-classic",
-         "pubDate" : "Sat, 05 Dec 2026 00:00:00",
-         "title" : "Carissa Yip Earns 3rd GM Norm at 2026 XTX London Chess Classic"
       },
       {
          "description" : "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King shows the key moments of Game 9 in his video analysis.",
