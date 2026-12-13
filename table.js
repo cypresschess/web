@@ -1,5 +1,8 @@
 jtable([
+"HOUSTON","2026-12-12","6","<a href=https://ratings.uschess.org/event/202612120653 target='_blank'>chesspanda12122026saturday</a>",
+"HOUSTON","2026-12-12","9","<a href=https://ratings.uschess.org/event/202612120293 target='_blank'>Sri Guruvayurappan Temple Tournamen</a>",
 "SUGAR LAND","2026-12-12","10","<a href=https://ratings.uschess.org/event/202612120023 target='_blank'>FBCC 2025 National Have a Bagel Day</a>",
+"CYPRESS","2026-12-11","45","<a href=https://ratings.uschess.org/event/202612110313 target='_blank'>Knights of Cypress</a>",
 "HOUSTON","2026-12-11","17","<a href=https://ratings.uschess.org/event/202612110163 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "HOUSTON","2026-12-06","8","<a href=https://ratings.uschess.org/event/202612060263 target='_blank'>Bellaire Sunday Swiss 2026.12.06</a>",
 "HOUSTON","2026-12-06","21","<a href=https://ratings.uschess.org/event/202612060243 target='_blank'>Poison Pawns Club Championship 2026</a>",
@@ -96,7 +99,4 @@ jtable([
 "CYPRESS","2026-09-18","43","<a href=https://ratings.uschess.org/event/202609180333 target='_blank'>Knights of Cypress</a>",
 "HOUSTON","2026-09-18","51","<a href=https://ratings.uschess.org/event/202609180323 target='_blank'>Houston Fall FIDE 2026</a>",
 "SUGAR LAND","2026-09-18","25","<a href=https://ratings.uschess.org/event/202609180273 target='_blank'>FBCC Cheeseburger Day Open</a>",
-"SPRING","2026-09-18","28","<a href=https://ratings.uschess.org/event/202609180173 target='_blank'>THE FRIDAY KNIGHTS</a>",
-"HOUSTON","2026-09-13","14","<a href=https://ratings.uschess.org/event/202609130293 target='_blank'>Bellaire Sunday Swiss 2026.09.13</a>",
-"HOUSTON","2026-09-13","5","<a href=https://ratings.uschess.org/event/202609130073 target='_blank'>SEPT 13  SUNDAY SWISS</a>",
 ]);
