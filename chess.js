@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The Dragon Variation enjoys legendary cult status. Some players devote their entire chess careers to studying it, exploring its possibilities and pitfalls. Those who wish to avoid the most dangerous lines of the Yugoslav Attack often turn to more positional alternatives within the same family of openings. One of these is the Hyper-Accelerated Dragon, which Robert Ris has presented in a repertoire course. Lukas K&ouml;pl, himself a long-time advocate of the white side of the opening, draws on his own experience in reviewing the video course.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/review-robert-ris-hyper-accelerated-dragon-vol-1-2",
+         "pubDate" : "Sun, 13 Dec 2026 07:00:00",
+         "title" : "Review: Robert Ris - Hyper-Accelerated Dragon Vol. 1 & 2"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136678545.cms\" />Javokhir Sindarov's journey from a phone-addicted child in Tashkent to World Chess Champion challenges the notion that video games are distractions. Introduced to chess when his grandfather took away his phone, Sindarov never abandoned gaming, spending hours on Counter-Strike alongside his chess career. His post-victory indulgence in expensive gaming skins celebrates a passion that coexisted with, rather than hindered, his rise to the summit.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
