@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-in-geneva-part-4",
+         "pubDate" : "Sun, 13 Dec 2026 20:15:00",
+         "title" : "ChessBase in Geneva - A new world champion during L'Escalade (4)"
+      },
+      {
+         "description" : "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science&hellip; chess is a fascinating blend of all these elements! At the end of the match there was a big closing ceremony at CERN's Globe of Science and Innovation (CERN is the European Organization for Nuclear Research). You can watch the full ceremony in a Salesforce FIDE YouTube broadcast. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/a-new-chapter-in-chess-history",
+         "pubDate" : "Sun, 13 Dec 2026 17:35:36",
+         "title" : "A new chapter in chess history"
+      },
+      {
          "description" : "Looking for an interesting over-the-board chess tournament to play, attend, or simply watch? There are plenty being staged all over the world, and we bring you ten remarkable chess events across five continents, taking place in December 2026 and January 2027. We do this in cooperation with MyChess.events, a comprehensive global platform that helps players discover upcoming events, check dates, venues, formats, prize funds and registration details.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -32,6 +48,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/usd-10000-spent-on-knife-thousands-more-on-gun-skins-the-curious-world-of-chess-champion-javokhir-sindarov/articleshow/136678545.cms",
          "pubDate" : "Sun, 13 Dec 2026 00:30:00",
          "title" : "USD 10,000 spent on knife, thousands more on gun skins: Curious world of Sindarov"
+      },
+      {
+         "description" : "Only a handful of the 2,400 players made it through Saturday's grueling triple-round schedule with unblemished 5/5 scores in the 2026 US Chess Grade (K-12) National Championships. On Championship Sunday, there is still everything to play for in all 13 sections! <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Unless otherwise noted, all photos today are by Photography in Motion and all annotations are by our live commentator WGM Sabina Foisor, who will be covering both rounds on Twitch! Grade by Grade<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Logan Shafer (L) defeated Abhiram P",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/k-12-grades-come-down-wire",
+         "pubDate" : "Sun, 13 Dec 2026 00:00:00",
+         "title" : "K-12 Grades Come Down to the Wire"
       },
       {
          "description" : "The United States Chess Federation is pleased to announce the 2027 All-America Chess Team. Team members will receive team jackets and plaques by mail.The All-America Chess Team was created in 1987 to honor the very best players ages 18 and under. The team, one of the highest national honors attainable by a young chess player, is selected on the basis of age, rating, and chess activity during that year, similar to the selection process of \"all conference\" sports teams. This year's candidates were selected based on their age as of January 1, 2026, and their peak post-tournament rating from July 1, 2025 through June 30, 2026. Since this award is a \"post-season\" selection, the minimum rating lim",
@@ -704,14 +728,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-9",
          "pubDate" : "Sat, 05 Dec 2026 12:30:00",
          "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
-      },
-      {
-         "description" : "What a game! Trailing 5-3 after failing to generate any chances as White, GM Gukesh Dommaraju decided that it was time to spice things up with the Modern Defense. Gukesh wanted a complicated, double-edged game where he could create serious problems for GM Javokhir Sindarov, and despite the peaceful result, he most certainly got one. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Sindarov gets down to business against Gukesh's Modern Defense. (Photo courtesy FIDE/Michal Walusza)<br> <br> <br> <br> Beginning with 3. Nc3, Sindarov signaled an intention to enter into a sharp position with opposite-side castling, yet again demonstrating his preference for ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-9-gukesh-gambles",
-         "pubDate" : "Sat, 05 Dec 2026 00:00:00",
-         "title" : "WCC Round 9: Gukesh Gambles"
       },
       {
          "description" : "The ninth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Modern Defence and developed into a sharp, double-edged battle. Daniel King shows the key moments of Game 9 in his video analysis.",
