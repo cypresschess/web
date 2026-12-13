@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136678545.cms\" />Javokhir Sindarov's journey from a phone-addicted child in Tashkent to World Chess Champion challenges the notion that video games are distractions. Introduced to chess when his grandfather took away his phone, Sindarov never abandoned gaming, spending hours on Counter-Strike alongside his chess career. His post-victory indulgence in expensive gaming skins celebrates a passion that coexisted with, rather than hindered, his rise to the summit.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/usd-10000-spent-on-knife-thousands-more-on-gun-skins-the-curious-world-of-chess-champion-javokhir-sindarov/articleshow/136678545.cms",
+         "pubDate" : "Sun, 13 Dec 2026 00:30:00",
+         "title" : "USD 10,000 spent on knife, thousands more on gun skins: Curious world of Sindarov"
+      },
+      {
          "description" : "On 10 December, Javokhir Sindarov held game 13 to reach 7&frac12; points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5&frac12;. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
          "pubDate" : "Sat, 12 Dec 2026 20:00:00",
          "title" : "Gukesh, the day after: \"I don't have any regrets\""
+      },
+      {
+         "description" : "GM Hikaru Nakamura has raised the bar in Bullet Brawl once again, storming to victory with 260 points after racking up 31 consecutive wins during Saturday&#39;s arena. He also extended his remarkable tournament-winning streak to 11 straight Chess.com ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026",
+         "pubDate" : "Sat, 12 Dec 2026 17:58:00",
+         "title" : "Nakamura Crushes Bullet Brawl With Record 103-Point Margin"
       },
       {
          "description" : "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde",
@@ -434,14 +450,6 @@ news_feed (
          "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136565099.cms\" />Chess.com commentator Pepe Cuenca said he wanted to personally address the controversy and apologise for his remarks during Monday's broadcast. The Spanish commentator faced criticism after clips from the Spanish-language coverage went viral, with viewers accusing him and fellow commentators of making racially insensitive comments about Indian world champion Gukesh.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/im-truly-sorry-commentator-pepe-cuenca-issues-public-apology-over-racist-remarks-during-gukesh-game/articleshow/136565099.cms",
-         "pubDate" : "Tue, 08 Dec 2026 14:37:37",
-         "title" : "'I'm truly sorry': Commentator apologises over racist remarks during Gukesh game"
-      },
-      {
          "description" : "Challenger Javokhir Sindarov won game 12 of the Salesforce FIDE World Championship 2026 on his 21st birthday to regain a two-point lead over World Champion Gukesh Dommaraju. In a sterile-looking middlegame, Gukesh ran into trouble after bringing h...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -720,14 +728,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/yakubboev-wins-freestyle-friday-dec-4-2026",
          "pubDate" : "Fri, 04 Dec 2026 20:33:00",
          "title" : "Yakubboev Claims First In Four-Way Freestyle Friday Tie"
-      },
-      {
-         "description" : "Timur Turlov, the president of the International Chess Federation (FIDE), and his company Freedom Holding Corp., one of chess&#38;rsquo;s biggest financial backers, have been charged with fraud by the U.S. Securities and Exchange Commission (SEC). The...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sec-charges-fide-president-timur-turlov-freedom-holding-fraud",
-         "pubDate" : "Fri, 04 Dec 2026 19:02:00",
-         "title" : "FIDE President Turlov And Freedom Holding Face SEC Fraud Charges"
       },
       {
          "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
