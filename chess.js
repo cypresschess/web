@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/dont-carry-the-crown-gukeshs-advice-to-new-world-champion-sindarov-after-title-loss/articleshow/136714022.cms",
+         "pubDate" : "Mon, 14 Dec 2026 02:43:27",
+         "title" : "'Don't carry the crown': Gukesh's advice to new champion Sindarov after title loss"
+      },
+      {
          "description" : "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -456,14 +464,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/from-a-5-year-old-pocketing-15k-to-becoming-indias-2nd-youngest-im-after-praggnanandhaa-the-rise-of-chess-prodigy-aarit-kapil/articleshow/136580685.cms",
          "pubDate" : "Wed, 09 Dec 2026 05:25:53",
          "title" : "From a 5-yo pocketing 15k to India's 2nd-youngest IM after Pragg: Rise of Aarit Kapil"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136576892.cms\" />Javokhir Sindarov bounced back from a heartbreaking defeat to deliver a crushing blow to reigning champion D Gukesh in Game 12 of the World Championship match. On his 21st birthday, the Uzbek challenger produced a stunning queen sacrifice to win and stretch his lead to 7-5. With two games remaining, Gukesh faces a monumental fight to retain his crown.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-suffers-shocking-defeat-against-javokhir-sindarov-in-game-12-is-there-any-hope-of-comeback/articleshow/136576892.cms",
-         "pubDate" : "Wed, 09 Dec 2026 01:17:09",
-         "title" : "D Gukesh suffers shocking defeat in Game 12: Is there any hope of comeback?"
       },
       {
          "description" : "GM Frederik Svane scored a magnificent 7.5/9 to win the Fifth International President Cup Masters in Tashkent, Uzbekistan last weekend, finishing two points clear of the field. His 2865 performance helped lift him and his older brother, GM Rasmus ...",
