@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "In a recent interview, new world chess champion Javokhir Sindarov explained that his next goal was to become the best chess player in the world. Sindarov was referring to the FIDE world rankings, in which three players still rank ahead of him. But perhaps Sindarov is already the world's best player - if the rankings are calculated on the basis of recent performances. | Photo: Freestyle Chess",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world",
+         "pubDate" : "Mon, 14 Dec 2026 19:20:00",
+         "title" : "Who is the best chess player in the world?"
+      },
+      {
          "description" : "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch this 11-minute video, which was compiled with AI assistance, to see what he has said on the subject.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1050,7 +1058,7 @@ news_feed (
          "title" : "Chess Players Sought for Coventry University Research"
       },
       {
-         "description" : " The World Chess Championship 2026 takes place Tue 24th November to Sat 12th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India faces challenger Javokhir Sindarov. I will have live moves. Sindarov has the white pieces in game one.",
+         "description" : " The World Chess Championship 2026 took place Tue 24th November to Thu 10th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India was defeated by his challenger, Javokhir Sindarov, 7&frac12;-5&frac12;. The match started with four draws. Gukesh blundered in game 5 and hadn't really recovered in game 6 where Sindarov played aggressively with the black pieces and won a fine game. The match then had four more draws. Gukesh seemed to be applying some pressure and that paid off with a win in game 11. Gukesh tried too hard in game 12 and lost a bad game. The final game 13 was very exciting with Gukesh coming very close to a win before having to accept a draw and the l",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
          "link" : "https://theweekinchess.com/chessnews/events/world-chess-championship-2026",
