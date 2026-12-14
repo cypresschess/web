@@ -5,9 +5,9 @@ news_feed (
          "description" : "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chessbase-in-geneva-part-4",
+         "link" : "https://en.chessbase.com/post/chessbase-in-geneva-a-new-world-champion-during-l-escalade-5",
          "pubDate" : "Sun, 13 Dec 2026 20:15:00",
-         "title" : "ChessBase in Geneva - A new world champion during L'Escalade (4)"
+         "title" : "ChessBase in Geneva - A new world champion during L'Escalade (5)"
       },
       {
          "description" : "It has never been easy to categorise chess as an activity. A game, a sport, an art form, a science&hellip; chess is a fascinating blend of all these elements! At the end of the match there was a big closing ceremony at CERN's Globe of Science and Innovation (CERN is the European Organization for Nuclear Research). You can watch the full ceremony in a Salesforce FIDE YouTube broadcast. | Photo: Nils Rohde / ChessBase",
@@ -48,6 +48,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/usd-10000-spent-on-knife-thousands-more-on-gun-skins-the-curious-world-of-chess-champion-javokhir-sindarov/articleshow/136678545.cms",
          "pubDate" : "Sun, 13 Dec 2026 00:30:00",
          "title" : "USD 10,000 spent on knife, thousands more on gun skins: Curious world of Sindarov"
+      },
+      {
+         "description" : "Orlando, FL: The 501(c)3 US Chess Federation's 2026 US Chess Grade (K-12) National Championships took place from December 11 through 13 at Rosen Shingle Creek in Orlando, Florida. This annual tournament takes place every December, and it is the only national tournament with no \"Under\" sections, instead putting every player from each grade in one section to compete for the title of Grade Champion. 38 individual champions and co-champions were crowned across the 13 sections in addition to 16 team champions and co-champions. New York produced 11 individual champions and co-champions, followed by Texas with four, Florida and Pennsylvania with three each, and two each for California, New Jersey, ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/flash-report-winners-crowned-2026-us-chess-grade-k-12-national-championships-orlando",
+         "pubDate" : "Sun, 13 Dec 2026 00:00:00",
+         "title" : "Flash Report: Winners Crowned at 2026 US Chess Grade (K-12) National Championships in Orlando"
       },
       {
          "description" : "Only a handful of the 2,400 players made it through Saturday's grueling triple-round schedule with unblemished 5/5 scores in the 2026 US Chess Grade (K-12) National Championships. On Championship Sunday, there is still everything to play for in all 13 sections! <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Unless otherwise noted, all photos today are by Photography in Motion and all annotations are by our live commentator WGM Sabina Foisor, who will be covering both rounds on Twitch! Grade by Grade<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Logan Shafer (L) defeated Abhiram P",
@@ -648,14 +656,6 @@ news_feed (
          "link" : "https://new.uschess.org/news/updates-affiliate-email-blast-guidelines",
          "pubDate" : "Mon, 07 Dec 2026 00:00:00",
          "title" : "Updates to Affiliate Email Blast Guidelines"
-      },
-      {
-         "description" : "Game 10 was about as stellar an affair as possible from GM Gukesh Dommaraju, who generated significant winning chances for the first time in the match. But GM Javokhir Sindarov managed to defend his position - and his two-point lead in the match - when Gukesh's entire initiative disappeared with one inacurracy on move 25. As our commentator for todays' game, GM Awonder Liang, writes in his annotations, \"Sindarov doesn't give second chances.\" <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy FIDE/Michal Walusza.<br> <br> <br> <br> Despite the \"solid\" reputation of the Petrov Defense, Gukesh elected to enter into it once again as White, and ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-10-sindarov-doesnt-give-second-chances",
-         "pubDate" : "Mon, 07 Dec 2026 00:00:00",
-         "title" : "WCC Round 10: Sindarov Doesn't Give Second Chances"
       },
       {
          "description" : " Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he found himself fighting to hold the draw before the players repeated moves on move 43.",
