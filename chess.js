@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch this 11-minute video, which was compiled with AI assistance, to see what he has said on the subject.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/kasparov-63-on-the-greatest-players-in-chess-history",
+         "pubDate" : "Mon, 14 Dec 2026 12:30:00",
+         "title" : "Kasparov, 63, on the greatest players in chess history"
+      },
+      {
          "description" : "The Argentine Championship, known as the \"Campeonato Argentino Superior\", took place from 2 to 11 December. The tournament marked the start of a busy month of chess for Faustino Oro. Having won the national championship in the first half of December, he will now compete in the Magistral Szmetan Giardelli, which takes place in Argentina from 13 to 21 December, once again alongside Diego Flores, among others. At 13, Oro became the youngest Argentine champion in history. | Photo: Argentine Chess Federation",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
