@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The Argentine Championship, known as the \"Campeonato Argentino Superior\", took place from 2 to 11 December. The tournament marked the start of a busy month of chess for Faustino Oro. Having won the national championship in the first half of December, he will now compete in the Magistral Szmetan Giardelli, which takes place in Argentina from 13 to 21 December, once again alongside Diego Flores, among others. At 13, Oro became the youngest Argentine champion in history. | Photo: Argentine Chess Federation",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/argentine-championship-2026-report",
+         "pubDate" : "Mon, 14 Dec 2026 09:00:00",
+         "title" : "Faustino Oro scores impressive 9&frac12;/11 to win Argentine Championship"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
