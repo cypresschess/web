@@ -18,12 +18,36 @@ news_feed (
          "title" : "Faustino Oro scores impressive 9&frac12;/11 to win Argentine Championship"
       },
       {
+         "description" : "You can now find chess near you on our new Local Chess page. Find local clubs, tournaments, and coaches by location, then join, play, or train with people in your own city.&#38;nbsp; Here&#39;s what you need to know about our new Local Chess page: Ches...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-local-chess",
+         "pubDate" : "Mon, 14 Dec 2026 08:00:00",
+         "title" : "Connect With All Chess Near You With Chess.com's New Local Chess Page"
+      },
+      {
+         "description" : "We&#39;re excited to announce the 12 Days of Checkmate, a festive Daily Puzzle series you&#39;ll truly love, running December 14 through 25. Over 12 days, you&#39;ll solve 12 checkmate puzzles, each one move longer than the day before. It all starts with a ma...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026",
+         "pubDate" : "Mon, 14 Dec 2026 06:00:00",
+         "title" : "Celebrate The Holiday Season With Daily Puzzle's 12 Days Of Checkmate"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/dont-carry-the-crown-gukeshs-advice-to-new-world-champion-sindarov-after-title-loss/articleshow/136714022.cms",
          "pubDate" : "Mon, 14 Dec 2026 02:43:27",
          "title" : "'Don't carry the crown': Gukesh's advice to new champion Sindarov after title loss"
+      },
+      {
+         "description" : "The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open.<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open at https://kcfuniversitycup.org/.With no entry fee, the tournament offers students an opportunity to represent their institutions, compete against other collegiate teams, and play for a memorable prize - an online training session with Garry Kasparov. Nine Rounds of Team Compe",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/registration-opens-2027-kasparov-chess-foundation-university-cup",
+         "pubDate" : "Mon, 14 Dec 2026 00:00:00",
+         "title" : "Registration Opens for the 2027 Kasparov Chess Foundation University Cup"
       },
       {
          "description" : "On our last day in Geneva the whole city was celebrating L'Escalade, the anniversary of Geneva's famous defence against the surprise attack by the Duke of Savoy in 1602. We headed in for the big evening: a live string ensemble, a light show, the crowning of the new champion, the Uzbek national anthem with family, friends and fans singing along (a really touching moment), and Sindarov's speech as the newly crowned world chess champion! | Photo: Nils Rohde",
@@ -666,14 +690,6 @@ news_feed (
          "title" : "Daniel King analyses game 10 from the match in Geneva"
       },
       {
-         "description" : "A new version of the guide to sending an Affiliate Email Blast is now available. While most information is unchanged, updates include:Information about pricing structureMore tips on search functionalityInformation on why an email blast may be rejectedThis last point is the most substantial addition, and it is reprinted below in full: \"Only chess events such as tournaments, scheduled group classes, camps, employment opportunities, and related activities will be allowed to be promoted under this program. Email blasts may not be generated for commercial sales of chess material, services such as private lessons, fundraising, or other non-chess event purposes. US Chess reserves the right to refus",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/updates-affiliate-email-blast-guidelines",
-         "pubDate" : "Mon, 07 Dec 2026 00:00:00",
-         "title" : "Updates to Affiliate Email Blast Guidelines"
-      },
-      {
          "description" : " Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he found himself fighting to hold the draw before the players repeated moves on move 43.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -760,22 +776,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
          "pubDate" : "Fri, 4 Dec 2026 21:51:00",
          "title" : "Gukesh survives to fight another day after a wild game 9 - 9"
-      },
-      {
-         "description" : "World Champion Gukesh Dommaraju met 1.e4 with the risky 1...g6 in game nine of the Salesforce FIDE World Championship 2026 and got the huge fight he was playing for. It could, and perhaps should, have backfired, after Challenger GM Javokhir Sindar...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-9",
-         "pubDate" : "Fri, 04 Dec 2026 21:00:00",
-         "title" : "Sindarov Misses Chance To Take 3-Point Lead As Gukesh Goes All-Out In Game 9"
-      },
-      {
-         "description" : "GM Nodirbek Yakubboev emerged victorious in the final regular Freestyle Friday of 2026 on December 4, edging out GMs Pranav V, Parham Maghsoodloo, and Ian Nepomniachtchi on tiebreaks after all four players finished with 8.5/11. The Uzbek grandmas...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/yakubboev-wins-freestyle-friday-dec-4-2026",
-         "pubDate" : "Fri, 04 Dec 2026 20:33:00",
-         "title" : "Yakubboev Claims First In Four-Way Freestyle Friday Tie"
       },
       {
          "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
@@ -1056,14 +1056,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/world-chess-championship-2026",
          "pubDate" : "Mon, 23 Nov 2026 22:54:00",
          "title" : "World Chess Championship 2026 - Games and Results"
-      },
-      {
-         "description" : "The Salesforce&#160;FIDE World Chess Championship Match 2026 between Dommaraju Gukesh the defending Champion and Javokhir Sindarov the Challenger, starts tomorrow in Geneva, Switzerland! The Match will be played from 24 November 12 December at the Fondation Martin Bodmer in Cologny, a unique heritage library - recognized as World Heritage by UNESCO. The Match will feature 14 classical games, and the first player to reach 7&frac12; points wins the match and the title. If the score is equal []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/world-chess-championship-match-2026-starts-in-switzerland/",
-         "pubDate" : "Mon, 23 Nov 2026 15:02:40",
-         "title" : "World Chess Championship Match 2026 starts in Switzerland"
       }
    ]
 }
