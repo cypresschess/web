@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage-and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/vishy-s-verdict",
+         "pubDate" : "Tue, 15 Dec 2026 15:28:33",
+         "title" : "Vishy's Verdict"
+      },
+      {
          "description" : "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
