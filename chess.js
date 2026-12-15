@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
+         "pubDate" : "Tue, 15 Dec 2026 06:54:21",
+         "title" : "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136746434.cms\" />Grandmaster (GM) Abhijeet Gupta's viral post questioning the absence of the National Chess Championship in 2026 helped bring the tournament forward. In a remarkable twist, he went on to win the title himself in Varanasi, 15 years after his first triumph. In an exclusive interview with TimesofIndia.com, Gupta discusses his unbeaten run, his daughter's memorable prize ceremony appearance, India's national championship format and his World Cup qualification.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/imagine-if-i-had-not-won-the-surprising-twist-behind-indias-national-chess-champion-abhijeet-gupta-exclusive/articleshow/136746434.cms",
+         "pubDate" : "Tue, 15 Dec 2026 05:51:26",
+         "title" : "'Imagine if I'd not won': The surprising twist behind India's new chess champion"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136744364.cms\" />Indian Grandmaster Nihal Sarin is hoping to compete at the World Rapid and Blitz Championships in Istanbul from December 26-30, but a lost passport and visa have created uncertainty. Despite securing a replacement passport quickly, his visa remains a concern. Fresh from sharing the London Open Rapid title with Magnus Carlsen and Maxime Vachier-Lagrave, Sarin remains a strong medal contender for India.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -504,14 +520,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess-champions-2026-crowned/",
          "pubDate" : "Wed, 09 Dec 2026 14:36:08",
          "title" : "European Rapid, Blitz and Fischer Random Chess Champions 2026 crowned"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136587235.cms\" />Defending champion D Gukesh faces a critical challenge against Javokhir Sindarov, who is tantalisingly close to victory, only half a point away. In this intense 14-game match, Sindarov currently leads by 7-5. Gukesh expressed disappointment over a missed draw opportunity in the twelfth game but remains resolute in his efforts.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-will-fight-till-the-end-gukesh-refuses-to-give-up-as-sindarov-moves-within-half-a-point-of-world-title/articleshow/136587235.cms",
-         "pubDate" : "Wed, 09 Dec 2026 09:23:00",
-         "title" : "'Will fight till the end': Gukesh refuses to give up as Sindarov closes in on title"
       },
       {
          "description" : "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dubious plan, allowing Sindarov to finish the game with a memorable queen sacrifice. The Uzbek grandmaster now needs just half a point from the remaining two games to claim the world title. | Photo: Nils Rohde / ChessBase",
