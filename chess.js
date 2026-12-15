@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/what-s-on-the-telly-2",
+         "pubDate" : "Tue, 15 Dec 2026 12:25:38",
+         "title" : "What's On the Telly? (2)"
+      },
+      {
+         "description" : "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend both his titles against a formidable field of challengers, including some of the most talented players of the younger generation.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
+         "pubDate" : "Tue, 15 Dec 2026 11:00:00",
+         "title" : "Istanbul prepares for a spectacular end to the chess year"
+      },
+      {
          "description" : "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
