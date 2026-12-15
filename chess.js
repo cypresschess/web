@@ -2,7 +2,7 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage-and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde",
+         "description" : "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage-and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde, ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/vishy-s-verdict",
@@ -24,6 +24,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
          "pubDate" : "Tue, 15 Dec 2026 11:00:00",
          "title" : "Istanbul prepares for a spectacular end to the chess year"
+      },
+      {
+         "description" : "GM Magnus Carlsen has been confirmed to defend both of his world titles at the 2026 FIDE World Rapid &#38;amp; Blitz Championships in Istanbul, Turkiye from December 26-30. The Norwegian, who has won a record 15 world titles across both formats, leads...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields",
+         "pubDate" : "Tue, 15 Dec 2026 09:19:00",
+         "title" : "Carlsen, Assaubayeva, Goryachkina To Defend World Rapid & Blitz Titles"
       },
       {
          "description" : "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice.",
@@ -770,14 +778,6 @@ news_feed (
          "title" : "Abdusattorov and Svane clinch titles at London Chess Classic"
       },
       {
-         "description" : "World Champion Gukesh Dommaraju sacrificed an exchange and was objectively winning for the first time in the Salesforce FIDE World Championship 2026, but Challenger GM Javokhir Sindarov fought back brilliantly in game 10. It was even Gukesh who ha...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-10-1",
-         "pubDate" : "Sun, 06 Dec 2026 02:00:00",
-         "title" : "Sindarov Survives Gukesh Onslaught In Game 10"
-      },
-      {
          "description" : "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & L&oacute;gica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young talents. The company's junior team also picked up two awards, while \"Xadrez Potiguar - Arte Aplicada Femenino\" secured the women's title. The organisers plan to expand the competition over the next four years. | Photos: Brazilian Chess Confederation (CBX)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1088,14 +1088,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/world-chess-championship-off-to-a-promising-start",
          "pubDate" : "Wed, 25 Nov 2026 00:36:00",
          "title" : "World Chess Championship off to a promising start - 1"
-      },
-      {
-         "description" : "Coventry University MSc Psychology student Steven Mayne is seeking experienced competitive chess players, including titled players, for a research study exploring mental health help-seeking and competitive pressure in individual and...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/chess-players-sought-for-coventry-university-research/",
-         "pubDate" : "Tue, 24 Nov 2026 16:43:01",
-         "title" : "Chess Players Sought for Coventry University Research"
       }
    ]
 }
