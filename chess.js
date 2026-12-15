@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136744364.cms\" />Indian Grandmaster Nihal Sarin is hoping to compete at the World Rapid and Blitz Championships in Istanbul from December 26-30, but a lost passport and visa have created uncertainty. Despite securing a replacement passport quickly, his visa remains a concern. Fresh from sharing the London Open Rapid title with Magnus Carlsen and Maxime Vachier-Lagrave, Sarin remains a strong medal contender for India.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/my-visa-is-gone-indias-medal-hopeful-nihal-sarin-faces-uncertainity-over-world-rapid-blitz-participation-in-istanbul/articleshow/136744364.cms",
+         "pubDate" : "Tue, 15 Dec 2026 02:21:53",
+         "title" : "'My visa is gone': India's medal hopeful Sarin faces uncertainity over WRB future"
+      },
+      {
+         "description" : "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took first place on tiebreaks in the blitz and Fischer Random events respectively. Alexandra Kosteniuk, Stavroula Tsolakidou and Aleksandra Maltsevskaya topped the women's standings in the three tournaments. | Pictured: Giga Quaparadze, Denis Lazavik and Shant Sargsyan | Photo: Portuguese Chess Federation",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/european-rapid-blitz-chess960-championships-2026",
+         "pubDate" : "Mon, 14 Dec 2026 23:55:00",
+         "title" : "Lazavik, Kollars and Navara claim European titles in Portugal"
+      },
+      {
          "description" : "In a recent interview, new world chess champion Javokhir Sindarov explained that his next goal was to become the best chess player in the world. Sindarov was referring to the FIDE world rankings, in which three players still rank ahead of him. But perhaps Sindarov is already the world's best player - if the rankings are calculated on the basis of recent performances. | Photo: Freestyle Chess",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -10,7 +26,7 @@ news_feed (
          "title" : "Who is the best chess player in the world?"
       },
       {
-         "description" : "World Bullet Champion GM Nihal Sarin went on a five-game winning streak as he dominated the 1+1 section to beat GM Hans Niemann 13.5-10.5 in their Round of 16 Speed Chess Championship XI clash. Nihal at one point trailed by four points and confess...",
+         "description" : "Reigning Bullet Chess Champion GM Nihal Sarin went on a five-game winning streak as he dominated the 1+1 section to beat GM Hans Niemann 13.5-10.5 in their Round of 16 Speed Chess Championship XI clash. Nihal at one point trailed by four points an...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann",
@@ -512,14 +528,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/announcing-goofygen-bot",
          "pubDate" : "Wed, 09 Dec 2026 06:00:00",
          "title" : "Play Chess Against The New GoofyGen Bot!"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136580685.cms\" />At five, Aarit Kapil stunned his father by winning all nine games in his first online tournament and pocketing Rs 15,000. Six years later, the New Delhi youngster has become India's second-youngest International Master. From an extraordinary early start to catching GM Srinath Narayanan's attention, discover the story behind his rapid rise and ambitions.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/from-a-5-year-old-pocketing-15k-to-becoming-indias-2nd-youngest-im-after-praggnanandhaa-the-rise-of-chess-prodigy-aarit-kapil/articleshow/136580685.cms",
-         "pubDate" : "Wed, 09 Dec 2026 05:25:53",
-         "title" : "From a 5-yo pocketing 15k to India's 2nd-youngest IM after Pragg: Rise of Aarit Kapil"
       },
       {
          "description" : "GM Frederik Svane scored a magnificent 7.5/9 to win the Fifth International President Cup Masters in Tashkent, Uzbekistan last weekend, finishing two points clear of the field. His 2865 performance helped lift him and his older brother, GM Rasmus ...",
