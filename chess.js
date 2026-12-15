@@ -10,6 +10,14 @@ news_feed (
          "title" : "Who is the best chess player in the world?"
       },
       {
+         "description" : "World Bullet Champion GM Nihal Sarin went on a five-game winning streak as he dominated the 1+1 section to beat GM Hans Niemann 13.5-10.5 in their Round of 16 Speed Chess Championship XI clash. Nihal at one point trailed by four points and confess...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann",
+         "pubDate" : "Mon, 14 Dec 2026 14:34:46",
+         "title" : "Nihal Blows Niemann Away In Bullet To Set Up Quarterfinal Vs. Nakamura"
+      },
+      {
          "description" : "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch this 11-minute video, which was compiled with AI assistance, to see what he has said on the subject.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -730,14 +738,6 @@ news_feed (
          "title" : "Sindarov Survives Gukesh Onslaught In Game 10"
       },
       {
-         "description" : "GM Hikaru Nakamura extended his remarkable tournament winning streak to eight straight Chess.com titled events, claiming first place in Saturday&#39;s Bullet Brawl&#38;nbsp;with an impressive score of 203. GM Arjun Erigaisi, who held the lead at the half...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-5-2026",
-         "pubDate" : "Sat, 05 Dec 2026 19:28:00",
-         "title" : "Nakamura Wins 8th Straight Titled Event With Commanding 203 Score"
-      },
-      {
          "description" : "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & L&oacute;gica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young talents. The company's junior team also picked up two awards, while \"Xadrez Potiguar - Arte Aplicada Femenino\" secured the women's title. The organisers plan to expand the competition over the next four years. | Photos: Brazilian Chess Confederation (CBX)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1056,14 +1056,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/chess-players-sought-for-coventry-university-research/",
          "pubDate" : "Tue, 24 Nov 2026 16:43:01",
          "title" : "Chess Players Sought for Coventry University Research"
-      },
-      {
-         "description" : " The World Chess Championship 2026 took place Tue 24th November to Thu 10th December 2026 in Geneva, Switzerland. Defending Champion Gukesh Dommaraju from India was defeated by his challenger, Javokhir Sindarov, 7&frac12;-5&frac12;. The match started with four draws. Gukesh blundered in game 5 and hadn't really recovered in game 6 where Sindarov played aggressively with the black pieces and won a fine game. The match then had four more draws. Gukesh seemed to be applying some pressure and that paid off with a win in game 11. Gukesh tried too hard in game 12 and lost a bad game. The final game 13 was very exciting with Gukesh coming very close to a win before having to accept a draw and the l",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/world-chess-championship-2026",
-         "pubDate" : "Mon, 23 Nov 2026 22:54:00",
-         "title" : "World Chess Championship 2026 - Games and Results"
       }
    ]
 }
