@@ -1104,14 +1104,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-corporate-chess-championship-2026-starts-in-france/",
          "pubDate" : "Thu, 26 Nov 2026 17:30:27",
          "title" : "European Corporate Chess Championship 2026 starts in France"
-      },
-      {
-         "description" : " Salesforce FIDE World Chess Championship Match Game 2. Gukesh had his first game with the white pieces and chose the London System, because, why not? \"It's a cool opening.\" As it turned out Sindarov came prepared and after just 15 moves he was very comfortably placed. Recognising this Gukesh chose a line that led to a three-fold repetition and a draw on move 20; the position was \"super-safe\" for both players according to Sindarov.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
-         "pubDate" : "Wed, 25 Nov 2026 19:12:00",
-         "title" : "Gukesh's London System doesn't surprise Sindarov - 2"
       }
    ]
 }
