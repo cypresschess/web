@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136776032.cms\" />Newly crowned World Chess Champion Javokhir Sindarov has withdrawn from the Tata Steel Chess Tournament 2027, with Indian GM Arjun Erigaisi joining the line-up alongside Wesley So and Parham Maghsoodloo. Erigaisi also clarified that he did not help Sindarov prepare for his World Championship match against D Gukesh, as the contest was against a fellow Indian.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-champion-javokhir-sindarov-pulls-out-of-wijk-aan-zee-masters-indian-gm-among-replacements/articleshow/136776032.cms",
+         "pubDate" : "Wed, 16 Dec 2026 03:05:48",
+         "title" : "Sindarov pulls out of Wijk aan Zee Masters; Indian GM among replacements"
+      },
+      {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -512,14 +520,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/grandmaster-abhijeet-gupta-wins-63rd-national-chess-championship-with-unbeaten-record/articleshow/136614112.cms",
          "pubDate" : "Thu, 10 Dec 2026 07:21:21",
          "title" : "GM Abhijeet Gupta wins 63rd National Chess Championship with unbeaten record"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136608420.cms\" />Reigning Champ Must Win Both Games To Force Tie-Break While Sindarov Needs Only Half A Point",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-championship-how-are-gukeshs-chances-looking-after-game-12-horror/articleshow/136608420.cms",
-         "pubDate" : "Thu, 10 Dec 2026 01:39:12",
-         "title" : "World Championship: How are Gukesh's chances looking after Game 12 horror?"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136608214.cms\" />",
@@ -1088,14 +1088,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-london-system-doesnt-surprise-sindarov",
          "pubDate" : "Wed, 25 Nov 2026 19:12:00",
          "title" : "Gukesh's London System doesn't surprise Sindarov - 2"
-      },
-      {
-         "description" : " Game one of the FIDE World Chess Championship in Geneva was a Berlin Defence drawn by repetition in 38 moves. Javokhir Sindarov opened with 1.e4 and found an older variation that tested his opponent. Gukesh fell behind on the clock but continued to find good moves. The players eventually steered the game towards a well-played draw.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/world-chess-championship-off-to-a-promising-start",
-         "pubDate" : "Wed, 25 Nov 2026 00:36:00",
-         "title" : "World Chess Championship off to a promising start - 1"
       }
    ]
 }
