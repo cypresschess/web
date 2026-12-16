@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Is excellence in chess an indicator of superior intelligence? Drawing on recent remarks by Daniil Dubov and the reflections of Miguel de Unamuno, this article examines the relationship between talent, cognitive abilities and the practice of chess. It also draws parallels with current debates on artificial intelligence and questions the tendency to exaggerate the educational and therapeutic benefits of the game for commercial purposes. | Photo: Xabier Urresti Ortiz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
+         "pubDate" : "Wed, 16 Dec 2026 07:00:00",
+         "title" : "Chess, intelligence and the business of overpromising"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136776032.cms\" />Newly crowned World Chess Champion Javokhir Sindarov has withdrawn from the Tata Steel Chess Tournament 2027, with Indian GM Arjun Erigaisi joining the line-up alongside Wesley So and Parham Maghsoodloo. Erigaisi also clarified that he did not help Sindarov prepare for his World Championship match against D Gukesh, as the contest was against a fellow Indian.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
