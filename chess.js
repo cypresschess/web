@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
+         "pubDate" : "Tue, 15 Dec 2026 23:55:00",
+         "title" : "Nikita Vitiugov on six months as Javokhir Sindarov's second"
+      },
+      {
          "description" : "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage-and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde, ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/vishy-s-verdict",
          "pubDate" : "Tue, 15 Dec 2026 15:28:33",
-         "title" : "Vishy's Verdict"
+         "title" : "Vishy's verdict"
+      },
+      {
+         "description" : "GM Parham Maghsoodloo won&#38;nbsp;Titled Tuesday on December 15, his best finish out of now three consecutive top-six finishes in the event. This string of successes brings him into the top 10 of the 2026-27 Champions Chess Tour (CCT) Standings. He ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/maghsoodloo-wins-titled-tuesday-december-15-2026",
+         "pubDate" : "Tue, 15 Dec 2026 12:27:26",
+         "title" : "Maghsoodloo Wins Wild One To Take Titled Tuesday"
       },
       {
          "description" : "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective.",
@@ -15,7 +31,7 @@ news_feed (
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/what-s-on-the-telly-2",
          "pubDate" : "Tue, 15 Dec 2026 12:25:38",
-         "title" : "What's On the Telly? (2)"
+         "title" : "What's on the Telly? (2)"
       },
       {
          "description" : "Four world titles, more than €1 million in prize money and many of the world's best players: the FIDE World Rapid & Blitz Championships in Istanbul from 26 to 30 December promise an exciting finale to the chess year. Magnus Carlsen will be looking to defend both his titles against a formidable field of challengers, including some of the most talented players of the younger generation.",
@@ -56,6 +72,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/my-visa-is-gone-indias-medal-hopeful-nihal-sarin-faces-uncertainity-over-world-rapid-blitz-participation-in-istanbul/articleshow/136744364.cms",
          "pubDate" : "Tue, 15 Dec 2026 02:21:53",
          "title" : "'My visa is gone': India's medal hopeful Sarin faces uncertainity over WRB future"
+      },
+      {
+         "description" : "The 2026 US Chess Grade (K-12) National Championships concluded Sunday after three days and seven hard-fought rounds across 13 grade-based sections in Orlando. Only four sections produced clear winners, with the remaining sections resulting in anywhere from two-way to eight-way (!) ties for first place. The result was 38 champions and co-champions (plus 16 team champions and co-champions!). <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> It takes a village! Thank you to all of our staff who make these tournaments possible.<br> <br> <br> <br> All winners are listed (now with photos) in our Flash Report, all results are available here, and the tournament",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/full-report-38-champions-and-co-champions-orlando",
+         "pubDate" : "Tue, 15 Dec 2026 00:00:00",
+         "title" : "Full Report: 38 Champions and Co-Champions in Orlando"
       },
       {
          "description" : "Denis Lazavik, Dmitrij Kollars and David Navara claimed gold medals at the European Rapid, Blitz and Fischer Random Chess Championships, held in Portimão, Portugal. Lazavik finished a half-point ahead of the field in the rapid, while Kollars and Navara took first place on tiebreaks in the blitz and Fischer Random events respectively. Alexandra Kosteniuk, Stavroula Tsolakidou and Aleksandra Maltsevskaya topped the women's standings in the three tournaments. | Pictured: Giga Quaparadze, Denis Lazavik and Shant Sargsyan | Photo: Portuguese Chess Federation",
@@ -666,14 +690,6 @@ news_feed (
          "title" : "Daniel King analyses Gukesh's first victory in Geneva"
       },
       {
-         "description" : "Yesterday, I wrote that Game 10 was about as stellar a performance as we could expect from GM Gukesh Dommaraju. In his annotations, GM Awonder Liang highlighted how difficult it is to be a player, such as GM Javokhir Sindarov, who does not give his opponent's second chances. Today, we eat our words. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> It took 11 games, but Gukesh has scored a victory in the 2026 Salesforce Fide World Championship. (Photo courtesy FIDE/Yoav Nisenbaum)<br> <br> <br> <br> As WGM Sabina Foisor writes in her annotations below, Gukesh delivered a masterclass in tacit aggression. By playing the more stable 3. &hellip; c6 (instead ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-11-patient-gukesh-strikes-back",
-         "pubDate" : "Tue, 08 Dec 2026 00:00:00",
-         "title" : "WCC Round 11: Patient Gukesh Strikes Back"
-      },
-      {
          "description" : " Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play.",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -736,14 +752,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-10",
          "pubDate" : "Mon, 07 Dec 2026 06:20:00",
          "title" : "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm"
-      },
-      {
-         "description" : "Eleven-year-old British chess prodigy IM Bodhana Sivanandan can now officially call herself an international master after FIDE confirmed her title at the end of November. Last week her incredible achievements also earned her a &#38;pound;100,000 (~$13...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/bodhana-sivanandan-im-title-funding-demis-hassabis",
-         "pubDate" : "Mon, 07 Dec 2026 05:23:00",
-         "title" : "Bodhana Confirmed As Youngest Female IM Ever, Secures $130,000 Backing"
       },
       {
          "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 10 in his video analysis.",
