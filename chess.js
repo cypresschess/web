@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Anatoly Karpov, known for his masterful positional style and exceptional endgame technique, was the undisputed World Chess Champion from 1975 to 1985. That made for one of the most dominant tournament records in chess history. Karpov, who turned 75 this year, has strong opinions about Magnus Carlsen, Bobby Fischer and Garry Kasparov. Here is what he has said publicly about each of them, and the history behind it.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/karpov-75-on-the-greatest-players-in-chess-history-3",
+         "pubDate" : "Wed, 16 Dec 2026 11:21:14",
+         "title" : "Karpov, 75, on the greatest players in chess history"
+      },
+      {
          "description" : "Is excellence in chess an indicator of superior intelligence? Drawing on recent remarks by Daniil Dubov and the reflections of Miguel de Unamuno, this article examines the relationship between talent, cognitive abilities and the practice of chess. It also draws parallels with current debates on artificial intelligence and questions the tendency to exaggerate the educational and therapeutic benefits of the game for commercial purposes. | Photo: Xabier Urresti Ortiz",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -10,12 +18,28 @@ news_feed (
          "title" : "Chess, intelligence and the business of overpromising"
       },
       {
+         "description" : "WFM Anna Cramling is taking viewers on a 14-day, six-city tour of Europe in a new travel vlog series. The first episode, set in Istanbul, Turkiye, dropped on Monday, December 14. The series includes 18 full-length episodes featuring special guests...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/anna-cramling-launches-6-city-european-travel-series",
+         "pubDate" : "Wed, 16 Dec 2026 04:05:23",
+         "title" : "Anna Cramling Launches 6-City European Travel Series"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136776032.cms\" />Newly crowned World Chess Champion Javokhir Sindarov has withdrawn from the Tata Steel Chess Tournament 2027, with Indian GM Arjun Erigaisi joining the line-up alongside Wesley So and Parham Maghsoodloo. Erigaisi also clarified that he did not help Sindarov prepare for his World Championship match against D Gukesh, as the contest was against a fellow Indian.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-champion-javokhir-sindarov-pulls-out-of-wijk-aan-zee-masters-indian-gm-among-replacements/articleshow/136776032.cms",
          "pubDate" : "Wed, 16 Dec 2026 03:05:48",
          "title" : "Sindarov pulls out of Wijk aan Zee Masters; Indian GM among replacements"
+      },
+      {
+         "description" : "GM Javokhir Sindarov is the new FIDE world champion after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026. Five-time world champion Viswanathan Anand looks back at the match, from how each player arrived in Gen...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict",
+         "pubDate" : "Wed, 16 Dec 2026 01:54:00",
+         "title" : "Vishy Anand's Final Verdict On The Gukesh-Sindarov World Championship"
       },
       {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
@@ -730,28 +754,12 @@ news_feed (
          "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
       },
       {
-         "description" : "Chess is an individual game&#38;mdash;but it doesn&#39;t have to feel lonely. Celebrate the social side of chess with Chess.com&#39;s new activity feed. Keep up with your friends&#39; brilliant moves, impressive win streaks, puzzle milestones, rating gains, and m...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-activity-feed",
-         "pubDate" : "Mon, 07 Dec 2026 08:00:00",
-         "title" : "Celebrate Your Community's Chess Highlights With Our New Activity Feed"
-      },
-      {
          "description" : "The inaugural edition of European Chess Union's groundbreaking new club competition the European Chess Superleague will take place from 2-10 February 2027 in Bucharest, Romania, &#160;in partnership with Super Foundation (Romania) and the Romanian Chess Federation. Designed to sit at the very pinnacle of European club chess, the Superleague will bring together eight elite teams competing in a full Round Robin format across seven rounds, with no rest day. Participation in the European Chess Superleague was determined by []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
          "link" : "https://www.europechess.org/european-chess-superleague-2027-invitation/",
          "pubDate" : "Mon, 07 Dec 2026 07:06:03",
          "title" : "European Chess Superleague 2027 - Invitation"
-      },
-      {
-         "description" : "On December 6, the Chess.com community reached a milestone: 300 million members. If it seems as if we just celebrated a mark like this, that may be because we achieved 250,000,000 in February. With up to 500,000 people or more joining every day, t...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/chesscom-reaches-300-million-members",
-         "pubDate" : "Mon, 07 Dec 2026 06:39:27",
-         "title" : "Chess.com Surpasses 300 Million Members"
       },
       {
          "description" : "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained chances of his own before the contenders agreed to a draw on move 43. Another enthralling encounter leaves Sindarov with a two-point lead and four games remaining in the match. | Photo: FIDE / Michal Walusza",
