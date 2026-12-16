@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly start playing at an early age. And the opportunities to become a strong chess player are better than ever. | Pictured: Mukhiddin Madaminov, Javokhir Sindarov and Bibisara Assaubayeva | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/elite-chess-soon-to-be-childs-play",
+         "pubDate" : "Wed, 16 Dec 2026 14:00:00",
+         "title" : "Elite chess - soon to be child's play?"
+      },
+      {
          "description" : "Anatoly Karpov, known for his masterful positional style and exceptional endgame technique, was the undisputed World Chess Champion from 1975 to 1985. That made for one of the most dominant tournament records in chess history. Karpov, who turned 75 this year, has strong opinions about Magnus Carlsen, Bobby Fischer and Garry Kasparov. Here is what he has said publicly about each of them, and the history behind it.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
          "pubDate" : "Wed, 16 Dec 2026 07:00:00",
          "title" : "Chess, intelligence and the business of overpromising"
+      },
+      {
+         "description" : "Chess is going prime time. The game is once more bursting its bubble and reaching millions of households worldwide. In episode two of MrBeast&#39;s Beast Games: World Champions, now streaming on Prime Video, contestants face off in Trap Door Chess&#38;mda...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-trap-door-chess",
+         "pubDate" : "Wed, 16 Dec 2026 06:00:00",
+         "title" : "Play Trap Door Chess, The New Variant From MrBeast's Prime Video Show 'Beast Games'"
       },
       {
          "description" : "WFM Anna Cramling is taking viewers on a 14-day, six-city tour of Europe in a new travel vlog series. The first episode, set in Istanbul, Turkiye, dropped on Monday, December 14. The series includes 18 full-length episodes featuring special guests...",
@@ -736,14 +752,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
          "pubDate" : "Mon, 07 Dec 2026 15:15:00",
          "title" : "Gukesh Is Back As He Beats Sindarov In Game 11"
-      },
-      {
-         "description" : "GMs Magnus Carlsen, Maxime Vachier-Lagrave, and Nihal Sarin shared first place with an undefeated 9/10 at the XTX Markets London Chess Classic Super Rapid 2026 on Sunday. The co-winners finished the event without direct encounters with each other....",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/vachier-lagrave-carlsen-nihal-win-2026-london-chess-classic-super-rapid",
-         "pubDate" : "Mon, 07 Dec 2026 14:10:00",
-         "title" : "Carlsen, Vachier-Lagrave, Nihal Share 1st In London Super Rapid"
       },
       {
          "description" : " The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 2026: Rasmus Svane edged out Carissa Yip on tie-break after defeating her in the final round, both scored 6&frac12;/9. Yip did score her third and final GM norm. In the Swiss 2026: Marc Andria Maurizzi, Brandon Jacobson, Jules Moussard and Svyatoslav Bazakutsa all scored 7/9. The Super Rapid was held over the final weekend. 800 players in one section and in the early rounds the stars met players who normally wouldn't get the chance. Magnus ",
