@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Vincent Keymer and Nodirbek Abdusattorov are among the world's best players and have faced each other many times. Now they meet online in the round of 16 of the Speed Chess Championship. Can Keymer win against the former World Rapid Champion? | Follow the match live with commentary from 18:45 CET (17:45 UTC, 12:45 pm ET, 11:15 pm IST).",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov",
+         "pubDate" : "Thu, 17 Dec 2026 18:30:00",
+         "title" : "Speed Chess Championship live: Keymer vs Abdusattorov"
+      },
+      {
          "description" : "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
          "pubDate" : "Thu, 17 Dec 2026 14:45:00",
          "title" : "Speed Chess Championship live: Movahed challenges Carlsen"
+      },
+      {
+         "description" : "FIDE President Timur Turlov said that Freedom Holding has begun settlement discussions with the U.S. Securities and Exchange Commission (SEC) and hopes to resolve its civil fraud case in early 2027. He pushed back against calls to resign as FIDE p...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/turlov-sec-settlement-talks-fide-resignation",
+         "pubDate" : "Thu, 17 Dec 2026 12:03:00",
+         "title" : "Turlov Says SEC Settlement Talks Have Begun, Pushes Back On Calls To Resign"
       },
       {
          "description" : "New Year is almost here, and with it comes a great opportunity to set your chess goals for 2027. Whether you want to break your rating record, build a study habit, or just stop hanging pieces, joining the Chess.com Improvement Challenge is a great...",
@@ -754,14 +770,6 @@ news_feed (
          "title" : "World Championship Game 11: Gukesh breaks through with black"
       },
       {
-         "description" : "Step into the darkness! The Chess.com Fog of War Championship is taking place on December 17 and 18. The event features a $2,500 prize fund and marks the final edition of this year&#39;s Chess.com Community Championships. Since launching in 2020, Fog...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-chesscom-fog-of-war-championship-2026",
-         "pubDate" : "Tue, 08 Dec 2026 08:00:00",
-         "title" : "Chess.com Fog Of War Championship Kicks Off December 17"
-      },
-      {
          "description" : "The European Amateur Chess Championship 2027 will take place from 5-14 March, 2027 at the Rikli Balance Hotel Congress Centre, located in the heart of Bled, Slovenia! The event will feature the Rapid and the Standard Championship, and is part of the Bled Chess Festival 2027. European Amateur Rapid Chess Championship 2027 The event will commence with the European Amateur Rapid Chess Championship 2027 scheduled from 5-8 March 2027. The Rapid championship will be played in three rating categories: U1700, []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -1128,14 +1136,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
          "pubDate" : "Thu, 26 Nov 2026 23:40:00",
          "title" : "Gukesh revives an old line of the Berlin in a 60 move draw - 3"
-      },
-      {
-         "description" : "The European Corporate Chess Championship 2026 kicks off tomorrow and will take place on 27-28 November in Asnieressur-Seine, France! The event gathers 68 companies, who will compete over 9 rounds, swiss system, with the time control of 15 min + 10 sec increment. The top-seeded teams are: Le 16 Anjou 1 (France), GRECO (Ukraine), Global Ramblers (Czech Republic), Chateau Montaiguillon (France), AGROFERT (Bulgaria), TePe (Sweden), PROBIT 1 (Poland), DGAC (France), ASML 1 (Netherlands) and Le 16 Anjou 2 (France). More []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-corporate-chess-championship-2026-starts-in-france/",
-         "pubDate" : "Thu, 26 Nov 2026 17:30:27",
-         "title" : "European Corporate Chess Championship 2026 starts in France"
       }
    ]
 }
