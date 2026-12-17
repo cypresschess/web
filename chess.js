@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, which Speelman illustrates further with an example from his own 1988 Candidates match against Yasser Seirawan (pictured). | Photo: Fernando Pereira / Dutch National Archives (from the 1980 Hoogovens Tournament)",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speelman-agony-246",
+         "pubDate" : "Wed, 16 Dec 2026 22:05:00",
+         "title" : "Jon Speelman: Learning through teaching"
+      },
+      {
+         "description" : " The Magistral Szmetan-Giardelli 2026 is a 10 player Round Robin taking place in Buenos Aires 13th to 21st December 2026. Players: Aryan Tari, Ivan Cheparinov, Julio Granda Zuniga, Alexei Shirov, Diego Flores, Faustino Oro, Federico Perez Ponsa, Sandro Mareco, Ilan Schnaider and Sergio Slipak. The event is named after the Argentine International Masters Jorge Szmetan and Sergio Giardelli. Last year Tari won on tie-break from Cheparinov after both scored 6/9, and Oro made his second GM norm. ",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
+         "pubDate" : "Wed, 16 Dec 2026 21:43:00",
+         "title" : "Magistral Szmetan-Giardelli 2026 - Games and results"
+      },
+      {
          "description" : "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly start playing at an early age. And the opportunities to become a strong chess player are better than ever. | Pictured: Mukhiddin Madaminov, Javokhir Sindarov and Bibisara Assaubayeva | Photo: Nils Rohde / ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -64,6 +80,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
          "pubDate" : "Tue, 15 Dec 2026 23:55:00",
          "title" : "Nikita Vitiugov on six months as Javokhir Sindarov's second"
+      },
+      {
+         "description" : " The 13th Sunway Sitges Chess Festival takes place in Sitges, Spain, 12th to 22nd December 2026. The main event is a 10 round Swiss. Top seeds: Brandon Jacobson, Jules Moussard, Maxime Lagarde, Volodymyr Vetoshko, David Gavrilescu and Yannay Ben Ari. Last year Mahdi Gholami Orimi beat Josep Manuel Lopez Martinez in a blitz play-off after both scored 8/10. Lopez Martinez is back this year, as is Moussard, who finished third.",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
+         "pubDate" : "Tue, 15 Dec 2026 21:53:00",
+         "title" : "13th Sunway Sitges 2026 - Games and results"
       },
       {
          "description" : "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage-and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde, ChessBase",
