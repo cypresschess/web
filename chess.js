@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809596.cms\" />Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback. Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility. He also thanked Sindarov for trusting him during a difficult period.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/caught-hiding-a-mobile-phone-new-world-chess-champion-javokhir-sindarovs-second-kirill-shevchenko-issues-public-apology/articleshow/136809596.cms",
+         "pubDate" : "Thu, 17 Dec 2026 05:42:55",
+         "title" : "Caught hiding a mobile phone, Sindarov's second Shevchenko issues public apology"
+      },
+      {
          "description" : "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, which Speelman illustrates further with an example from his own 1988 Candidates match against Yasser Seirawan (pictured). | Photo: Fernando Pereira / Dutch National Archives (from the 1980 Hoogovens Tournament)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
          "pubDate" : "Wed, 16 Dec 2026 21:43:00",
          "title" : "Magistral Szmetan-Giardelli 2026 - Games and results"
+      },
+      {
+         "description" : "World Champion Javokhir Sindarov said &#34;I love to play online chess&#34; as he began his post-title chess life with a 13.5-8.5 victory over world number-two GM Fabiano Caruana. A mid-match streak of 7/8 was ultimately decisive, with Sindarov reaching t...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa",
+         "pubDate" : "Wed, 16 Dec 2026 18:36:00",
+         "title" : "Sindarov Shows World Championship Form To Beat Caruana; Lazavik In Semis"
       },
       {
          "description" : "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly start playing at an early age. And the opportunities to become a strong chess player are better than ever. | Pictured: Mukhiddin Madaminov, Javokhir Sindarov and Bibisara Assaubayeva | Photo: Nils Rohde / ChessBase",
@@ -594,14 +610,6 @@ news_feed (
          "title" : "GM Abhijeet Gupta wins 63rd National Chess Championship with unbeaten record"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136608214.cms\" />",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarovs-job-made-easier-by-gukesh-indian-grandmaster-pravin-thipsay/articleshow/136608214.cms",
-         "pubDate" : "Thu, 10 Dec 2026 01:24:42",
-         "title" : "'Javokhir Sindarov's job made easier by Gukesh'"
-      },
-      {
          "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -768,14 +776,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
          "pubDate" : "Mon, 7 Dec 2026 22:36:00",
          "title" : "Gukesh right back in the match after victory in game 11 - 11"
-      },
-      {
-         "description" : "World Champion Gukesh Dommaraju is right back in the&#38;nbsp;Salesforce FIDE World Championship 2026 after beating GM Javokhir Sindarov in game 11 to cut the gap to a single point with three games to go. Sindarov seemed to be playing a rock-solid gam...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-11",
-         "pubDate" : "Mon, 07 Dec 2026 15:15:00",
-         "title" : "Gukesh Is Back As He Beats Sindarov In Game 11"
       },
       {
          "description" : " The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 2026: Rasmus Svane edged out Carissa Yip on tie-break after defeating her in the final round, both scored 6&frac12;/9. Yip did score her third and final GM norm. In the Swiss 2026: Marc Andria Maurizzi, Brandon Jacobson, Jules Moussard and Svyatoslav Bazakutsa all scored 7/9. The Super Rapid was held over the final weekend. 800 players in one section and in the early rounds the stars met players who normally wouldn't get the chance. Magnus ",
