@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST).",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
+         "pubDate" : "Thu, 17 Dec 2026 14:45:00",
+         "title" : "Speed Chess Championship live: Movahed challenges Carlsen"
+      },
+      {
+         "description" : "New Year is almost here, and with it comes a great opportunity to set your chess goals for 2027. Whether you want to break your rating record, build a study habit, or just stop hanging pieces, joining the Chess.com Improvement Challenge is a great...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-2027-chesscom-improvement-challenge",
+         "pubDate" : "Thu, 17 Dec 2026 08:00:00",
+         "title" : "Join The 2027 Chess.com Improvement Challenge And Reach Your Chess Goals"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809596.cms\" />Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback. Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility. He also thanked Sindarov for trusting him during a difficult period.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -752,14 +768,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-amateur-chess-championship-2027-invitation/",
          "pubDate" : "Tue, 08 Dec 2026 07:42:29",
          "title" : "European Amateur Chess Championship 2027 - Invitation"
-      },
-      {
-         "description" : "GMs Parham Maghsoodloo and Alexandra Kosteniuk have secured places in the 2027 FIDE Freestyle Chess World Championships after winning the first of two online qualifiers. Maghsoodloo defeated GM Sam Sevian 2-0 in the Open final, while Kosteniuk ove...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/maghsoodloo-kosteniuk-qualify-for-2027-fide-freestyle-world-championship",
-         "pubDate" : "Tue, 08 Dec 2026 04:03:00",
-         "title" : "Maghsoodloo, Kosteniuk Qualify As 2027 Freestyle World Championships Are Postponed"
       },
       {
          "description" : "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis.",
