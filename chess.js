@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136841146.cms\" />Former world champion Dommaraju Gukesh shared his first Instagram post after losing the World Chess Championship title to Javokhir Sindarov, thanking his team for their support in Geneva. He also revealed his coaching team, including returning and new members. Meanwhile, Sindarov disclosed his support staff, which included Kirill Shevchenko, who previously faced a ban from FIDE-rated events.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-makes-first-social-media-post-since-losing-world-chess-championship-crown-its-not-the-journey-or-destination/articleshow/136841146.cms",
+         "pubDate" : "Fri, 18 Dec 2026 06:22:41",
+         "title" : "Gukesh makes first social media post since losing world crown: 'It's not the journey'"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136836934.cms\" />At 21, Rakshitta Ravi has fought her way back to the top after years of juggling academics and chess, losing momentum and enduring near-misses. From studying for years without attending a classroom to battling illness through a gruelling national championship, her unbeaten triumph is a story of many things. The senior women's title is not just a victory, but a reward for years of rebuilding.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -30,7 +38,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
-         "pubDate" : "Thu, 17 Dec 2026 18:09:57",
+         "pubDate" : "Thu, 17 Dec 2026 18:09:00",
          "title" : "Carlsen, Abdusattorov Double Scores Of Movahed, Keymer To Advance"
       },
       {
@@ -600,14 +608,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
          "pubDate" : "Thu, 10 Dec 2026 23:32:00",
          "title" : "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136635465.cms\" />Javokhir Sindarov clinched the World Chess Championship title after a tense draw in the 13th game against D Gukesh, becoming the 19th undisputed champion. His journey was marked by exceptional performances, highlighted by a crucial victory in an earlier round. While Gukesh struggled to regain his footing as defending champion, Sindarov's triumph further cements his status as a rising star in the chess world.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-dethroned-javokhir-sindarov-seals-world-championship-crown-with-draw/articleshow/136635465.cms",
-         "pubDate" : "Thu, 10 Dec 2026 19:46:24",
-         "title" : "D Gukesh dethroned! Javokhir Sindarov seals World Championship crown with draw"
       },
       {
          "description" : "The Board has been reviewing the operation and efficacy of its arrangements for hearing complaints for some time. As part of this review it has made a number of amendments...",
