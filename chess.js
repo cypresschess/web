@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The recently crowned world champion Javokhir Sindarov defeated Fabiano Caruana 13&frac12;-8&frac12; in the Speed Chess Championship, winning all three segments of their match to set up a quarterfinal encounter with Alireza Firouzja. Magnus Carlsen also advanced with a 14-7 victory over 16-year-old Sina Movahed, while Nodirbek Abdusattorov beat Vincent Keymer by a score of 16&frac12;-7&frac12;. Carlsen and Abdusattorov face each other on Friday, with the final stages scheduled to take place in London in February. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-ch-2026-round-of-16",
+         "pubDate" : "Fri, 18 Dec 2026 15:00:00",
+         "title" : "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136850902.cms\" />After Gukesh lost the championship title to Javokhir Sindarov, he shared photos of his downtime, captioned \"Calm through the storm\" and highlighted by FIDE. The pictures included Hungarian player Kata Karacsonyi, a woman international master rated 2,155 in December 2026. Gukesh thanked coaches and training partners, welcoming returning members and new additions.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -42,36 +50,12 @@ news_feed (
          "title" : "Speed Chess Championship live: Keymer vs Abdusattorov"
       },
       {
-         "description" : "The Round of 16 stage of the Speed Chess Championship XI concluded with the last two matches on Thursday. GM Magnus Carlsen defeated GM Sina Movahed 14-7 in the first match of the day, while GM Nodirbek Abdusattorov dominated GM Vincent Keymer 16....",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
-         "pubDate" : "Thu, 17 Dec 2026 18:09:00",
-         "title" : "Carlsen, Abdusattorov Double Scores Of Movahed, Keymer To Advance"
-      },
-      {
          "description" : "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/speed-chess-championship-live-movahed-challenges-carlsen",
          "pubDate" : "Thu, 17 Dec 2026 14:45:00",
          "title" : "Speed Chess Championship live: Movahed challenges Carlsen"
-      },
-      {
-         "description" : "FIDE President Timur Turlov said that Freedom Holding has begun settlement discussions with the U.S. Securities and Exchange Commission (SEC) and hopes to resolve its civil fraud case in early 2027. He pushed back against calls to resign as FIDE p...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/turlov-sec-settlement-talks-fide-resignation",
-         "pubDate" : "Thu, 17 Dec 2026 12:03:00",
-         "title" : "Turlov Says SEC Settlement Talks Have Begun, Pushes Back On Calls To Resign"
-      },
-      {
-         "description" : "New Year is almost here, and with it comes a great opportunity to set your chess goals for 2027. Whether you want to break your rating record, build a study habit, or just stop hanging pieces, joining the Chess.com Improvement Challenge is a great...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-2027-chesscom-improvement-challenge",
-         "pubDate" : "Thu, 17 Dec 2026 08:00:00",
-         "title" : "Join The 2027 Chess.com Improvement Challenge And Reach Your Chess Goals"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809596.cms\" />Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback. Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility. He also thanked Sindarov for trusting him during a difficult period.",
@@ -98,14 +82,6 @@ news_feed (
          "title" : "Magistral Szmetan-Giardelli 2026 - Games and results"
       },
       {
-         "description" : "World Champion Javokhir Sindarov said &#34;I love to play online chess&#34; as he began his post-title chess life with a 13.5-8.5 victory over world number-two GM Fabiano Caruana. A mid-match streak of 7/8 was ultimately decisive, with Sindarov reaching t...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa",
-         "pubDate" : "Wed, 16 Dec 2026 18:36:00",
-         "title" : "Sindarov Shows World Championship Form To Beat Caruana; Lazavik In Semis"
-      },
-      {
          "description" : "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly start playing at an early age. And the opportunities to become a strong chess player are better than ever. | Pictured: Mukhiddin Madaminov, Javokhir Sindarov and Bibisara Assaubayeva | Photo: Nils Rohde / ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -130,36 +106,12 @@ news_feed (
          "title" : "Chess, intelligence and the business of overpromising"
       },
       {
-         "description" : "Chess is going prime time. The game is once more bursting its bubble and reaching millions of households worldwide. In episode two of MrBeast&#39;s Beast Games: World Champions, now streaming on Prime Video, contestants face off in Trap Door Chess&#38;mda...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-trap-door-chess",
-         "pubDate" : "Wed, 16 Dec 2026 06:00:00",
-         "title" : "Play Trap Door Chess, The New Variant From MrBeast's Prime Video Show 'Beast Games'"
-      },
-      {
-         "description" : "WFM Anna Cramling is taking viewers on a 14-day, six-city tour of Europe in a new travel vlog series. The first episode, set in Istanbul, Turkiye, dropped on Monday, December 14. The series includes 18 full-length episodes featuring special guests...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/anna-cramling-launches-6-city-european-travel-series",
-         "pubDate" : "Wed, 16 Dec 2026 04:05:23",
-         "title" : "Anna Cramling Launches 6-City European Travel Series"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136776032.cms\" />Newly crowned World Chess Champion Javokhir Sindarov has withdrawn from the Tata Steel Chess Tournament 2027, with Indian GM Arjun Erigaisi joining the line-up alongside Wesley So and Parham Maghsoodloo. Erigaisi also clarified that he did not help Sindarov prepare for his World Championship match against D Gukesh, as the contest was against a fellow Indian.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-champion-javokhir-sindarov-pulls-out-of-wijk-aan-zee-masters-indian-gm-among-replacements/articleshow/136776032.cms",
          "pubDate" : "Wed, 16 Dec 2026 03:05:48",
          "title" : "Sindarov pulls out of Wijk aan Zee Masters; Indian GM among replacements"
-      },
-      {
-         "description" : "GM Javokhir Sindarov is the new FIDE world champion after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026. Five-time world champion Viswanathan Anand looks back at the match, from how each player arrived in Gen...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict",
-         "pubDate" : "Wed, 16 Dec 2026 01:54:00",
-         "title" : "Vishy Anand's Final Verdict On The Gukesh-Sindarov World Championship"
       },
       {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
@@ -186,14 +138,6 @@ news_feed (
          "title" : "Vishy's verdict"
       },
       {
-         "description" : "GM Parham Maghsoodloo won&#38;nbsp;Titled Tuesday on December 15, his best finish out of now three consecutive top-six finishes in the event. This string of successes brings him into the top 10 of the 2026-27 Champions Chess Tour (CCT) Standings. He ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/maghsoodloo-wins-titled-tuesday-december-15-2026",
-         "pubDate" : "Tue, 15 Dec 2026 12:27:26",
-         "title" : "Maghsoodloo Wins Wild One To Take Titled Tuesday"
-      },
-      {
          "description" : "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -208,14 +152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
          "pubDate" : "Tue, 15 Dec 2026 11:00:00",
          "title" : "Istanbul prepares for a spectacular end to the chess year"
-      },
-      {
-         "description" : "GM Magnus Carlsen has been confirmed to defend both of his world titles at the 2026 FIDE World Rapid &#38;amp; Blitz Championships in Istanbul, Turkiye from December 26-30. The Norwegian, who has won a record 15 world titles across both formats, leads...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields",
-         "pubDate" : "Tue, 15 Dec 2026 09:19:00",
-         "title" : "Carlsen, Assaubayeva, Goryachkina To Defend World Rapid & Blitz Titles"
       },
       {
          "description" : "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice.",
@@ -266,14 +202,6 @@ news_feed (
          "title" : "Who is the best chess player in the world?"
       },
       {
-         "description" : "Reigning Bullet Chess Champion GM Nihal Sarin went on a five-game winning streak as he dominated the 1+1 section to beat GM Hans Niemann 13.5-10.5 in their Round of 16 Speed Chess Championship XI clash. Nihal at one point trailed by four points an...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann",
-         "pubDate" : "Mon, 14 Dec 2026 14:34:46",
-         "title" : "Nihal Blows Niemann Away In Bullet To Set Up Quarterfinal Vs. Nakamura"
-      },
-      {
          "description" : "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch this 11-minute video, which was compiled with AI assistance, to see what he has said on the subject.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -288,22 +216,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/argentine-championship-2026-report",
          "pubDate" : "Mon, 14 Dec 2026 09:00:00",
          "title" : "Faustino Oro scores impressive 9&frac12;/11 to win Argentine Championship"
-      },
-      {
-         "description" : "You can now find chess near you on our new Local Chess page. Find local clubs, tournaments, and coaches by location, then join, play, or train with people in your own city.&#38;nbsp; Here&#39;s what you need to know about our new Local Chess page: Ches...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-local-chess",
-         "pubDate" : "Mon, 14 Dec 2026 08:00:00",
-         "title" : "Connect With All Chess Near You With Chess.com's New Local Chess Page"
-      },
-      {
-         "description" : "We&#39;re excited to announce the 12 Days of Checkmate, a festive Daily Puzzle series you&#39;ll truly love, running December 14 through 25. Over 12 days, you&#39;ll solve 12 checkmate puzzles, each one move longer than the day before. It all starts with a ma...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026",
-         "pubDate" : "Mon, 14 Dec 2026 06:00:00",
-         "title" : "Celebrate The Holiday Season With Daily Puzzle's 12 Days Of Checkmate"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
@@ -402,14 +314,6 @@ news_feed (
          "title" : "Gukesh, the day after: \"I don't have any regrets\""
       },
       {
-         "description" : "GM Hikaru Nakamura has raised the bar in Bullet Brawl once again, storming to victory with 260 points after racking up 31 consecutive wins during Saturday&#39;s arena. He also extended his remarkable tournament-winning streak to 11 straight Chess.com ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026",
-         "pubDate" : "Sat, 12 Dec 2026 17:58:00",
-         "title" : "Nakamura Crushes Bullet Brawl With Record 103-Point Margin"
-      },
-      {
          "description" : "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -432,14 +336,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
          "pubDate" : "Sat, 12 Dec 2026 07:45:05",
          "title" : "'Leave the rest to God': Gukesh reveals details of 'eye-opening' call with Kohli"
-      },
-      {
-         "description" : "21-year-old GM Javokhir Sindarov has become only the 19th undisputed world champion in chess history after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026 in Geneva, Switzerland. Let&#39;s take a look at some of th...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions",
-         "pubDate" : "Sat, 12 Dec 2026 07:27:00",
-         "title" : "Sindarov Beats Gukesh To Become Chess World Champion: 11 Conclusions"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670949.cms\" />Uzbek coach Jakhongir Vakhidov has helped develop players including Javokhir Sindarov and Nodirbek Yakubboev in chess. His coaching began with guidance from his mother Feruza and later his father, grandmaster Tair Vahidov. Vakhidov competed at the 2022 Olympiad while serving as a coach for Uzbekistan's team. His son won against the Netherlands, helping Uzbekistan secure gold and prompting celebrations that delayed their conversation until Tashkent.",
@@ -474,14 +370,6 @@ news_feed (
          "title" : "Hardaway Headlines Orlando as Grade Nationals Begin"
       },
       {
-         "description" : "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed &#34;Messi of Chess&#34; won the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest Argentinian national champion in...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
-         "pubDate" : "Fri, 11 Dec 2026 17:01:00",
-         "title" : "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13"
-      },
-      {
          "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -498,22 +386,6 @@ news_feed (
          "title" : "Watch: Sindarov's granny hugs Gukesh, wins hearts after World C'ship heartbreak"
       },
       {
-         "description" : "In the December 11 quarterfinals of the knockout stage of the Freestyle Friday Championship (FFC), GMs Jan-Krzysztof Duda, Nodirbek Yakubboev, and Ian Nepomniachtchi advanced in the open bracket, while IM Polina Shuvalova, IM Le Thao Nguyen Pham, ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
-         "pubDate" : "Fri, 11 Dec 2026 12:57:51",
-         "title" : "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis"
-      },
-      {
-         "description" : "GM Hikaru Nakamura missed the first 3 0 Thursday on December 10, as he covered the last game of the World Chess Championship. GM Amin Tabatabaei played aggressive chess to take the opening tournament. After eight hours of streaming, Nakamura tried...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/tabatabaei-nakamura-3-0-thursday-12-10-2026",
-         "pubDate" : "Fri, 11 Dec 2026 12:37:24",
-         "title" : "Nakamura Takes Two 3 0 Thursdays, Wins 10 Straight Titled Events"
-      },
-      {
          "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -528,14 +400,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
          "pubDate" : "Fri, 11 Dec 2026 09:05:37",
          "title" : "ECF Online chess - change of URL for the online site"
-      },
-      {
-         "description" : "New World Champion Javokhir Sindarov has revealed the team that helped him win the title in an exclusive Chess.com video. Among his seconds was IM Kirill Shevchenko, who has been rebuilding his chess career following his suspension for cheating in...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
-         "pubDate" : "Fri, 11 Dec 2026 08:01:00",
-         "title" : "Sindarov Reveals Team Behind World Title, Including Shevchenko, In New Chess.com Video"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646429.cms\" />Arjun Erigaisi clarified he was not involved in Javokhir Sindarov's preparation for the World Championship match against D Gukesh, saying he would not help a friend competing against an Indian. Sindarov defeated Gukesh 7.5-5.5 to win the title but praised the Indian's talent and fighting spirit, urging him to return stronger.",
@@ -634,28 +498,12 @@ news_feed (
          "title" : "ChessBase in Geneva - The greatest birthday present! (2)"
       },
       {
-         "description" : "GM Javokhir Sindarov became the undisputed 19th chess world champion on Thursday after holding a draw in game 13 against 18th World Champion Gukesh Dommaraju in the Salesforce FIDE World Championship 2026. It was an incredible fight where Gukesh g...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-         "pubDate" : "Thu, 10 Dec 2026 11:30:00",
-         "title" : "👑 Sindarov Crowned 19th Undisputed World Champion With Game To Spare"
-      },
-      {
          "description" : "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women's sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
          "pubDate" : "Thu, 10 Dec 2026 09:00:00",
          "title" : "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg"
-      },
-      {
-         "description" : "GM Hikaru Nakamura turned 39 on Wednesday, December 9, and gave himself a present, once again setting the standard for Chess.com blitz ratings. The record everyone else is chasing is now up to 3506. Hikaru is UNBELIEVABLE - breaking the all time...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record",
-         "pubDate" : "Thu, 10 Dec 2026 07:32:19",
-         "title" : "Nakamura Bests Own All-Time Chess.com Blitz Record On Birthday"
       },
       {
          "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
@@ -690,14 +538,6 @@ news_feed (
          "title" : "Train systematically, learn from the chess elite"
       },
       {
-         "description" : "GM Praggnanandhaa Rameshbabu pulled off a record comeback to win his Round of 16 Speed Chess Championship XI match against GM Wesley So 12-11. So led by five points&#38;mdash;8.5-3.5&#38;mdash;in the 3+1 section, but Praggnanandhaa won the last two games ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa",
-         "pubDate" : "Wed, 09 Dec 2026 14:53:00",
-         "title" : "Praggnanandhaa Pulls Off Record Speed Chess Comeback To Defeat So"
-      },
-      {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 took place from 4-9 December in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event commenced with the European Rapid Chess Championship 2026 which was played on 5-6 December with the participation of nearly 700 players coming from 43 European federations. After 11 played rounds, GM Denis Lazavik (FIDE, 2626) emerged as the sole winner of the Rapid Championship with the score of 9.5/11 points. []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -712,22 +552,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-12",
          "pubDate" : "Wed, 09 Dec 2026 06:25:00",
          "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
-      },
-      {
-         "description" : "GoofyGen has become one of chess&#39; most viral creators by challenging strangers to one-vs.-one games anywhere and everywhere&#38;mdash;from classrooms, to chess academies, to cricket stadiums. He&#39;s sat across the board from five-time World Champion Vi...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-goofygen-bot",
-         "pubDate" : "Wed, 09 Dec 2026 06:00:00",
-         "title" : "Play Chess Against The New GoofyGen Bot!"
-      },
-      {
-         "description" : "GM Frederik Svane scored a magnificent 7.5/9 to win the Fifth International President Cup Masters in Tashkent, Uzbekistan last weekend, finishing two points clear of the field. His 2865 performance helped lift him and his older brother, GM Rasmus ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/frederik-svane-wins-president-cup-top-chess-siblings",
-         "pubDate" : "Wed, 09 Dec 2026 00:40:00",
-         "title" : "Frederik Svane Wins President Cup As Brothers Top Sibling Rankings"
       },
       {
          "description" : "The last US Chess national event in Orlando was just over 18 months ago, for SuperNationals VIII, and it is good to be back. As awesome as that event was, nothing beats the clear skies and 70 degree highs of Orlando in December. \"The City Beautiful,\" indeed! The 2026 US Chess Grade (K-12) National Championships begin Friday, Dec. 11, but side events begin tomorrow and staff are already setting everything up for the 2,300+ participants who will be competing across 13 sections, three days, and seven rounds against other chessplayers in their grade.At the time of writing, we have 2,366 registered players. The 3rd, 4th, and 5th Grade sections are so big that, as explained in a recent announcemen",
@@ -760,22 +584,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
          "pubDate" : "Tue, 8 Dec 2026 17:24:00",
          "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
-      },
-      {
-         "description" : "Challenger Javokhir Sindarov won game 12 of the Salesforce FIDE World Championship 2026 on his 21st birthday to regain a two-point lead over World Champion Gukesh Dommaraju. In a sterile-looking middlegame, Gukesh ran into trouble after bringing h...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
-         "pubDate" : "Tue, 08 Dec 2026 09:50:00",
-         "title" : "Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match"
-      },
-      {
-         "description" : "A tense Titled Tuesday went the way of GM Pranesh M on December 8, as he started 8/8 and beat out GM Alireza Firouzja on tiebreaks, despite losing their head-to-head encounter. Pranesh made up for that loss by winning his last game against erstwhi...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/pranesh-wins-titled-tuesday-december-8-2026",
-         "pubDate" : "Tue, 08 Dec 2026 09:35:00",
-         "title" : "Pranesh Climbs In CCT Standings For Esports World Cup Qualification"
       },
       {
          "description" : "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn rook endgame, making the most of his opponent's eventual mistake. The result brings Gukesh within a point of the challenger, with three games remaining and the Indian set to have white in two of them. | Photo: FIDE / Michal Walusza",
