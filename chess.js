@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship, two months after completing the active part of his FIDE suspension. In a statement posted on X, he accepted responsibility for his conduct, discussed the personal difficulties he faced at the time and outlined his intention to return to competitive chess. He also thanked Javokhir Sindarov for including him in his successful World Championship preparation team. | Photo: European Chess Union",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/kirill-shevchenko-apologises",
+         "pubDate" : "Thu, 17 Dec 2026 21:50:00",
+         "title" : "Kirill Shevchenko apologises: \"I take full responsibility\""
+      },
+      {
          "description" : "Vincent Keymer and Nodirbek Abdusattorov are among the world's best players and have faced each other many times. Now they meet online in the round of 16 of the Speed Chess Championship. Can Keymer win against the former World Rapid Champion? | Follow the match live with commentary from 18:45 CET (17:45 UTC, 12:45 pm ET, 11:15 pm IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1128,14 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
          "pubDate" : "Fri, 27 Nov 2026 23:40:00",
          "title" : "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match"
-      },
-      {
-         "description" : " World Chess Championship Game 3. Javokhir Sindarov and Gukesh played another high quality game where both sides showed ambition in a level position. Gukesh had equalised with Black by reviving an old Berlin variation.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-revives-an-old-line-of-the-berlin-in-a-60-move-draw",
-         "pubDate" : "Thu, 26 Nov 2026 23:40:00",
-         "title" : "Gukesh revives an old line of the Berlin in a 60 move draw - 3"
       }
    ]
 }
