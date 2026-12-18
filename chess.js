@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136836934.cms\" />At 21, Rakshitta Ravi has fought her way back to the top after years of juggling academics and chess, losing momentum and enduring near-misses. From studying for years without attending a classroom to battling illness through a gruelling national championship, her unbeaten triumph is a story of many things. The senior women's title is not just a victory, but a reward for years of rebuilding.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/no-school-for-7-years-then-a-grind-how-rakshitta-ravi-became-indias-new-womens-chess-champion/articleshow/136836934.cms",
+         "pubDate" : "Fri, 18 Dec 2026 02:16:40",
+         "title" : "No school for 7 years, then grind: How Rakshitta became India's new women's champion"
+      },
+      {
          "description" : "Kirill Shevchenko has publicly apologised for concealing a mobile phone during the 2024 Spanish Team Championship, two months after completing the active part of his FIDE suspension. In a statement posted on X, he accepted responsibility for his conduct, discussed the personal difficulties he faced at the time and outlined his intention to return to competitive chess. He also thanked Javokhir Sindarov for including him in his successful World Championship preparation team. | Photo: European Chess Union",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/speed-chess-championship-live-keymer-vs-abdusattorov",
          "pubDate" : "Thu, 17 Dec 2026 18:30:00",
          "title" : "Speed Chess Championship live: Keymer vs Abdusattorov"
+      },
+      {
+         "description" : "The Round of 16 stage of the Speed Chess Championship XI concluded with the last two matches on Thursday. GM Magnus Carlsen defeated GM Sina Movahed 14-7 in the first match of the day, while GM Nodirbek Abdusattorov dominated GM Vincent Keymer 16....",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
+         "pubDate" : "Thu, 17 Dec 2026 18:09:57",
+         "title" : "Carlsen, Abdusattorov Double Scores Of Movahed, Keymer To Advance"
       },
       {
          "description" : "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST).",
@@ -640,14 +656,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record",
          "pubDate" : "Thu, 10 Dec 2026 07:32:19",
          "title" : "Nakamura Bests Own All-Time Chess.com Blitz Record On Birthday"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136614112.cms\" />GM Abhijeet Gupta won his second National Chess Championship title, finishing unbeaten with nine points from 11 rounds in Varanasi to claim the Rs 6 lakh prize. Aronyak Ghosh and Adhiban Baskaran secured second and third place respectively with 8.5 points each. Seven other players also scored 8.5 points, with tie-break scores deciding their final rankings.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/grandmaster-abhijeet-gupta-wins-63rd-national-chess-championship-with-unbeaten-record/articleshow/136614112.cms",
-         "pubDate" : "Thu, 10 Dec 2026 07:21:21",
-         "title" : "GM Abhijeet Gupta wins 63rd National Chess Championship with unbeaten record"
       },
       {
          "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
