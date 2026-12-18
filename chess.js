@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136850902.cms\" />After Gukesh lost the championship title to Javokhir Sindarov, he shared photos of his downtime, captioned \"Calm through the storm\" and highlighted by FIDE. The pictures included Hungarian player Kata Karacsonyi, a woman international master rated 2,155 in December 2026. Gukesh thanked coaches and training partners, welcoming returning members and new additions.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/calm-through-the-storm-fide-shares-gukeshs-viral-post-offers-glimpse-into-his-free-time/articleshow/136850902.cms",
+         "pubDate" : "Fri, 18 Dec 2026 11:55:52",
+         "title" : "'Calm through storm': FIDE shares Gukesh's viral post, offers glimpse into his life"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136841146.cms\" />Former world champion Dommaraju Gukesh shared his first Instagram post after losing the World Chess Championship title to Javokhir Sindarov, thanking his team for their support in Geneva. He also revealed his coaching team, including returning and new members. Meanwhile, Sindarov disclosed his support staff, which included Kirill Shevchenko, who previously faced a ban from FIDE-rated events.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -568,14 +576,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-loses-crown-but-not-without-a-fight-how-javokhir-sindarov-survived-69-move-test/articleshow/136640009.cms",
          "pubDate" : "Fri, 11 Dec 2026 01:44:35",
          "title" : "Gukesh loses crown, but not without a fight: How Sindarov survived 69-move test"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136639587.cms\" />Dommaraju Gukesh revealed that a conversation with Virat Kohli helped him overcome a career slump and regain confidence ahead of his title defence. Despite losing the World Championship to Javokhir Sindarov 7.5-5.5, Gukesh expressed pride in his fighting spirit, acknowledged the challenges he overcame and said he would take a break before planning his comeback.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/virat-kohli-was-very-kind-to-agree-to-talk-to-me-d-gukesh-reaveals-how-the-india-cricketer-helped-him/articleshow/136639587.cms",
-         "pubDate" : "Fri, 11 Dec 2026 01:09:20",
-         "title" : "'Kohli was very kind to agree to talk to me': Gukesh reveals cricketer's role"
       },
       {
          "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis.",
