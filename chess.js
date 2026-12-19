@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "GM Magnus Carlsen defeated GM Nodirbek Abdusattorov 12.5-10.5 in the Speed Chess Championship XI Quarterfinals to secure his spot in the Live Finals, which take place in London on February 5-7. Carlsen earned $11,576.09, while Abdusattorov made $3...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-qf-carlsen-abdusattorov",
+         "pubDate" : "Fri, 18 Dec 2026 19:47:00",
+         "title" : "Carlsen Punches Ticket To London, Edges Out Abdusattorov"
+      },
+      {
          "description" : "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever Carlsen enters a chess tournament, regardless of the time control or format, he is the favourite. However, his dominance no longer seems quite as absolute as it once was, and Abdusattorov might well spring a surprise. | Follow the match live with commentary from 18:30 CET (17:30 UTC, 12:30 ET, 23:00 IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -762,14 +770,6 @@ news_feed (
          "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
       },
       {
-         "description" : "GoofyGen has become one of chess&#39; most viral creators by challenging strangers to one-vs.-one games anywhere and everywhere&#38;mdash;from classrooms, to chess academies, to cricket stadiums. He&#39;s sat across the board from five-time World Champion Vi...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-goofygen-bot",
-         "pubDate" : "Wed, 09 Dec 2026 06:00:00",
-         "title" : "Play Chess Against The New GoofyGen Bot!"
-      },
-      {
          "description" : "The last US Chess national event in Orlando was just over 18 months ago, for SuperNationals VIII, and it is good to be back. As awesome as that event was, nothing beats the clear skies and 70 degree highs of Orlando in December. \"The City Beautiful,\" indeed! The 2026 US Chess Grade (K-12) National Championships begin Friday, Dec. 11, but side events begin tomorrow and staff are already setting everything up for the 2,300+ participants who will be competing across 13 sections, three days, and seven rounds against other chessplayers in their grade.At the time of writing, we have 2,366 registered players. The 3rd, 4th, and 5th Grade sections are so big that, as explained in a recent announcemen",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -1144,14 +1144,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/london-chess-classic-2026-3",
          "pubDate" : "Sat, 28 Nov 2026 12:30:00",
          "title" : "London Chess Classic: Aronian defeats Adams, becomes sole leader"
-      },
-      {
-         "description" : "The 2026 World Chess Championship is taking place in Switzerland, a country with a rich chess tradition. A chess festival has been attracting amateurs and professionals for many decades, while the Alpine nation has also hosted a World Chess Championship and a Chess Olympiad. Moreover, a Candidates Tournament held there remains one of the great tournaments in chess history to this day. | Photos: Dagobert Kohlmeyer / Dutch National Archives (cover photo: 1953 Candidates Tournament in Zurich) / Maia Chiburdanidze's private archive / Biel Chess Festival",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
-         "pubDate" : "Sat, 28 Nov 2026 02:00:00",
-         "title" : "Switzerland's rich chess tournament history"
       }
    ]
 }
