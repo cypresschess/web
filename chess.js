@@ -1144,14 +1144,6 @@ news_feed (
          "link" : "https://nextlevelchess.com/youre-allowed-to-stop/",
          "pubDate" : "Sat, 28 Nov 2026 14:00:00",
          "title" : "You're allowed to stop"
-      },
-      {
-         "description" : "Levon Aronian took the sole lead in the Masters section of the London Chess Classic after beating Michael Adams in round three. Gawain Maroroa Jones, Nodirbek Abdusattorov and Andy Woodward stand half a point behind the leader, while 17-year-old Ihor Samunenkov scored his first win of the tournament. In the Challengers, Carissa Yip remains the sole leader after escaping with a draw from a difficult position against Daniel Fernandez. | Photo: London Chess Classic",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/london-chess-classic-2026-3",
-         "pubDate" : "Sat, 28 Nov 2026 12:30:00",
-         "title" : "London Chess Classic: Aronian defeats Adams, becomes sole leader"
       }
    ]
 }
