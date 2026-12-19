@@ -18,6 +18,22 @@ news_feed (
          "title" : "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance"
       },
       {
+         "description" : "GM Hikaru Nakamura started the December 17 3 0 Thursday tournaments with a win, his fifth of the month and 13th overall. 16-year-old IM Aleksandr Usov took his first 3 0 Thursday title in the second tournament, followed by 18-year-old GM Xiao Tong...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/nakamura-usov-xiao-3-0-thursday-12-17-2026",
+         "pubDate" : "Fri, 18 Dec 2026 13:30:35",
+         "title" : "Nakamura Takes 5th Straight 3 0 Thursday; Usov, Xiao Take Their 1st"
+      },
+      {
+         "description" : "GM Nodirbek Yakubboev and WIM Melika Mohammadi qualified for the 2027 Freestyle World Championships on December 18, winning the Finals of the knockout section of the 2026 Freestyle Friday Championship (FFC). In the Semifinals, Yakubboev defeated ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
+         "pubDate" : "Fri, 18 Dec 2026 12:40:38",
+         "title" : "Yakubboev, Mohammadi Qualify For Freestyle World Championship"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136850902.cms\" />After Gukesh lost the championship title to Javokhir Sindarov, he shared photos of his downtime, captioned \"Calm through the storm\" and highlighted by FIDE. The pictures included Hungarian player Kata Karacsonyi, a woman international master rated 2,155 in December 2026. Gukesh thanked coaches and training partners, welcoming returning members and new additions.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -754,14 +770,6 @@ news_feed (
          "title" : "Play Chess Against The New GoofyGen Bot!"
       },
       {
-         "description" : "GM Frederik Svane scored a magnificent 7.5/9 to win the Fifth International President Cup Masters in Tashkent, Uzbekistan last weekend, finishing two points clear of the field. His 2865 performance helped lift him and his older brother, GM Rasmus ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/frederik-svane-wins-president-cup-top-chess-siblings",
-         "pubDate" : "Wed, 09 Dec 2026 00:40:00",
-         "title" : "Frederik Svane Wins President Cup As Brothers Top Sibling Rankings"
-      },
-      {
          "description" : "The last US Chess national event in Orlando was just over 18 months ago, for SuperNationals VIII, and it is good to be back. As awesome as that event was, nothing beats the clear skies and 70 degree highs of Orlando in December. \"The City Beautiful,\" indeed! The 2026 US Chess Grade (K-12) National Championships begin Friday, Dec. 11, but side events begin tomorrow and staff are already setting everything up for the 2,300+ participants who will be competing across 13 sections, three days, and seven rounds against other chessplayers in their grade.At the time of writing, we have 2,366 registered players. The 3rd, 4th, and 5th Grade sections are so big that, as explained in a recent announcemen",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -784,14 +792,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
          "pubDate" : "Tue, 8 Dec 2026 17:24:00",
          "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
-      },
-      {
-         "description" : "Challenger Javokhir Sindarov won game 12 of the Salesforce FIDE World Championship 2026 on his 21st birthday to regain a two-point lead over World Champion Gukesh Dommaraju. In a sterile-looking middlegame, Gukesh ran into trouble after bringing h...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-12",
-         "pubDate" : "Tue, 08 Dec 2026 09:50:00",
-         "title" : "Sindarov Wins With Queen Sacrifice On 21st Birthday, Needs Draw To Win Match"
       },
       {
          "description" : "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn rook endgame, making the most of his opponent's eventual mistake. The result brings Gukesh within a point of the challenger, with three games remaining and the Indian set to have white in two of them. | Photo: FIDE / Michal Walusza",
@@ -1152,14 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/switzerland-rich-chess-tournament-history",
          "pubDate" : "Sat, 28 Nov 2026 02:00:00",
          "title" : "Switzerland's rich chess tournament history"
-      },
-      {
-         "description" : "The official FIDE broadcast of the 2026 World Championship in Geneva combines commentary from Peter Svidler, Peter Leko and Maurice Ashley with live reporting from Charlize van Zyl and several new analytical tools. Developed with major input from Vidit Gujrathi, the production introduces AI-powered features including a move predictor, winning-chance estimates, time-use graphics and evaluation tracking, alongside interviews, guest appearances and coverage from the playing venue. | Photos: Y.E. Nisenbaum and Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-commentary-technology",
-         "pubDate" : "Fri, 27 Nov 2026 23:40:00",
-         "title" : "World Class commentary meets cutting-edge technology at Salesforce FIDE World Championship Match"
       }
    ]
 }
