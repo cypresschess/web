@@ -18,6 +18,14 @@ news_feed (
          "title" : "Carlsen Punches Ticket To London, Edges Out Abdusattorov"
       },
       {
+         "description" : "FM Giorgi Nikolashvili triumphed at the Chess.com Fog of War Championship 2026, defeating Rallabandi Vamsi Kiran&#38;nbsp;with a clean 3-0 score in the Grand Final of the final event of the Chess.com Community Championship Series for the year. Nikolas...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fog-of-war-championship-nikolashvili-wins",
+         "pubDate" : "Fri, 18 Dec 2026 19:00:00",
+         "title" : "Nikolashvili Dominates Fog Of War Championship"
+      },
+      {
          "description" : "Magnus Carlsen has already won the Speed Chess Championship five times. On his way to a sixth title, he faces Nodirbek Abdusattorov in the quarterfinals, after the Uzbek grandmaster knocked out Vincent Keymer. Whenever Carlsen enters a chess tournament, regardless of the time control or format, he is the favourite. However, his dominance no longer seems quite as absolute as it once was, and Abdusattorov might well spring a surprise. | Follow the match live with commentary from 18:30 CET (17:30 UTC, 12:30 ET, 23:00 IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -754,14 +762,6 @@ news_feed (
          "title" : "Train systematically, learn from the chess elite"
       },
       {
-         "description" : "GM Praggnanandhaa Rameshbabu pulled off a record comeback to win his Round of 16 Speed Chess Championship XI match against GM Wesley So 12-11. So led by five points&#38;mdash;8.5-3.5&#38;mdash;in the 3+1 section, but Praggnanandhaa won the last two games ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-so-praggnanandhaa",
-         "pubDate" : "Wed, 09 Dec 2026 14:53:00",
-         "title" : "Praggnanandhaa Pulls Off Record Speed Chess Comeback To Defeat So"
-      },
-      {
          "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 took place from 4-9 December in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event commenced with the European Rapid Chess Championship 2026 which was played on 5-6 December with the participation of nearly 700 players coming from 43 European federations. After 11 played rounds, GM Denis Lazavik (FIDE, 2626) emerged as the sole winner of the Rapid Championship with the score of 9.5/11 points. []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -1136,14 +1136,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
          "pubDate" : "Sat, 28 Nov 2026 21:00:00",
          "title" : "Sindarov holds Gukesh with the Petroff Defence in Game 4 - 4"
-      },
-      {
-         "description" : "I did it again. Six months of too much. And this month my brain sent the bill: headaches, nausea, trouble focusing, some days trouble seeing properly. You'd think a brain injury would teach you to slow down. It doesn't, not by itself. As soon as I felt a little better, I felt guilty for not []",
-         "iconLink" : "https://cypresschess.github.io/web/studer.png",
-         "iconName" : "Next Level<br>Chess",
-         "link" : "https://nextlevelchess.com/youre-allowed-to-stop/",
-         "pubDate" : "Sat, 28 Nov 2026 14:00:00",
-         "title" : "You're allowed to stop"
       }
    ]
 }
