@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 12th edition of the Vugar Gashimov Memorial takes place on 19-21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads the field in both rating lists, while Iran's Amin Tabatabaei, India's Raunak Sadhwani and 15-year-old Turkish star Yagiz Kaan Erdogmus are also in the mix. Aydin Suleymanli and Mahammad Muradli will represent the host country. | Photo: Devansh Singh / ChessBase India",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/gashimov-memorial-2026-preview",
+         "pubDate" : "Sat, 19 Dec 2026 06:10:00",
+         "title" : "Niemann and Erdogmus among six contenders at Gashimov Memorial"
+      },
+      {
          "description" : "GM Magnus Carlsen defeated GM Nodirbek Abdusattorov 12.5-10.5 in the Speed Chess Championship XI Quarterfinals to secure his spot in the Live Finals, which take place in London on February 5-7. Carlsen earned $11,576.09, while Abdusattorov made $3...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
