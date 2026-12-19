@@ -1,4 +1,5 @@
 jtable([
+"SUGAR LAND","2026-12-18","18","<a href=https://ratings.uschess.org/event/202612180293 target='_blank'>FBCC Last Tournament of 2026 Open</a>",
 "HOUSTON","2026-12-14","10","<a href=https://ratings.uschess.org/event/202612140213 target='_blank'>November and December ACACCC Tournament</a>",
 "HOUSTON","2026-12-13","16","<a href=https://ratings.uschess.org/event/202612130413 target='_blank'>The Jacob Cherian Moving But Not Fo</a>",
 "HOUSTON","2026-12-13","20","<a href=https://ratings.uschess.org/event/202612130273 target='_blank'>Bellaire Sunday Swiss 2026.12.13</a>",
@@ -98,5 +99,4 @@ jtable([
 "SUGAR LAND","2026-09-25","20","<a href=https://ratings.uschess.org/event/202609250253 target='_blank'>2026 FBCC Comic Book Day Open</a>",
 "HOUSTON","2026-09-20","4","<a href=https://ratings.uschess.org/event/202609200853 target='_blank'>SEPT 20th  SUNDAY SWISS</a>",
 "HOUSTON","2026-09-19","37","<a href=https://ratings.uschess.org/event/202609190993 target='_blank'>HCA-CK Open Sept2026</a>",
-"HOUSTON","2026-09-19","8","<a href=https://ratings.uschess.org/event/202609190203 target='_blank'>chesspanda09192026saturday</a>",
 ]);
