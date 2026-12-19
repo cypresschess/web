@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen defeated Abdusattorov 12&frac12;-10&frac12; to advance to the semifinals, which will be held in London in February 2027. Carlsen won both the 5+1 and 1+1 segments by a score of 4&frac12;-3&frac12;, while the 3+1 segment ended in a 3&frac12;-3&frac12; draw. | Photo: Michal Walusza / Total Chess Championship",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-ch-2026-carlsen-abdusattorov",
+         "pubDate" : "Sat, 19 Dec 2026 16:20:00",
+         "title" : "Speed Chess Championship: Carlsen knocks out Abdusattorov"
+      },
+      {
          "description" : "The 12th edition of the Vugar Gashimov Memorial takes place on 19-21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads the field in both rating lists, while Iran's Amin Tabatabaei, India's Raunak Sadhwani and 15-year-old Turkish star Yagiz Kaan Erdogmus are also in the mix. Aydin Suleymanli and Mahammad Muradli will represent the host country. | Photo: Devansh Singh / ChessBase India",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
