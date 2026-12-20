@@ -1,4 +1,7 @@
 jtable([
+"HOUSTON","2026-12-19","6","<a href=https://ratings.uschess.org/event/202612190143 target='_blank'>chesspanda12192026saturday</a>",
+"SPRING","2026-12-18","20","<a href=https://ratings.uschess.org/event/202612180373 target='_blank'>Spring Round Robins</a>",
+"CYPRESS","2026-12-18","38","<a href=https://ratings.uschess.org/event/202612180323 target='_blank'>Knights of Cypress</a>",
 "SUGAR LAND","2026-12-18","18","<a href=https://ratings.uschess.org/event/202612180293 target='_blank'>FBCC Last Tournament of 2026 Open</a>",
 "HOUSTON","2026-12-14","10","<a href=https://ratings.uschess.org/event/202612140213 target='_blank'>November and December ACACCC Tournament</a>",
 "HOUSTON","2026-12-13","16","<a href=https://ratings.uschess.org/event/202612130413 target='_blank'>The Jacob Cherian Moving But Not Fo</a>",
@@ -96,7 +99,4 @@ jtable([
 "HOUSTON","2026-09-26","10","<a href=https://ratings.uschess.org/event/202609260313 target='_blank'>chesspanda09262026saturday</a>",
 "SPRING","2026-09-25","23","<a href=https://ratings.uschess.org/event/202609250463 target='_blank'>The Friday Knights</a>",
 "CYPRESS","2026-09-25","57","<a href=https://ratings.uschess.org/event/202609250273 target='_blank'>Knights of Cypress</a>",
-"SUGAR LAND","2026-09-25","20","<a href=https://ratings.uschess.org/event/202609250253 target='_blank'>2026 FBCC Comic Book Day Open</a>",
-"HOUSTON","2026-09-20","4","<a href=https://ratings.uschess.org/event/202609200853 target='_blank'>SEPT 20th  SUNDAY SWISS</a>",
-"HOUSTON","2026-09-19","37","<a href=https://ratings.uschess.org/event/202609190993 target='_blank'>HCA-CK Open Sept2026</a>",
 ]);
