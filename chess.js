@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Shant Sargsyan won the 16th edition of the Karen Asrian Memorial, a ten-player rapid tournament held on 17-18 December in Yerevan. Sargsyan scored an undefeated 7/9 to finish a full point ahead of Zaven Andriasian, with Aram Hakobyan completing the podium. The tournament honours the memory of three-time Armenian champion Karen Asrian, a member of the gold medal-winning team at the 2006 Chess Olympiad in Turin. | Photo: Armenian Chess Federation",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/karen-asrian-memorial-2026-report",
+         "pubDate" : "Sun, 20 Dec 2026 16:00:00",
+         "title" : "Shant Sargsyan takes first place at Karen Asrian Memorial"
+      },
+      {
          "description" : "The end of the year brings a range of interesting new releases to the ChessBase Shop. ChessBase '27, ChessBase for Mac and the new databases offer powerful tools for analysis, opening preparation and game searches. New training courses range from Ivan Sokolov's middlegame series to Karsten M&uuml;ller's Endgame Academy. Mihail Marin explores the Paulsen Sicilian, while Loek van Wely shares practical advice on how to succeed in tournament chess. | All photos: ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1136,22 +1144,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
          "pubDate" : "Sun, 29 Nov 2026 21:53:00",
          "title" : "Gukesh's carelessness in time trouble costs him game 5 - 5"
-      },
-      {
-         "description" : "The 7th European Small Nations Individual Chess Championship and the 3rd European Small Nations Individual Women's Chess Championship took place from 21-29 November in Monte-Carlo, Monaco. The events were played as 10-player round-robin tournaments with the players representing the following federations: Andorra, Liechtenstein, Cyprus, Luxembourg, Faroe Islands, Malta, Guernsey, Monaco, Jersey, and San Marino. After nine played rounds in the Open event, FM Nicolas Bourg (LUX, 2293) emerged as the sole winner with the score of 7/9 points. FM Ribera []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-small-nations-individual-chess-champions-2026-crowned/",
-         "pubDate" : "Sun, 29 Nov 2026 16:13:21",
-         "title" : "European Small Nations Individual Chess Champions 2026 crowned"
-      },
-      {
-         "description" : "The 2026 European Corporate Chess Championship took place on 27-28 November in Paris, France, with the participation of 68 teams and more than 300 players! After nine played rounds (with the time control of 15 min + 10 sec increment), the team of AGROFERT (Bulgaria) won the Championship scoring all the victories and the perfect score of 27 match points. The Winning team was headlined by former World Champion GM Veselin Topalov playing on the top board, followed by GM []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/agrofert-wins-european-corporate-chess-championship-2026/",
-         "pubDate" : "Sun, 29 Nov 2026 12:57:27",
-         "title" : "AGROFERT wins European Corporate Chess Championship 2026"
       }
    ]
 }
