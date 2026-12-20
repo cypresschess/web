@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza Firouzja. Wesley So, Arjun Erigaisi (pictured) and Parham Maghsoodloo have joined the field, filling the two vacated places and the spot left open in November. Defending champion Nodirbek Abdusattorov, Vincent Keymer, Anish Giri and Levon Aronian are among those set to compete in Wijk aan Zee in January. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/tata-steel-chess-2027-lineup",
+         "pubDate" : "Sat, 19 Dec 2026 20:45:00",
+         "title" : "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw"
+      },
+      {
          "description" : "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen defeated Abdusattorov 12&frac12;-10&frac12; to advance to the semifinals, which will be held in London in February 2027. Carlsen won both the 5+1 and 1+1 segments by a score of 4&frac12;-3&frac12;, while the 3+1 segment ended in a 3&frac12;-3&frac12; draw. | Photo: Michal Walusza / Total Chess Championship",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1136,14 +1144,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
          "pubDate" : "Sun, 29 Nov 2026 02:27:52",
          "title" : "Daniel King analyses game 4 of the World Championship match"
-      },
-      {
-         "description" : " Gukesh again showed another striking idea when he uncorked 9.Qb1 in an already very rare sideline of the Petroff. The game eventually fizzled out into a draw by repetition on move 34. Both players are showing they are in good form with accurate well-prepared chess.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/sindarov-holds-gukesh-with-the-petroff-defence-in-game-4",
-         "pubDate" : "Sat, 28 Nov 2026 21:00:00",
-         "title" : "Sindarov holds Gukesh with the Petroff Defence in Game 4 - 4"
       }
    ]
 }
