@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The end of the year brings a range of interesting new releases to the ChessBase Shop. ChessBase '27, ChessBase for Mac and the new databases offer powerful tools for analysis, opening preparation and game searches. New training courses range from Ivan Sokolov's middlegame series to Karsten M&uuml;ller's Endgame Academy. Mihail Marin explores the Paulsen Sicilian, while Loek van Wely shares practical advice on how to succeed in tournament chess. | All photos: ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/review-new-releases-in-november",
+         "pubDate" : "Sun, 20 Dec 2026 12:00:00",
+         "title" : "Review: New releases in November!"
+      },
+      {
+         "description" : "Hans Niemann and Amin Tabatabaei emerged as the early co-leaders at the Vugar Gashimov Memorial in Shusha, Azerbaijan. Both grandmasters scored two wins and three draws in Saturday's five rapid rounds, leaving them a full point ahead of Raunak Sadhwani, Aydin Suleymanli and Yagiz Kaan Erdogmus. Five more rounds of rapid chess will be played on Sunday, followed by ten rounds of blitz on Monday. | Photo: Devansh Singh / ChessBase India",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/gashimov-memorial-2026-1",
+         "pubDate" : "Sun, 20 Dec 2026 10:50:00",
+         "title" : "Gashimov Memorial: Niemann and Tabatabaei a point ahead"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136891157.cms\" />Grandmaster Ilamparthi AR and WIM Shubhi Gupta won the 2026 Indian National Junior Chess Championships in Kolkata. Ilamparthi topped the Open section with 9.5 points, while Shubhi claimed the girls' title with nine. Both receive Rs 1 lakh. Ilamparthi overcame early draws to win his final three games, while Shubhi sealed her title with consistent performances throughout the tournament.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
