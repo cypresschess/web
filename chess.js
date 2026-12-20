@@ -10,6 +10,14 @@ news_feed (
          "title" : "So and Erigaisi join Wijk aan Zee field as Sindarov and Firouzja withdraw"
       },
       {
+         "description" : "The 16-year-old American phenom GM Andy Woodward achieved a personal best in Saturday&#39;s Bullet Brawl, scoring a staggering 242 points after producing 21 brilliant moves and a colossal 34-game winning streak. Despite Woodward&#39;s extraordinary run, ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/andy-woodward-wins-bullet-brawl-dec-19-2026",
+         "pubDate" : "Sat, 19 Dec 2026 16:47:00",
+         "title" : "Woodward Posts 'Monster' 34-Game Winning Streak, Denies Nakamura"
+      },
+      {
          "description" : "The quarterfinal match between Magnus Carlsen and Nodirbek Abdusattorov at the Speed Chess Championship took place on Friday. Carlsen defeated Abdusattorov 12&frac12;-10&frac12; to advance to the semifinals, which will be held in London in February 2027. Carlsen won both the 5+1 and 1+1 segments by a score of 4&frac12;-3&frac12;, while the 3+1 segment ended in a 3&frac12;-3&frac12; draw. | Photo: Michal Walusza / Total Chess Championship",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -738,14 +746,6 @@ news_feed (
          "title" : "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg"
       },
       {
-         "description" : "GM Hikaru Nakamura turned 39 on Wednesday, December 9, and gave himself a present, once again setting the standard for Chess.com blitz ratings. The record everyone else is chasing is now up to 3506. Hikaru is UNBELIEVABLE - breaking the all time...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-chesscom-blitz-rating-record",
-         "pubDate" : "Thu, 10 Dec 2026 07:32:19",
-         "title" : "Nakamura Bests Own All-Time Chess.com Blitz Record On Birthday"
-      },
-      {
          "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1136,14 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-4",
          "pubDate" : "Sun, 29 Nov 2026 06:50:00",
          "title" : "World Championship Game 4: A Petroff, cool opening ideas, a draw"
-      },
-      {
-         "description" : "The fourth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov started off with a Petroff. Daniel King shows the key moments of Game 4 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-2",
-         "pubDate" : "Sun, 29 Nov 2026 02:27:52",
-         "title" : "Daniel King analyses game 4 of the World Championship match"
       }
    ]
 }
