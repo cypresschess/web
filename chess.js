@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136891157.cms\" />Grandmaster Ilamparthi AR and WIM Shubhi Gupta won the 2026 Indian National Junior Chess Championships in Kolkata. Ilamparthi topped the Open section with 9.5 points, while Shubhi claimed the girls' title with nine. Both receive Rs 1 lakh. Ilamparthi overcame early draws to win his final three games, while Shubhi sealed her title with consistent performances throughout the tournament.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/india-crowns-new-national-junior-chess-champions-as-ilamparthi-ar-shubhi-gupta-clinch-2026-titles/articleshow/136891157.cms",
+         "pubDate" : "Sun, 20 Dec 2026 07:26:11",
+         "title" : "India crowns new national jr chess champions as Ilamparthi, Shubhi clinch 2026 titles"
+      },
+      {
+         "description" : "GM Aram Hakobyan's two-volume Marshall Repertoire gives Black a complete answer to the Closed Ruy Lopez, built for a time when many White players try to avoid the Marshall Gambit. Volume 1 covers the main lines: the quiet 6.d3 systems, direct replies to the Anti-Marshalls 8.a4, 8.d4 and 8.h3 (one of them a pawn sacrifice), and the Marshall Gambit itself against both 12.d3 and 12.d4, with 3 h 43 min of video, repertoire-trainer drills and an analysis database. Volume 2 deals with the sidelines White uses to surprise Black, such as the Exchange Variation and the delayed exchange on c6, early queen moves, the early d4 and d3 setups, and it steers play back toward the main volume wherever it can",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/aram-hakobyan-marshall-repertoire-vol-1-2-main-lines-sidelines",
+         "pubDate" : "Sun, 20 Dec 2026 07:00:00",
+         "title" : "Aram Hakobyan: Marshall Repertoire - Vol.1+2: Main Lines & Sidelines"
+      },
+      {
          "description" : "The Masters lineup for the 89th Tata Steel Chess Tournament has been finalised following the withdrawal of newly crowned world champion Javokhir Sindarov and Alireza Firouzja. Wesley So, Arjun Erigaisi (pictured) and Parham Maghsoodloo have joined the field, filling the two vacated places and the spot left open in November. Defending champion Nodirbek Abdusattorov, Vincent Keymer, Anish Giri and Levon Aronian are among those set to compete in Wijk aan Zee in January. | Photo: Nils Rohde / ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -658,14 +674,6 @@ news_feed (
          "title" : "'Inspired fight by Gukesh': World No. 1 Carlsen after Sindarov becomes world champion"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136641795.cms\" />D Gukesh blamed a few \"silly mistakes\", particularly two defeats with white pieces, for his 5.5-7.5 loss to Javokhir Sindarov in the World Chess Championship. The Indian admitted feeling \"exhausted and devastated\" but remained proud of his fightback. Meanwhile, 21-year-old Sindarov described the final games as stressful and expressed happiness at winning the world title",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/i-was-devastated-d-gukesh-rues-just-a-few-silly-mistakes-after-losing-world-chess-championship-crown-to-javokhir-sindarov/articleshow/136641795.cms",
-         "pubDate" : "Fri, 11 Dec 2026 03:51:34",
-         "title" : "'I was devastated': Gukesh rues 'just a few silly mistakes' after losing World C'ship"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136640009.cms\" />Dommaraju Gukesh's reign as world chess champion came to an end as Uzbekistan's Javokhir Sindarov clinched the title with a 7.5-5.5 victory on Thursday. However, Gukesh refused to surrender without a fight, pushing his opponent through a gruelling 69-move battle in Game 13. While Sindarov displayed remarkable composure to seal the crown, Gukesh's resilience and fighting spirit won admiration.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -1128,14 +1136,6 @@ news_feed (
          "link" : "https://www.europechess.org/agrofert-wins-european-corporate-chess-championship-2026/",
          "pubDate" : "Sun, 29 Nov 2026 12:57:27",
          "title" : "AGROFERT wins European Corporate Chess Championship 2026"
-      },
-      {
-         "description" : "A fourth consecutive draw at the World Chess Championship in Geneva saw Gukesh Dommaraju surprise Javokhir Sindarov with some unusual ideas in the Petroff Defence, most notably the remarkable 9.Qb1. The Uzbek grandmaster responded accurately, though, as neither player has made a major mistake in the match so far. The score remains level at 2-2, just as it was after four games in Gukesh's 2024 match against Ding Liren. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-4",
-         "pubDate" : "Sun, 29 Nov 2026 06:50:00",
-         "title" : "World Championship Game 4: A Petroff, cool opening ideas, a draw"
       }
    ]
 }
