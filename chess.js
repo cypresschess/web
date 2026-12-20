@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "In 2003, an 18-year-old David Navara defeated Viktor Korchnoi in the first of a long series of matches organised by the Prague Chess Society. Twenty-three years later, it was Navara's turn to face a promising teenager. On Thursday, 16-year-old Vaclav Finek beat his experienced compatriot 3&frac12;-2&frac12; in a six-game rapid match which brought a long-standing tradition in the Czech capital to a close. | Photo: Anežka Kruž&iacute;kov&aacute;",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/match-navara-finek-2026-report",
+         "pubDate" : "Sun, 20 Dec 2026 20:00:00",
+         "title" : "Vaclav Finek gets the better of David Navara in Prague"
+      },
+      {
          "description" : "Shant Sargsyan won the 16th edition of the Karen Asrian Memorial, a ten-player rapid tournament held on 17-18 December in Yerevan. Sargsyan scored an undefeated 7/9 to finish a full point ahead of Zaven Andriasian, with Aram Hakobyan completing the podium. The tournament honours the memory of three-time Armenian champion Karen Asrian, a member of the gold medal-winning team at the 2006 Chess Olympiad in Turin. | Photo: Armenian Chess Federation",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
