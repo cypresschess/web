@@ -1136,22 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
          "pubDate" : "Mon, 30 Nov 2026 02:35:56",
          "title" : "Daniel King goes over the first decisive game of the match in Geneva"
-      },
-      {
-         "description" : "Javokhir Sindarov broke the deadlock at the World Chess Championship in Geneva, scoring a 47-move victory over Gukesh Dommaraju in Sunday's fifth game. The defending champion made the first major mistake of the match by offering a queen trade that led to a losing rook endgame. Interestingly, in the four previous World Championship matches that started with four draws and a decisive fifth game, it was also the challenger who drew first blood. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-5",
-         "pubDate" : "Sun, 29 Nov 2026 23:20:00",
-         "title" : "World Championship Game 5: Sindarov breaks the deadlock"
-      },
-      {
-         "description" : " Javokhir Sindarov won game five of his World Chess Championship match against Gukesh to take a 3-2 lead. Sindarov switched from the 1.e4 of the first two games to 1.Nf3 and he gained an advantage. 15.Rfd1 (15.h4) was inaccurate and led to equality but Sindarov still had latent Kingside threats. Gukesh mistakenly offered a Queen exchange on move 31 that simply lost and he resigned on move 47 without any chance to recover.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukeshs-carelessness-in-time-trouble-costs-him-game-5",
-         "pubDate" : "Sun, 29 Nov 2026 21:53:00",
-         "title" : "Gukesh's carelessness in time trouble costs him game 5 - 5"
       }
    ]
 }
