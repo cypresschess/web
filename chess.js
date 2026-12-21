@@ -1128,14 +1128,6 @@ news_feed (
          "link" : "https://www.europechess.org/invitation-for-bids-european-chess-championships-2028-2029/",
          "pubDate" : "Mon, 30 Nov 2026 07:19:53",
          "title" : "INVITATION FOR BIDS: European Chess Championships 2028-2029"
-      },
-      {
-         "description" : "The fifth game of the World Championship match between defending champion Gukesh and challenger Javokhir Sindarov saw the challenger taking the lead. Daniel King shows the key moments of Game 5 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-5",
-         "pubDate" : "Mon, 30 Nov 2026 02:35:56",
-         "title" : "Daniel King goes over the first decisive game of the match in Geneva"
       }
    ]
 }
