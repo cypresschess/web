@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a renowned blitz specialist and an excellent bullet player - perhaps he can spring a surprise. The winner will qualify for the semifinals, which will take place in London on 5 February 2027. | Follow the match live with commentary from 16:00 CET (15:00 UTC, 10:00 ET, 20:30 IST).",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-championship-live-nakamura-vs-nihal",
+         "pubDate" : "Mon, 21 Dec 2026 15:45:00",
+         "title" : "Speed Chess Championship live: Nakamura vs Nihal"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136918735.cms\" />Three-time reigning Blitz world champion Bibisara Assaubayeva has criticised social media users for comparing her appearance with Hungarian chess player Kata Karacsonyi after the latter's photo with Gukesh went viral. The 22-year-old highlighted the double standards women face, saying they are judged for their looks, abilities and behaviour. She urged women to support rather than compare each other, stressing that another person's beauty or success does not diminish their own.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/regulation-7-abolition/",
          "pubDate" : "Mon, 21 Dec 2026 08:34:58",
          "title" : "Regulation 7 Abolition"
+      },
+      {
+         "description" : "The Collegiate Chess League (CCL) is back for another thrilling season, and registrations for Spring 2027 are officially open! Once again, the CCL will boast a $25,000 prize fund and the exciting four-vs.-four team format that fans and players lov...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/collegiate-chess-league-spring-2027-registration",
+         "pubDate" : "Mon, 21 Dec 2026 08:00:00",
+         "title" : "Registration Now Open For Collegiate Chess League Spring 2027 Season"
       },
       {
          "description" : "College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open. With no entry fee, the tournament offers students an opportunity to represent their institutions, compete against other collegiate teams, and play for a memorable prize - an online training session with Garry Kasparov.",
@@ -98,6 +114,14 @@ news_feed (
          "title" : "Speed Chess Championship: Carlsen knocks out Abdusattorov"
       },
       {
+         "description" : "Imagine yourself with a smile on your face, improving your chess in 2027. You've got a plan.You enjoy the training.You play the games without pressure.You get good results. What might sound like a distant dream is much simpler than many think. Doing what matters.Doing it well.Doing it consistently. Those three things are attainable. The problem []",
+         "iconLink" : "https://cypresschess.github.io/web/studer.png",
+         "iconName" : "Next Level<br>Chess",
+         "link" : "https://nextlevelchess.com/improve-in-2027/",
+         "pubDate" : "Sat, 19 Dec 2026 14:35:03",
+         "title" : "Ignore the noise in 2027"
+      },
+      {
          "description" : "The 12th edition of the Vugar Gashimov Memorial takes place on 19-21 December in Shusha, Azerbaijan. Six grandmasters, with an average age of 21, will compete in a combined rapid and blitz tournament. Hans Niemann heads the field in both rating lists, while Iran's Amin Tabatabaei, India's Raunak Sadhwani and 15-year-old Turkish star Yagiz Kaan Erdogmus are also in the mix. Aydin Suleymanli and Mahammad Muradli will represent the host country. | Photo: Devansh Singh / ChessBase India",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -150,7 +174,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
-         "pubDate" : "Fri, 18 Dec 2026 12:40:38",
+         "pubDate" : "Fri, 18 Dec 2026 12:40:00",
          "title" : "Yakubboev, Mohammadi Qualify For Freestyle World Championship"
       },
       {
@@ -594,6 +618,14 @@ news_feed (
          "title" : "Roman Vidonyak - Interview with a world champion's coach"
       },
       {
+         "description" : "Last week I wrote about hindsight bias: once we've seen the Engine's answer, we can't un-know it. Not even if we are a Grandmaster and experienced coach. So what do you do about it when you build a training program? Here is how Alessia and I research and test Real Chess Training positions, and a []",
+         "iconLink" : "https://cypresschess.github.io/web/studer.png",
+         "iconName" : "Next Level<br>Chess",
+         "link" : "https://nextlevelchess.com/rct-positions/",
+         "pubDate" : "Sat, 12 Dec 2026 14:27:39",
+         "title" : "Behind the scenes - how we pick Real Chess Training Positions"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136675113.cms\" />Indian chess grandmaster D Gukesh revealed how a lengthy phone conversation with Virat Kohli helped him overcome a difficult phase in his career. Kohli advised him to prioritise personal well-being over titles and achievements. Gukesh said the conversation changed his outlook towards success, teaching him to focus on his responsibilities and accept outcomes peacefully.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -784,14 +816,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
          "pubDate" : "Thu, 10 Dec 2026 12:01:52",
          "title" : "ChessBase in Geneva - The greatest birthday present! (2)"
-      },
-      {
-         "description" : "GM Javokhir Sindarov became the undisputed 19th chess world champion on Thursday after holding a draw in game 13 against 18th World Champion Gukesh Dommaraju in the Salesforce FIDE World Championship 2026. It was an incredible fight where Gukesh g...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13",
-         "pubDate" : "Thu, 10 Dec 2026 11:30:00",
-         "title" : "👑 Sindarov Crowned 19th Undisputed World Champion With Game To Spare"
       },
       {
          "description" : "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women's sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible.",
