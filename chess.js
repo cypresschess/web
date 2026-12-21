@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open. With no entry fee, the tournament offers students an opportunity to represent their institutions, compete against other collegiate teams, and play for a memorable prize - an online training session with Garry Kasparov.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/kasparov-chess-foundation-university",
+         "pubDate" : "Mon, 21 Dec 2026 06:23:15",
+         "title" : "Kasparov Chess University Cup"
+      },
+      {
          "description" : "In 2003, an 18-year-old David Navara defeated Viktor Korchnoi in the first of a long series of matches organised by the Prague Chess Society. Twenty-three years later, it was Navara's turn to face a promising teenager. On Thursday, 16-year-old Vaclav Finek beat his experienced compatriot 3&frac12;-2&frac12; in a six-game rapid match which brought a long-standing tradition in the Czech capital to a close. | Photo: Anežka Kruž&iacute;kov&aacute;",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1120,14 +1128,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
          "pubDate" : "Mon, 30 Nov 2026 11:54:35",
          "title" : "ChessBase 27: The Opening Catalog"
-      },
-      {
-         "description" : "Following the postponed bidding procedure for the European Chess Championships 2028 and connected events 2029, the European Chess Union invites its member National Federations to submit bids for the organisation of the European Chess Championships in 2028 and 2029. Bids must be submitted exclusively on the Bid Form issued by the ECU (attached). Any additional documents delivered separately from the Bid Form must be identified in the Bid Form, stating what they relate to. Any document that reaches the ECU []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/invitation-for-bids-european-chess-championships-2028-2029/",
-         "pubDate" : "Mon, 30 Nov 2026 07:19:53",
-         "title" : "INVITATION FOR BIDS: European Chess Championships 2028-2029"
       }
    ]
 }
