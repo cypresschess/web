@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Recently crowned world chess champion Javokhir Sindarov faces blitz and bullet specialist Alireza Firouzja in the quarterfinals of the Speed Chess Championship. The winner will face Denis Lazavik in the semis, which are set to take place on 5-7 February in London. | Follow the match live with commentary from 19:30 CET (18:30 UTC, 13:30 ET, 0:00 IST).",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
+         "pubDate" : "Mon, 21 Dec 2026 19:30:00",
+         "title" : "Speed Chess Championship live: Sindarov vs Firouzja"
+      },
+      {
          "description" : "Hikaru Nakamura has already won the Speed Chess Championship five times and, as one of the world's best online blitz players, is the favourite in his quarterfinal match against Nihal Sarin. However, Nihal is himself a renowned blitz specialist and an excellent bullet player - perhaps he can spring a surprise. The winner will qualify for the semifinals, which will take place in London on 5 February 2027. | Follow the match live with commentary from 16:00 CET (15:00 UTC, 10:00 ET, 20:30 IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/what-disappoints-me-the-most-world-blitz-chess-champion-bibisara-assaubayeva-hits-back-at-kata-karacsonyi-comparisons-following-gukesh-photo/articleshow/136918735.cms",
          "pubDate" : "Mon, 21 Dec 2026 10:50:31",
          "title" : "'What disappoints me the most': Assaubayeva hits back at Karacsonyi comparisons"
+      },
+      {
+         "description" : "IM Danny Rensch is bringing back the holiday cheer. Chess.com&#39;s Chief Chess Officer will host Danny&#39;s Christmas Bullet Bash on December 22, starting at approximately 1:30 p.m. ET / 19:30 CET, after Titled Tuesday wraps up. Players can compete for ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-dannys-christmas-bullet-bash-2026",
+         "pubDate" : "Mon, 21 Dec 2026 09:10:00",
+         "title" : "Join Danny's Christmas Bullet Bash For A Chance To Win SCC XI Finals Package"
       },
       {
          "description" : "As indicated by the announcement on 10th December 2026 relating to amendments to Regulation 5, the Board has been considering the ECF complaint process for some time. It has now...",
@@ -40,6 +56,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/kasparov-chess-foundation-university",
          "pubDate" : "Mon, 21 Dec 2026 06:23:15",
          "title" : "Kasparov Chess University Cup"
+      },
+      {
+         "description" : "<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> US Chess offices will be closed for the holidays on Thursday, December 24 and Friday, December 25, and again on Thursday, December 31 and Friday, January 1, 2027.All Tournament Life Announcements (TLAs) and email blasts are reviewed by a US Chess employee before the item is posted or released. It normally takes us up to one business day before reviewing. So, please keep our holiday hours in mind as you post these items. We strongly encourage submitting materials by noon CST on the Wednesday preceding the office closure. Thank you for your understanding, and happy holidays. ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/us-chess-offices-2026-27-holiday-closure-dates",
+         "pubDate" : "Mon, 21 Dec 2026 00:00:00",
+         "title" : "US Chess Offices 2026-27 Holiday Closure Dates"
       },
       {
          "description" : "In 2003, an 18-year-old David Navara defeated Viktor Korchnoi in the first of a long series of matches organised by the Prague Chess Society. Twenty-three years later, it was Navara's turn to face a promising teenager. On Thursday, 16-year-old Vaclav Finek beat his experienced compatriot 3&frac12;-2&frac12; in a six-game rapid match which brought a long-standing tradition in the Czech capital to a close. | Photo: Anežka Kruž&iacute;kov&aacute;",
@@ -730,14 +754,6 @@ news_feed (
          "title" : "ECF Online chess - change of URL for the online site"
       },
       {
-         "description" : "New World Champion Javokhir Sindarov has revealed the team that helped him win the title in an exclusive Chess.com video. Among his seconds was IM Kirill Shevchenko, who has been rebuilding his chess career following his suspension for cheating in...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sindarov-world-championship-team-shevchenko-video",
-         "pubDate" : "Fri, 11 Dec 2026 08:01:00",
-         "title" : "Sindarov Reveals Team Behind World Title, Including Shevchenko, In New Chess.com Video"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646429.cms\" />Arjun Erigaisi clarified he was not involved in Javokhir Sindarov's preparation for the World Championship match against D Gukesh, saying he would not help a friend competing against an Indian. Sindarov defeated Gukesh 7.5-5.5 to win the title but praised the Indian's talent and fighting spirit, urging him to return stronger.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -872,14 +888,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-12",
          "pubDate" : "Wed, 09 Dec 2026 06:25:00",
          "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
-      },
-      {
-         "description" : "The last US Chess national event in Orlando was just over 18 months ago, for SuperNationals VIII, and it is good to be back. As awesome as that event was, nothing beats the clear skies and 70 degree highs of Orlando in December. \"The City Beautiful,\" indeed! The 2026 US Chess Grade (K-12) National Championships begin Friday, Dec. 11, but side events begin tomorrow and staff are already setting everything up for the 2,300+ participants who will be competing across 13 sections, three days, and seven rounds against other chessplayers in their grade.At the time of writing, we have 2,366 registered players. The 3rd, 4th, and 5th Grade sections are so big that, as explained in a recent announcemen",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/2026-us-chess-grade-k-12-national-championships-preview",
-         "pubDate" : "Wed, 09 Dec 2026 00:00:00",
-         "title" : "2026 US Chess Grade (K-12) National Championships Preview"
       },
       {
          "description" : "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis.",
@@ -1144,14 +1152,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/sindarov-senses-his-chance-and-moves-in-for-the-kill",
          "pubDate" : "Mon, 30 Nov 2026 21:18:00",
          "title" : "Sindarov senses his chance and moves in for the kill - 6"
-      },
-      {
-         "description" : "The new English Chess Federation (ECF) Junior Academy, beginning in January 2027, is the successor of the preceding ECF Academy (2015-22), and aims to build on the successfully tried and...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/invitation-to-join-the-ecf-junior-academy/",
-         "pubDate" : "Mon, 30 Nov 2026 16:49:38",
-         "title" : "Invitation to join the ECF Junior Academy"
       }
    ]
 }
