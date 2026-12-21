@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136918735.cms\" />Three-time reigning Blitz world champion Bibisara Assaubayeva has criticised social media users for comparing her appearance with Hungarian chess player Kata Karacsonyi after the latter's photo with Gukesh went viral. The 22-year-old highlighted the double standards women face, saying they are judged for their looks, abilities and behaviour. She urged women to support rather than compare each other, stressing that another person's beauty or success does not diminish their own.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/what-disappoints-me-the-most-world-blitz-chess-champion-bibisara-assaubayeva-hits-back-at-kata-karacsonyi-comparisons-following-gukesh-photo/articleshow/136918735.cms",
+         "pubDate" : "Mon, 21 Dec 2026 10:50:31",
+         "title" : "'What disappoints me the most': Assaubayeva hits back at Karacsonyi comparisons"
+      },
+      {
+         "description" : "As indicated by the announcement on 10th December 2026 relating to amendments to Regulation 5, the Board has been considering the ECF complaint process for some time. It has now...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/regulation-7-abolition/",
+         "pubDate" : "Mon, 21 Dec 2026 08:34:58",
+         "title" : "Regulation 7 Abolition"
+      },
+      {
          "description" : "College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open. With no entry fee, the tournament offers students an opportunity to represent their institutions, compete against other collegiate teams, and play for a memorable prize - an online training session with Garry Kasparov.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -698,14 +714,6 @@ news_feed (
          "title" : "Did India's Arjun help Sindarov prepare for World C'ship clash vs Gukesh?"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136643918.cms\" />Javokhir Sindarov defeated D Gukesh 7.5-5.5 to become the 2026 World Chess Champion, ending India's title reign. The 21-year-old Uzbek secured the crown after drawing Game 13. Despite finishing runner-up, Gukesh will earn USD 1.05 million (Rs 9.71 crore), while Sindarov takes home USD 1.45 million (Rs 13.45 crore) from the USD 2.5 million prize fund.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-pockets-over-rs-13-crore-how-much-did-gukesh-win-in-prize-money-despite-losing-world-chess-championship-crown/articleshow/136643918.cms",
-         "pubDate" : "Fri, 11 Dec 2026 06:12:27",
-         "title" : "Sindarov gets Rs 13cr! How much did Gukesh win desite losing world title?"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642242.cms\" />Magnus Carlsen congratulated Javokhir Sindarov on becoming World Chess Champion, while praising D Gukesh for his fighting spirit despite losing 7.5-5.5. Carlsen called the match thoroughly enjoyable, while former champion Garry Kasparov also applauded Sindarov's strong play and ability to handle pressure. The 19-year-old Uzbek secured the title after drawing the 13th game.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -1120,14 +1128,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/invitation-to-join-the-ecf-junior-academy/",
          "pubDate" : "Mon, 30 Nov 2026 16:49:38",
          "title" : "Invitation to join the ECF Junior Academy"
-      },
-      {
-         "description" : "The best way to learn and understand openings in chess is with a teacher who has a deep understanding of the subject. But paying top trainers can be expensive - unless they come with your software. ChessBase 27 has very competent openings expert built in, one who can build a repertoire with you, explain things and even check your progress. And it can also be quite entertaining! It is the fastest way to improve your game, and your tournament results.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chessbase-27-the-opening-catalog-2",
-         "pubDate" : "Mon, 30 Nov 2026 11:54:35",
-         "title" : "ChessBase 27: The Opening Catalog"
       }
    ]
 }
