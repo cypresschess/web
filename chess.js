@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "How do you manage your time, play for a win when a draw is not enough, or defend a seemingly lost position? In his video course *Practical Tips for the Tournament Player*, Slovak grandmaster J&aacute;n Markoš explores the difficult decisions players face at the board - decisions that an engine cannot make for them. Tournament player and trainer Lukas K&ouml;pl reviews the first volume of the course.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/review-practical-tips-for-the-tournament-player-vol-1-by-gm-jn-marko",
+         "pubDate" : "Tue, 22 Dec 2026 09:57:24",
+         "title" : "Review: Practical Tips for the Tournament Player Vol. 1 by GM J&aacute;n Markoš"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136937053.cms\" />Indian Grandmaster Nihal Sarin has sought urgent visa assistance from the Netherlands Embassy in India to travel to T&uuml;rkiye for the World Rapid and Blitz Championships. After losing his passport and visa, Sarin secured a replacement but faces fresh hurdles. The appeal comes amid impressive performances, including victories over Hans Niemann and Hikaru Nakamura at the Speed Chess Championship.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
