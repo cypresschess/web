@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Svitlana shows how White can tackle the Scandinavian Defence and get more than just a small opening edge. She covers the main setups with ...Qa5, ...Qd6, ...Qd8 and the Portuguese Variation, highlighting recurring ideas such as Ne5, Bc4, g4, h4 and timely queenside expansion. Along the way, Svitlana explains which aggressive plans are genuinely dangerous for Black, which pawn sacrifices are worth considering, and how to keep Black's pieces from reaching their ideal squares. The lesson gives White a practical blueprint for meeting the Scandinavian with confidence instead of simply settling for a comfortable position.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/svitlana-s-smart-moves-how-to-defeat-the-scandinavian",
+         "pubDate" : "Tue, 22 Dec 2026 19:14:22",
+         "title" : "Svitlana's Smart Moves - How to defeat the Scandinavian"
+      },
+      {
          "description" : "For years, Mac users had been asking for a native version of ChessBase. Now it is finally here. But how do you adapt a program with roughly one million lines of code to a different operating system? In an interview with IM Grayson Rorrer for American Chess Magazine, ChessBase developer Jeroen van den Belt talks about the technical challenges, the benefits and pitfalls of AI, and why he deliberately left out some of the features of the Windows version.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -18,12 +26,28 @@ news_feed (
          "title" : "ECF Office at Christmas"
       },
       {
+         "description" : "GM Maxime Vachier-Lagrave won Titled Tuesday on December 22 as the only player to score 10/11, becoming the fourth player to win four Titled Tuesdays in 2026. However, it was also his first win since September, and so he jumped from seven points t...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/vachier-lagrave-wins-titled-tuesday-december-22-2026",
+         "pubDate" : "Tue, 22 Dec 2026 11:52:36",
+         "title" : "Vachier-Lagrave Pulls Through For Titled Tuesday Title"
+      },
+      {
          "description" : "How do you manage your time, play for a win when a draw is not enough, or defend a seemingly lost position? In his video course *Practical Tips for the Tournament Player*, Slovak grandmaster J&aacute;n Markoš explores the difficult decisions players face at the board - decisions that an engine cannot make for them. Tournament player and trainer Lukas K&ouml;pl reviews the first volume of the course.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/review-practical-tips-for-the-tournament-player-vol-1-by-gm-jn-marko",
          "pubDate" : "Tue, 22 Dec 2026 09:57:24",
          "title" : "Review: Practical Tips for the Tournament Player Vol. 1 by GM J&aacute;n Markoš"
+      },
+      {
+         "description" : "GM Aryan Tari won the Szmetan-Giardelli Masters 2026 outright with 6.5/9 on Monday. GM Faustino Oro (13 years old), who finished in tied second-third place with GM Julio Granda (59 years old), ended up five points away from being the youngest 2600...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/tari-wins-2026-szmetan-giardelli-masters-oro-close-to-2600",
+         "pubDate" : "Tue, 22 Dec 2026 09:55:00",
+         "title" : "Tari Wins Szmetan-Giardelli Masters, Fausti Just 5 Points Shy Of 2600"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136937053.cms\" />Indian Grandmaster Nihal Sarin has sought urgent visa assistance from the Netherlands Embassy in India to travel to T&uuml;rkiye for the World Rapid and Blitz Championships. After losing his passport and visa, Sarin secured a replacement but faces fresh hurdles. The appeal comes amid impressive performances, including victories over Hans Niemann and Hikaru Nakamura at the Speed Chess Championship.",
@@ -48,6 +72,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/gashimov-memorial-2026-final",
          "pubDate" : "Tue, 22 Dec 2026 01:20:00",
          "title" : "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial"
+      },
+      {
+         "description" : "This week's puzzles come from the 2026 US Chess Grade (K-12) National Championships, which concluded earlier this month in Orlando. After providing commentary for all seven rounds (now available for review on our Youtube channel) WGM Sabina Foisor curated some of her favorite instructive positions for this week's worksheet. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study. ",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/tactics-tuesday-2026-us-chess-grade-champs",
+         "pubDate" : "Tue, 22 Dec 2026 00:00:00",
+         "title" : "Tactics Tuesday: 2026 US Chess Grade Champs"
       },
       {
          "description" : "It was a day of stunning Speed Chess Championship XI victories for the underdogs as GMs Nihal Sarin and Javokhir Sindarov booked their spots to join GMs Magnus Carlsen and Denis Lazavik in the London Finals. Nihal won the first three games on the ...",
@@ -730,14 +762,6 @@ news_feed (
          "title" : "'Leave the rest to God': Gukesh reveals details of 'eye-opening' call with Kohli"
       },
       {
-         "description" : "21-year-old GM Javokhir Sindarov has become only the 19th undisputed world champion in chess history after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026 in Geneva, Switzerland. Let&#39;s take a look at some of th...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/sindarov-world-champion-gukesh-11-conclusions",
-         "pubDate" : "Sat, 12 Dec 2026 07:27:00",
-         "title" : "Sindarov Beats Gukesh To Become Chess World Champion: 11 Conclusions"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670949.cms\" />Uzbek coach Jakhongir Vakhidov has helped develop players including Javokhir Sindarov and Nodirbek Yakubboev in chess. His coaching began with guidance from his mother Feruza and later his father, grandmaster Tair Vahidov. Vakhidov competed at the 2022 Olympiad while serving as a coach for Uzbekistan's team. His son won against the Netherlands, helping Uzbekistan secure gold and prompting celebrations that delayed their conversation until Tashkent.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -768,14 +792,6 @@ news_feed (
          "link" : "https://new.uschess.org/news/hardaway-headlines-orlando-grade-nationals-begin-orlando",
          "pubDate" : "Sat, 12 Dec 2026 00:00:00",
          "title" : "Hardaway Headlines Orlando as Grade Nationals Begin"
-      },
-      {
-         "description" : "GM Faustino Oro continues to reach new heights. On Friday, the 13-year-old dubbed &#34;Messi of Chess&#34; won the 101st Argentinian Championship in La Plata with a dominant and unbeaten 9.5/11 score to become the youngest Argentinian national champion in...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/faustino-oro-youngest-argentinian-champion-2026",
-         "pubDate" : "Fri, 11 Dec 2026 17:01:00",
-         "title" : "Faustino Oro Becomes Youngest-Ever Argentinian Champion At 13"
       },
       {
          "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
@@ -832,14 +848,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-13",
          "pubDate" : "Fri, 11 Dec 2026 00:05:00",
          "title" : "Javokhir Sindarov becomes the 19th undisputed world chess champion!"
-      },
-      {
-         "description" : "<br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Left: A packed playing hall in Geneva. (Photo courtesy FIDE/Yoav Nisenbaum)<br> Right: US Chess President John Fernandez makes Gukesh's opening move as GM Alexandra Kosteniuk looks on. (Photo courtesy FIDE/Michal Walusza)<br> <br> Looking only at the final score, future chess fans will see that GM Javokhir Sindarov dethroned GM Gukesh Dommaraju with a round to spare. They might conclude that the match was nothing special, or that Gukesh was unable to put up much of a fight. <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/wcc-round-13-sindarov-19th",
-         "pubDate" : "Fri, 11 Dec 2026 00:00:00",
-         "title" : "WCC Round 13: Sindarov the 19th"
       },
       {
          "description" : " Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, saying later that he was fighting for a draw. At one stage it seemed like the worst was over but Gukesh created problems right into the endgame and only after 56...Qe4+ (56...Bf8!) did Sindarov become safe. Sindarov looked subdued at the end of the game, although surely elated inside.",
