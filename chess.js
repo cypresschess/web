@@ -2,11 +2,43 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136937053.cms\" />Indian Grandmaster Nihal Sarin has sought urgent visa assistance from the Netherlands Embassy in India to travel to T&uuml;rkiye for the World Rapid and Blitz Championships. After losing his passport and visa, Sarin secured a replacement but faces fresh hurdles. The appeal comes amid impressive performances, including victories over Hans Niemann and Hikaru Nakamura at the Speed Chess Championship.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/can-you-please-send-my-passport-back-indias-medal-hopeful-nihal-sarins-world-rapid-and-blitz-participation-remains-in-doubt/articleshow/136937053.cms",
+         "pubDate" : "Tue, 22 Dec 2026 02:50:29",
+         "title" : "'Can you send my passport?': Medal hopeful Nihal's WRB participation remains in doubt"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136936773.cms\" />Indian Grandmaster Nihal Sarin defeated Hikaru Nakamura 11.5-9.5 to reach the Speed Chess Championship semifinals, becoming the only Indian to qualify for the London finals. He will face Magnus Carlsen next, expressing confidence in his chances. Sarin's achievement earned praise from coach Srinath Narayanan and Nakamura, who also wished him luck for London.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/magnus-carlsen-is-still-human-nihal-sarin-warns-world-no-1-after-stunning-hikaru-nakamura-at-speed-chess-championship/articleshow/136936773.cms",
+         "pubDate" : "Tue, 22 Dec 2026 02:36:27",
+         "title" : "'Magnus is still human': Nihal warns world No. 1 after stunning Nakamura at SCC"
+      },
+      {
+         "description" : "Hans Niemann won the 12th Vugar Gashimov Memorial in Shusha, Azerbaijan, finishing 1&frac12; points ahead of Yagiz Kaan Erdogmus and 3&frac12; points ahead of third-placed Raunak Sadhwani. Niemann went undefeated in the rapid section, taking a two-point lead into Monday's blitz tournament. The 15-year-old Erdogmus managed to beat the eventual winner with both colours in blitz, but fell short of catching up with his US colleague. | Photo: Devansh Singh / ChessBase India",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/gashimov-memorial-2026-final",
+         "pubDate" : "Tue, 22 Dec 2026 01:20:00",
+         "title" : "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial"
+      },
+      {
+         "description" : "It was a day of stunning Speed Chess Championship XI victories for the underdogs as GMs Nihal Sarin and Javokhir Sindarov booked their spots to join GMs Magnus Carlsen and Denis Lazavik in the London Finals. Nihal won the first three games on the ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-qf-nakamura-nihal-firouzja-sindarov",
+         "pubDate" : "Mon, 21 Dec 2026 19:50:00",
+         "title" : "Nihal, Sindarov Stun Favorites Nakamura, Firouzja To Book Tickets For London"
+      },
+      {
          "description" : "Recently crowned world chess champion Javokhir Sindarov faces blitz and bullet specialist Alireza Firouzja in the quarterfinals of the Speed Chess Championship. The winner will face Denis Lazavik in the semis, which are set to take place on 5-7 February in London. | Follow the match live with commentary from 19:30 CET (18:30 UTC, 13:30 ET, 0:00 IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/speed-chess-championship-live-sindarov-vs-firouzja",
-         "pubDate" : "Mon, 21 Dec 2026 19:30:00",
+         "pubDate" : "Mon, 21 Dec 2026 17:30:00",
          "title" : "Speed Chess Championship live: Sindarov vs Firouzja"
       },
       {
@@ -738,14 +770,6 @@ news_feed (
          "title" : "Watch: Sindarov's granny hugs Gukesh, wins hearts after World C'ship heartbreak"
       },
       {
-         "description" : "In the December 11 quarterfinals of the knockout stage of the Freestyle Friday Championship (FFC), GMs Jan-Krzysztof Duda, Nodirbek Yakubboev, and Ian Nepomniachtchi advanced in the open bracket, while IM Polina Shuvalova, IM Le Thao Nguyen Pham, ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/freestyle-friday-championship-quarterfinals",
-         "pubDate" : "Fri, 11 Dec 2026 12:57:51",
-         "title" : "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis"
-      },
-      {
          "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -760,22 +784,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
          "pubDate" : "Fri, 11 Dec 2026 09:05:37",
          "title" : "ECF Online chess - change of URL for the online site"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136646429.cms\" />Arjun Erigaisi clarified he was not involved in Javokhir Sindarov's preparation for the World Championship match against D Gukesh, saying he would not help a friend competing against an Indian. Sindarov defeated Gukesh 7.5-5.5 to win the title but praised the Indian's talent and fighting spirit, urging him to return stronger.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/did-indias-arjun-erigaisi-help-javokhir-sindarov-prepare-for-world-chess-championship-clash-against-gukesh/articleshow/136646429.cms",
-         "pubDate" : "Fri, 11 Dec 2026 07:29:07",
-         "title" : "Did India's Arjun help Sindarov prepare for World C'ship clash vs Gukesh?"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136642242.cms\" />Magnus Carlsen congratulated Javokhir Sindarov on becoming World Chess Champion, while praising D Gukesh for his fighting spirit despite losing 7.5-5.5. Carlsen called the match thoroughly enjoyable, while former champion Garry Kasparov also applauded Sindarov's strong play and ability to handle pressure. The 19-year-old Uzbek secured the title after drawing the 13th game.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/inspired-fight-by-gukesh-world-no-1-magnus-carlsen-after-javokhir-sindarov-crowned-new-world-chess-champion/articleshow/136642242.cms",
-         "pubDate" : "Fri, 11 Dec 2026 04:23:49",
-         "title" : "'Inspired fight by Gukesh': World No. 1 Carlsen after Sindarov becomes world champion"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136640009.cms\" />Dommaraju Gukesh's reign as world chess champion came to an end as Uzbekistan's Javokhir Sindarov clinched the title with a 7.5-5.5 victory on Thursday. However, Gukesh refused to surrender without a fight, pushing his opponent through a gruelling 69-move battle in Game 13. While Sindarov displayed remarkable composure to seal the crown, Gukesh's resilience and fighting spirit won admiration.",
@@ -1128,14 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/brief-history-sicilian-dragon",
          "pubDate" : "Tue, 01 Dec 2026 23:50:00",
          "title" : "The Sicilian Dragon: A brief history"
-      },
-      {
-         "description" : "The sixth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Hyper-Accelerated Dragon. Daniel King shows the key moments of Game 6 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
-         "pubDate" : "Tue, 01 Dec 2026 01:23:35",
-         "title" : "Daniel King analyses Sindarov's second consecutive win in Geneva"
       }
    ]
 }
