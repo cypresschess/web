@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "For years, Mac users had been asking for a native version of ChessBase. Now it is finally here. But how do you adapt a program with roughly one million lines of code to a different operating system? In an interview with IM Grayson Rorrer for American Chess Magazine, ChessBase developer Jeroen van den Belt talks about the technical challenges, the benefits and pitfalls of AI, and why he deliberately left out some of the features of the Windows version.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-for-mac-why-it-took-so-long",
+         "pubDate" : "Tue, 22 Dec 2026 17:00:00",
+         "title" : "ChessBase for Mac: Why it took so long"
+      },
+      {
+         "description" : "The office will remain open on Christmas eve, and will be open Tuesday Thursday inclusive (29th December 31st December) between Christmas and the New Year, although we are...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/ecf-office-at-christmas/",
+         "pubDate" : "Tue, 22 Dec 2026 15:22:20",
+         "title" : "ECF Office at Christmas"
+      },
+      {
          "description" : "How do you manage your time, play for a win when a draw is not enough, or defend a seemingly lost position? In his video course *Practical Tips for the Tournament Player*, Slovak grandmaster J&aacute;n Markoš explores the difficult decisions players face at the board - decisions that an engine cannot make for them. Tournament player and trainer Lukas K&ouml;pl reviews the first volume of the course.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
