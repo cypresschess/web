@@ -18,6 +18,14 @@ news_feed (
          "title" : "Speed Chess Championship live: Nakamura vs Nihal"
       },
       {
+         "description" : "IM Levy Rozman, aka GothamChess or &#34;the Internet&#39;s Chess Teacher&#34; on YouTube, reached a new milestone of 10 million subscribers on December 21. It&#39;s a first for any chess channel, and it&#39;s a continued success story for the content creator who star...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/gothamchess-10-million-subscribers-youtube",
+         "pubDate" : "Mon, 21 Dec 2026 14:50:00",
+         "title" : "GothamChess Hits 10 Million Subscribers On YouTube"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136918735.cms\" />Three-time reigning Blitz world champion Bibisara Assaubayeva has criticised social media users for comparing her appearance with Hungarian chess player Kata Karacsonyi after the latter's photo with Gukesh went viral. The 22-year-old highlighted the double standards women face, saying they are judged for their looks, abilities and behaviour. She urged women to support rather than compare each other, stressing that another person's beauty or success does not diminish their own.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -56,6 +64,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/kasparov-chess-foundation-university",
          "pubDate" : "Mon, 21 Dec 2026 06:23:15",
          "title" : "Kasparov Chess University Cup"
+      },
+      {
+         "description" : "When we sit down for a tournament game, we don't always think about the organizers who secured the venue and promoted the event, ensuring we'd have a place to play and enough opponents to compete against. When we flip through the latest Chess Life magazine, we think about the games we're studying and maybe even the authors who annotated them, but not always the editors who guided the article from a nascent idea into something worth reading. If anything, we only think about these figures when they've done something wrong. So, when the Nebraska Chess Hall of Fame inducted US Chess's own John Hartmann just three days after his promotion to Director of Publications, it was touching to see the Om",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/john-hartmann-inducted-nebraska-chess-hall-fame",
+         "pubDate" : "Mon, 21 Dec 2026 00:00:00",
+         "title" : "John Hartmann Inducted Into Nebraska Chess Hall of Fame"
       },
       {
          "description" : "<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> US Chess offices will be closed for the holidays on Thursday, December 24 and Friday, December 25, and again on Thursday, December 31 and Friday, January 1, 2027.All Tournament Life Announcements (TLAs) and email blasts are reviewed by a US Chess employee before the item is posted or released. It normally takes us up to one business day before reviewing. So, please keep our holiday hours in mind as you post these items. We strongly encourage submitting materials by noon CST on the Wednesday preceding the office closure. Thank you for your understanding, and happy holidays. ",
@@ -234,7 +250,7 @@ news_feed (
          "title" : "No school for 7 years, then grind: How Rakshitta became India's new women's champion"
       },
       {
-         "description" : "This page features every photo we have, so far, from any of the awards ceremonies at the 2026 US Chess Grade (K-12) National Championships. These photos are categorized and tagged to the best of our ability. All ties are listed in tiebreak order unless otherwise labeled. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Four of the 12th Grade top five!<br> <br> <br> <br> You're invited to email Click here to show email address with any relevant photos and identifications, and we will happily continue to update this page. All photos on this page by US Chess. Grades 2-12 by US Chess/Photography in Motion. Grades K-2 by US Chess/John Hartmann. Side Events:K",
+         "description" : "This page features every photo we have, so far, from any of the awards ceremonies at the 2026 US Chess Grade (K-12) National Championships. These photos are categorized and tagged to the best of our ability. All ties are listed in tiebreak order unless otherwise labeled. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Four of the 12th Grade top five!<br> <br> <br> <br> You're invited to email Click here to show email address with any relevant photos and identifications, and we will happily continue to update this page. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> All photos on this page by US Chess. Grades 2-12 by US Chess/Phot",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
          "link" : "https://new.uschess.org/news/2026-k-12-grade-photo-report-assorted-medalists",
@@ -730,14 +746,6 @@ news_feed (
          "title" : "6 Top Freestyle Players Advance To Freestyle Friday Championship Semis"
       },
       {
-         "description" : "GM Hikaru Nakamura missed the first 3 0 Thursday on December 10, as he covered the last game of the World Chess Championship. GM Amin Tabatabaei played aggressive chess to take the opening tournament. After eight hours of streaming, Nakamura tried...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/tabatabaei-nakamura-3-0-thursday-12-10-2026",
-         "pubDate" : "Fri, 11 Dec 2026 12:37:24",
-         "title" : "Nakamura Takes Two 3 0 Thursdays, Wins 10 Straight Titled Events"
-      },
-      {
          "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -848,14 +856,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/igor-novikov-1962-2026",
          "pubDate" : "Thu, 10 Dec 2026 01:00:00",
          "title" : "Igor Novikov (1962-2026)"
-      },
-      {
-         "description" : "Submit Your Photos to the Chess in Education Committee's Storytelling ProgramThe US Chess Chess in Education Committee is looking for schools, organizations, and individuals around the country that use chess as an educational tool to build community and uplift people to submit photos that tell a story. Entries should be mailed to Click here to show email address. Send three photos that show how you, your school, or your organization uses chess for community engagement. Please give a description of the activity, name of individual submitting, best contact email, phone number, name of school or organization, and discuss the impact made. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <b",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/chess-education-storytelling-program",
-         "pubDate" : "Thu, 10 Dec 2026 00:00:00",
-         "title" : "Chess in Education Storytelling Program"
       },
       {
          "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
@@ -1136,22 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-6",
          "pubDate" : "Tue, 01 Dec 2026 01:23:35",
          "title" : "Daniel King analyses Sindarov's second consecutive win in Geneva"
-      },
-      {
-         "description" : "Javokhir Sindarov scored a second consecutive victory over Gukesh Dommaraju to take a two-point lead at the World Chess Championship in Geneva. Playing black, Sindarov opted for the Hyperaccelerated Dragon and unleashed a remarkable exchange sacrifice on move 13, prompting comparisons with Garry Kasparov's attacking style. The 25-move victory leaves the defending champion with a difficult task ahead, with eight classical games remaining in the match. | Photo: FIDE / Y.E. Nisenbaum",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-6",
-         "pubDate" : "Mon, 30 Nov 2026 22:40:00",
-         "title" : "World Championship Game 6: Echoes of Kasparov as Sindarov wins brilliantly"
-      },
-      {
-         "description" : " Javokhir Sindarov took a giant leap towards becoming World Chess Champion after winning his second game in a row against Gukesh to take a 4-2 lead. Choosing a combative Sicilian sideline instead of the solid Petroff, he soon got chances. Sindarov sacrificed the exchange, turned down a chance to draw by repetition and saw this boldness rewarded by errors from Gukesh leading to a win in just 25 moves.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/sindarov-senses-his-chance-and-moves-in-for-the-kill",
-         "pubDate" : "Mon, 30 Nov 2026 21:18:00",
-         "title" : "Sindarov senses his chance and moves in for the kill - 6"
       }
    ]
 }
