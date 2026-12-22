@@ -1,10 +1,14 @@
 jtable([
+"HOUSTON","2026-12-21","50","<a href=https://ratings.uschess.org/event/202612210033 target='_blank'>Bellaire Winter Scholastic</a>",
+"HOUSTON","2026-12-20","22","<a href=https://ratings.uschess.org/event/202612200853 target='_blank'>MTS Dec 2026</a>",
+"HOUSTON","2026-12-20","35","<a href=https://ratings.uschess.org/event/202612200753 target='_blank'>$2,500 DECEMBER CHAMPIONSHIP 2026</a>",
 "HOUSTON","2026-12-20","15","<a href=https://ratings.uschess.org/event/202612200333 target='_blank'>Bellaire Sunday Swiss 2026.12.20</a>",
 "HOUSTON","2026-12-19","20","<a href=https://ratings.uschess.org/event/202612190973 target='_blank'>HCA-CK Chess Kids Rock Dec 26</a>",
 "HOUSTON","2026-12-19","6","<a href=https://ratings.uschess.org/event/202612190143 target='_blank'>chesspanda12192026saturday</a>",
 "SPRING","2026-12-18","20","<a href=https://ratings.uschess.org/event/202612180373 target='_blank'>Spring Round Robins</a>",
 "CYPRESS","2026-12-18","38","<a href=https://ratings.uschess.org/event/202612180323 target='_blank'>Knights of Cypress</a>",
 "SUGAR LAND","2026-12-18","18","<a href=https://ratings.uschess.org/event/202612180293 target='_blank'>FBCC Last Tournament of 2026 Open</a>",
+"HOUSTON","2026-12-18","22","<a href=https://ratings.uschess.org/event/202612180163 target='_blank'>The Friday Knights</a>",
 "HOUSTON","2026-12-14","10","<a href=https://ratings.uschess.org/event/202612140213 target='_blank'>November and December ACACCC Tournament</a>",
 "HOUSTON","2026-12-13","16","<a href=https://ratings.uschess.org/event/202612130413 target='_blank'>The Jacob Cherian Moving But Not Fo</a>",
 "HOUSTON","2026-12-13","20","<a href=https://ratings.uschess.org/event/202612130273 target='_blank'>Bellaire Sunday Swiss 2026.12.13</a>",
@@ -95,8 +99,4 @@ jtable([
 "HOUSTON","2026-09-29","16","<a href=https://ratings.uschess.org/event/202609290293 target='_blank'>SEPTEMBER TUE NITE SWISS 2026</a>",
 "KATY","2026-09-27","37","<a href=https://ratings.uschess.org/event/202609270673 target='_blank'>Katy Kids Chess Monthly Rated Begin</a>",
 "HOUSTON","2026-09-27","16","<a href=https://ratings.uschess.org/event/202609270433 target='_blank'>Bellaire Sunday Swiss 2026.09.27</a>",
-"HOUSTON","2026-09-27","6","<a href=https://ratings.uschess.org/event/202609270243 target='_blank'>SEPT 27th  SUNDAY SWISS</a>",
-"HOUSTON","2026-09-26","214","<a href=https://ratings.uschess.org/event/202609261103 target='_blank'>Impact Leadership Academy Scholasti</a>",
-"TOMBALL","2026-09-26","6","<a href=https://ratings.uschess.org/event/202609260773 target='_blank'>Tomball Class B Round Robin</a>",
-"HOUSTON","2026-09-26","10","<a href=https://ratings.uschess.org/event/202609260313 target='_blank'>chesspanda09262026saturday</a>",
 ]);
