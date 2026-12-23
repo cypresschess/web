@@ -1152,22 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-7",
          "pubDate" : "Wed, 02 Dec 2026 23:50:00",
          "title" : "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead"
-      },
-      {
-         "description" : "On 21 November, 144 players from 20 countries gathered in Prague at the Don Giovanni hotel for the second Vlastimil Hort Memorial. IM Jakub Půlp&aacute;n won the rapid tournament, but some of the most memorable prizes came from Hort's personal collection of vintage watches, donated by his widow Brigitte. | Photo: The Vlastimil Hort Suite in the Hotel Don Giovanni | Photo: Nils Rohde",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/remembering-vlastimil-hort",
-         "pubDate" : "Wed, 02 Dec 2026 12:00:00",
-         "title" : "Remembering Vlastimil Hort"
-      },
-      {
-         "description" : "Former Chancellor Rachel Reeves will help inspire the next generation of female chess players as she takes on a new role as Ambassador for Girls' Chess. Guess who it was announced would receive the first funding allocation of &pound;25,000 for the next year, with a total of &pound;100,000 for training and travel costs through 2028. Her supporters include Nobel Prize winner Sir Demis Hassabis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
-         "pubDate" : "Wed, 02 Dec 2026 09:00:00",
-         "title" : "Rachel Reeves champions girls' chess"
       }
    ]
 }
