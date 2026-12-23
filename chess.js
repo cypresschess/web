@@ -1160,14 +1160,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/rachel-reeves-champions-girls-chess",
          "pubDate" : "Wed, 02 Dec 2026 09:00:00",
          "title" : "Rachel Reeves champions girls' chess"
-      },
-      {
-         "description" : "The Dragon Variation of the Sicilian Defence is a chess opening with plenty of character. It has been part of tournament history from the very beginning and has made some spectacular appearances in World Championship matches - for better or worse. Here is a brief history of this tricky opening. | Photo: Y. E. Nisenbaum / FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/brief-history-sicilian-dragon",
-         "pubDate" : "Tue, 01 Dec 2026 23:50:00",
-         "title" : "The Sicilian Dragon: A brief history"
       }
    ]
 }
