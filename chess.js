@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Nihal Sarin (pictured) and Javokhir Sindarov defeated Hikaru Nakamura and Alireza Firouzja respectively to grab the last two spots in the semifinals of the Speed Chess Championship. Nihal won both blitz sections against five-time champion Nakamura, while Sindarov, making his debut in the competition, remarkably outscored Firouzja in all three sections. In February, Nihal will face Magnus Carlsen and Sindarov will take on Denis Lazavik in London. | Photo: Nils Rohde / ChessBase",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs",
+         "pubDate" : "Wed, 23 Dec 2026 04:25:00",
+         "title" : "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura"
+      },
+      {
          "description" : "Svitlana shows how White can tackle the Scandinavian Defence and get more than just a small opening edge. She covers the main setups with ...Qa5, ...Qd6, ...Qd8 and the Portuguese Variation, highlighting recurring ideas such as Ne5, Bc4, g4, h4 and timely queenside expansion. Along the way, Svitlana explains which aggressive plans are genuinely dangerous for Black, which pawn sacrifices are worth considering, and how to keep Black's pieces from reaching their ideal squares. The lesson gives White a practical blueprint for meeting the Scandinavian with confidence instead of simply settling for a comfortable position.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
