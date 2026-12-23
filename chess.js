@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136973249.cms\" />Chennai will host the opening leg of the Total Chess World Championship Tour in March 2027, following a meeting between Viswanathan Anand, CEO Kjell Madland and Tamil Nadu CM Vijay. The Norway Chess-created event will feature fast classical, rapid and blitz formats. FIDE had raised concerns over Magnus Carlsen's forfeits during the Budapest pilot, won by Alireza Firouzja.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/chennai-named-host-for-opening-leg-of-total-chess-world-championship-tour/articleshow/136973249.cms",
+         "pubDate" : "Wed, 23 Dec 2026 07:19:51",
+         "title" : "Chennai named host for opening leg of Total Chess World Championship Tour"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967827.cms\" />Moogi Lokeswararao's journey from an HPCL refinery officer to a chess coach tells a story of determination, sacrifice and passion. Inspired by a neighbour's challenge, he went on to learn the game, work alongside India's top players and build an academy of his own. Despite financial struggles and health setbacks, his dedication helped nurture several promising chess talents, including his daughter Sahithi, who will represent India in the women's section of the upcoming FIDE World Rapid and Blitz Championships.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
+         "pubDate" : "Wed, 23 Dec 2026 04:45:29",
+         "title" : "No godfather, no GM tag: How Andhra father became coach of India's sharpest minds"
+      },
+      {
          "description" : "Nihal Sarin (pictured) and Javokhir Sindarov defeated Hikaru Nakamura and Alireza Firouzja respectively to grab the last two spots in the semifinals of the Speed Chess Championship. Nihal won both blitz sections against five-time champion Nakamura, while Sindarov, making his debut in the competition, remarkably outscored Firouzja in all three sections. In February, Nihal will face Magnus Carlsen and Sindarov will take on Denis Lazavik in London. | Photo: Nils Rohde / ChessBase",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -810,14 +826,6 @@ news_feed (
          "title" : "What's on the Telly? (1)"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136660991.cms\" />A heartwarming video of Javokhir Sindarov's grandmother hugging D Gukesh after the World Chess Championship has gone viral, winning hearts across the chess community. The gesture came after the Indian lost his title to the Uzbek grandmaster, with fellow players and legends also praising Gukesh's fighting spirit and composure.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/watch-sindarovs-grandmother-hugs-gukesh-wins-hearts-after-world-championship-heartbreak/articleshow/136660991.cms",
-         "pubDate" : "Fri, 11 Dec 2026 15:51:52",
-         "title" : "Watch: Sindarov's granny hugs Gukesh, wins hearts after World C'ship heartbreak"
-      },
-      {
          "description" : "On the off day, with no game on the schedule, the ChessBase crew went out to see Geneva's most beautiful spots. We took a little boat ride on the lake and spent some time in the charming old city. A day later, it was back to chess, and time to focus on the board again. We take you inside the playing hall for an atmospheric look at what Gukesh and Sindarov go through every time they sit down to play. Congratulations to both players for a match full of fantastic games. | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -832,14 +840,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
          "pubDate" : "Fri, 11 Dec 2026 09:05:37",
          "title" : "ECF Online chess - change of URL for the online site"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136640009.cms\" />Dommaraju Gukesh's reign as world chess champion came to an end as Uzbekistan's Javokhir Sindarov clinched the title with a 7.5-5.5 victory on Thursday. However, Gukesh refused to surrender without a fight, pushing his opponent through a gruelling 69-move battle in Game 13. While Sindarov displayed remarkable composure to seal the crown, Gukesh's resilience and fighting spirit won admiration.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-loses-crown-but-not-without-a-fight-how-javokhir-sindarov-survived-69-move-test/articleshow/136640009.cms",
-         "pubDate" : "Fri, 11 Dec 2026 01:44:35",
-         "title" : "Gukesh loses crown, but not without a fight: How Sindarov survived 69-move test"
       },
       {
          "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis.",
