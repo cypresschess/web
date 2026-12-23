@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Aryan Tari won the Szmetan-Giardelli Masters in Buenos Aires for a second consecutive year. The Norwegian grandmaster scored an undefeated 6&frac12;/9, finishing half a point ahead of 13-year-old Faustino Oro and 59-year-old Julio Granda. While Granda remains one of Latin America's highest-rated players, Oro is now less than five rating points away from breaking through the 2600 barrier. | Photo: Argentine Chess Federation",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/szmetan-giardelli-masters-2026-report",
+         "pubDate" : "Wed, 23 Dec 2026 21:10:00",
+         "title" : "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place"
+      },
+      {
          "description" : "The 2026 ECF Online Grand Prix is now complete with final standings available at these links &#8212; 2026 Blitz leader boards 2026 Rapid leader boards Congratulations to the top three...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -64,6 +72,22 @@ news_feed (
          "link" : "https://en.chessbase.com/post/speed-chess-ch-2026-qf-underdogs",
          "pubDate" : "Wed, 23 Dec 2026 04:25:00",
          "title" : "Speed Chess Championship: Sindarov beats Firouzja, Nihal stuns Nakamura"
+      },
+      {
+         "description" : "This week's puzzles come from the 2026 US Chess Grade (K-12) National Championships, which concluded earlier this month in Orlando. After providing commentary for all seven rounds (now available for review on our Youtube channel) WGM Sabina Foisor curated some of her favorite instructive positions for this week's worksheet. See yesterday's Tactics Tuesday worksheet for even more exercises. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study.",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/wednesday-workout-2026-us-chess-grade-champs",
+         "pubDate" : "Wed, 23 Dec 2026 00:00:00",
+         "title" : "Wednesday Workout: 2026 US Chess Grade Champs"
+      },
+      {
+         "description" : "IM Tanitoluwa \"Tani\" Adewumi won the 2026 North American Junior Championship, organized by the Charlotte Chess Center, on Dec. 23 with a 7&frac12;/9 score, ahead of six players tied for second with 7/9. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Photo courtesy Charlotte Chess Center/Kelly Centrelli.<br> <br> <br> <br> The gold medal for this continental Under-20 championship comes with a direct GM norm. Adewumi earned his second norm just over a month ago in New York, also satisfying the requirement that at least one norm comes from a six-day event. The 16-year-old's first GM norm came last November at the Saint Louis Masters, satisfying the Swiss",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/tani-adewumi-earns-final-gm-norm-2026-north-american-junior-championship",
+         "pubDate" : "Wed, 23 Dec 2026 00:00:00",
+         "title" : "Tani Adewumi Earns Final GM Norm at 2026 North American Junior Championship"
       },
       {
          "description" : "Svitlana shows how White can tackle the Scandinavian Defence and get more than just a small opening edge. She covers the main setups with ...Qa5, ...Qd6, ...Qd8 and the Portuguese Variation, highlighting recurring ideas such as Ne5, Bc4, g4, h4 and timely queenside expansion. Along the way, Svitlana explains which aggressive plans are genuinely dangerous for Black, which pawn sacrifices are worth considering, and how to keep Black's pieces from reaching their ideal squares. The lesson gives White a practical blueprint for meeting the Scandinavian with confidence instead of simply settling for a comfortable position.",
@@ -762,14 +786,6 @@ news_feed (
          "title" : "K-12 Grades Come Down to the Wire"
       },
       {
-         "description" : "The United States Chess Federation is pleased to announce the 2027 All-America Chess Team. Team members will receive team jackets and plaques by mail.The All-America Chess Team was created in 1987 to honor the very best players ages 18 and under. The team, one of the highest national honors attainable by a young chess player, is selected on the basis of age, rating, and chess activity during that year, similar to the selection process of \"all conference\" sports teams. This year's candidates were selected based on their age as of January 1, 2026, and their peak post-tournament rating from July 1, 2025 through June 30, 2026. Since this award is a \"post-season\" selection, the minimum rating lim",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/2027-us-chess-federation-all-america-chess-team-announced",
-         "pubDate" : "Sun, 13 Dec 2026 00:00:00",
-         "title" : "2027 US Chess Federation All-America Chess Team Announced"
-      },
-      {
          "description" : "On 10 December, Javokhir Sindarov held game 13 to reach 7&frac12; points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5&frac12;. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -832,14 +848,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-defence-the-new-endgame-of-chess-how-uzbek-outplayed-d-gukesh/articleshow/136670814.cms",
          "pubDate" : "Sat, 12 Dec 2026 02:16:53",
          "title" : "Sindarov defence, the new endgame of chess: How Uzbek outplayed D Gukesh"
-      },
-      {
-         "description" : "We're off to the races at the 2026 US Chess Grade (K-12) National Championships, with Thursday's side events and Friday's first two rounds in the books. According to some rough back-of-envelope math, 403 out of the 2,419 participants made it through Friday's first two rounds with unblemished 2/2 scores, including 55 2nd Grade players (out of 241) and 47 7th Grade participants (out of 247). <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> All photos by Photography in Motion unless otherwise specified. <br> <br> <br> <br> The four largest sections (3rd Grade through 6th Grade) all eclipsed the threshold of 256 participants, meaning accelerated pairings we",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/hardaway-headlines-orlando-grade-nationals-begin-orlando",
-         "pubDate" : "Sat, 12 Dec 2026 00:00:00",
-         "title" : "Hardaway Headlines Orlando as Grade Nationals Begin"
       },
       {
          "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
