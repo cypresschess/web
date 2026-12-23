@@ -2,6 +2,46 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The 2026 ECF Online Grand Prix is now complete with final standings available at these links &#8212; 2026 Blitz leader boards 2026 Rapid leader boards Congratulations to the top three...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/2026-ecf-online-grand-prix-results/",
+         "pubDate" : "Wed, 23 Dec 2026 14:46:12",
+         "title" : "2026 ECF Online Grand Prix Results"
+      },
+      {
+         "description" : "Chennai will host the opening leg of the inaugural Total Chess World Championship Tour in March 2027, following a three-year agreement with the Government of Tamil Nadu and its Sports Development Authority. The FIDE-sanctioned Tour, conceived by Norway Chess, will combine fast classic, rapid and blitz chess across four events. The announcement follows November's pilot tournament in Budapest, won by Alireza Firouzja ahead of Anish Giri and Fabiano Caruana. | Photo: FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/total-chess-tour-2027-chennai",
+         "pubDate" : "Wed, 23 Dec 2026 14:35:00",
+         "title" : "Chennai to host inaugural round of Total Chess Tour in March 2027"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136986229.cms\" />Nihal also thanked the officials who helped speed up the process, including officers from the Indian Foreign Service (IFS), the Dutch embassy in India and the ministry of axternal affairs (MEA).",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/have-been-a-race-indian-grandmaster-nihal-sarin-shares-update-after-passport-cards-stolen-in-london/articleshow/136986229.cms",
+         "pubDate" : "Wed, 23 Dec 2026 14:02:55",
+         "title" : "'Have been a race': Indian Grandmaster Nihal Sarin shares update after passport theft"
+      },
+      {
+         "description" : " The FIDE World Rapid and Blitz Championships 2026 take place in Istanbul, Turkey, 26th to 30th December 2026. The Rapid is 26th to 28th December: 13 rounds in the Open and 11 in the Women's, with a time control of 15 minutes plus 10 seconds a move. The Blitz is 29th to 30th December: 19 rounds in the Open and 15 in the Women's, at 3 minutes plus 2 seconds a move. The top four in each Blitz go through to a knockout on the final afternoon. Play starts at 11:00 UK time each day. Top seeds in the Rapid: Magnus Carlsen, Arjun Erigaisi, Ian Nepomniachtchi, R Praggnanandhaa, Levon Aronian and Nihal Sarin. Top seeds in the Blitz: Carlsen, Erigaisi, Nodirbek Abdusattorov, Daniil Dubov, Aronian and M",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+         "pubDate" : "Wed, 23 Dec 2026 13:39:00",
+         "title" : "FIDE World Rapid and Blitz Championships 2026 - Games and results"
+      },
+      {
+         "description" : " The 13th Sunway Sitges Chess Festival took place in Sitges, Spain, 12th to 22nd December 2026. Brandon Jacobson won with 9/10, a point clear of the field. The top seed won eight games and drew two, beating Jules Moussard, David Gavrilescu and Dimitris Alexakis in the last three rounds. Volodymyr Vetoshko was second on 8. Timothe Razafindratsima, Moussard and Ramazan Tulegen, seeded 46th, scored 7.5. In the traditional tie-breaks to decide the minor placings Moussard beat Razafindratsima 1.5-0.5. Isaak Huh beat Alexakis 2-1 before losing 2-0 to Gavrilescu. Ayush Umesh Ayya won Group B on tie-break from Pablo Bonilla Sequeira after both scored 8/10. ",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
+         "pubDate" : "Wed, 23 Dec 2026 12:54:00",
+         "title" : "13th Sunway Sitges 2026 - Games and results"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136973249.cms\" />Chennai will host the opening leg of the Total Chess World Championship Tour in March 2027, following a meeting between Viswanathan Anand, CEO Kjell Madland and Tamil Nadu CM Vijay. The Norway Chess-created event will feature fast classical, rapid and blitz formats. FIDE had raised concerns over Magnus Carlsen's forfeits during the Budapest pilot, won by Alireza Firouzja.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -434,7 +474,7 @@ news_feed (
          "title" : "Jon Speelman: Learning through teaching"
       },
       {
-         "description" : " The Magistral Szmetan-Giardelli 2026 is a 10 player Round Robin taking place in Buenos Aires 13th to 21st December 2026. Players: Aryan Tari, Ivan Cheparinov, Julio Granda Zuniga, Alexei Shirov, Diego Flores, Faustino Oro, Federico Perez Ponsa, Sandro Mareco, Ilan Schnaider and Sergio Slipak. The event is named after the Argentine International Masters Jorge Szmetan and Sergio Giardelli. Last year Tari won on tie-break from Cheparinov after both scored 6/9, and Oro made his second GM norm. ",
+         "description" : " The Magistral Szmetan-Giardelli 2026 took place Sun 13th to Mon 21st December 2026. Szmetan-Giardelli GM 2026: Aryan Tari won with 6&frac12;/9 half a point clear of Julio E Granda Zuniga and Faustino Oro on 6. Szmetan-Giardelli Blitz: Alan Pichot edged out Faustino Oro on tie-break after both scored 10/11. In last year's event Tari won on tie-break from Cheparinov after both scored 6/9, and Oro made his second GM norm. ",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
          "link" : "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
@@ -512,14 +552,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026",
          "pubDate" : "Tue, 15 Dec 2026 23:55:00",
          "title" : "Nikita Vitiugov on six months as Javokhir Sindarov's second"
-      },
-      {
-         "description" : " The 13th Sunway Sitges Chess Festival takes place in Sitges, Spain, 12th to 22nd December 2026. The main event is a 10 round Swiss. Top seeds: Brandon Jacobson, Jules Moussard, Maxime Lagarde, Volodymyr Vetoshko, David Gavrilescu and Yannay Ben Ari. Last year Mahdi Gholami Orimi beat Josep Manuel Lopez Martinez in a blitz play-off after both scored 8/10. Lopez Martinez is back this year, as is Moussard, who finished third.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
-         "pubDate" : "Tue, 15 Dec 2026 21:53:00",
-         "title" : "13th Sunway Sitges 2026 - Games and results"
       },
       {
          "description" : "Viswanathan Anand concludes that Javokhir Sindarov deservedly won the World Championship, because he arrived in peak form, stayed flexible, and solved practical problems sharper at the board. Gukesh arrived as the underdog following two years of heavy public expectations but disappointing results. Anand praises Gukesh's relentless courage-and goes through a number of games. It is most illuminating when a highly experienced five-times World Champion evaluates the match between his younger colleagues. | Photo: Nils Rohde, ChessBase",
@@ -800,14 +832,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-defence-the-new-endgame-of-chess-how-uzbek-outplayed-d-gukesh/articleshow/136670814.cms",
          "pubDate" : "Sat, 12 Dec 2026 02:16:53",
          "title" : "Sindarov defence, the new endgame of chess: How Uzbek outplayed D Gukesh"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670681.cms\" />The match started with a lot of presumptions and opinions. Rather, all the opinions were based on the presumptions. That the player might have moulded their styles wasn't really given much thought. However, as the match progressed, several unexpected facts came forth.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/shortcomings-in-gukeshs-style-of-play-not-seriously-discussed/articleshow/136670681.cms",
-         "pubDate" : "Sat, 12 Dec 2026 02:00:13",
-         "title" : "Shortcomings in Gukesh's style of play not seriously discussed"
       },
       {
          "description" : "We're off to the races at the 2026 US Chess Grade (K-12) National Championships, with Thursday's side events and Friday's first two rounds in the books. According to some rough back-of-envelope math, 403 out of the 2,419 participants made it through Friday's first two rounds with unblemished 2/2 scores, including 55 2nd Grade players (out of 241) and 47 7th Grade participants (out of 247). <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> All photos by Photography in Motion unless otherwise specified. <br> <br> <br> <br> The four largest sections (3rd Grade through 6th Grade) all eclipsed the threshold of 256 participants, meaning accelerated pairings we",
