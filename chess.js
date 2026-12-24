@@ -2,12 +2,28 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Brandon Jacobson claimed outright victory at the Sunway Sitges Open, scoring an impressive 9/10 to finish a full point ahead of Ukraine's Volodymyr Vetoshko. The 23-year-old US grandmaster won all five of his games following the rest day, beating three fellow GMs in the final three rounds. Jules Moussard secured third place after prevailing in a three-player blitz playoff. | Photo: Sunway Chess Festival",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/sunway-sitges-2026-final-report",
+         "pubDate" : "Thu, 24 Dec 2026 20:26:00",
+         "title" : "Brandon Jacobson scores 9/10 to obtain clear victory in Sitges"
+      },
+      {
          "description" : "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our Radio ChessBase Christmas Special celebrates one of the most famous combinations in chess history with Christmas carols, rap and a touch of electro swing. And we take you behind the scenes of a rather unusual musical production.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/a-carol-for-two-bishops",
          "pubDate" : "Thu, 24 Dec 2026 12:00:00",
          "title" : "A Carol For Two Bishops"
+      },
+      {
+         "description" : "GM Awonder Liang is the inaugural champion of the 2026 Trap Door Chess Championship, which featured the chess variant from episode two of MrBeast&#39;s Beast Games: World Champions, now streaming on Prime Video. Liang, who won $800, turned out to be a...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/liang-wins-2026-trap-door-chess-championship",
+         "pubDate" : "Thu, 24 Dec 2026 09:23:00",
+         "title" : "Awonder Liang Wins 2026 Trap Door Chess Championship"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137004716.cms\" />Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong performances and continued support from his coaches, he is moving closer to his Grandmaster dream.",
@@ -728,14 +744,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/argentine-championship-2026-report",
          "pubDate" : "Mon, 14 Dec 2026 09:00:00",
          "title" : "Faustino Oro scores impressive 9&frac12;/11 to win Argentine Championship"
-      },
-      {
-         "description" : "You can now find chess near you on our new Local Chess page. Find local clubs, tournaments, and coaches by location, then join, play, or train with people in your own city.&#38;nbsp; Here&#39;s what you need to know about our new Local Chess page: Ches...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-local-chess",
-         "pubDate" : "Mon, 14 Dec 2026 08:00:00",
-         "title" : "Connect With All Chess Near You With Chess.com's New Local Chess Page"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
