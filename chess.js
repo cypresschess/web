@@ -10,6 +10,14 @@ news_feed (
          "title" : "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place"
       },
       {
+         "description" : "Nearly eight years after he set his goal to become a grandmaster, 16-year-old GM-elect Tani Adewumi achieved his dream on Wednesday. The Nigerian-American chess prodigy earned his third and final grandmaster norm after winning the North American J...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/tani-adewumi-grandmaster-2026-north-american-junior-championship",
+         "pubDate" : "Wed, 23 Dec 2026 14:47:00",
+         "title" : "16-Year-Old Tani Adewumi Earns Grandmaster Title, America's 3rd Black GM"
+      },
+      {
          "description" : "The 2026 ECF Online Grand Prix is now complete with final standings available at these links &#8212; 2026 Blitz leader boards 2026 Rapid leader boards Congratulations to the top three...",
          "iconLink" : "https://cypresschess.github.io/web/ECF.png",
          "iconName" : "English Chess<br>Federation",
@@ -794,14 +802,6 @@ news_feed (
          "title" : "Gukesh, the day after: \"I don't have any regrets\""
       },
       {
-         "description" : "GM Hikaru Nakamura has raised the bar in Bullet Brawl once again, storming to victory with 260 points after racking up 31 consecutive wins during Saturday&#39;s arena. He also extended his remarkable tournament-winning streak to 11 straight Chess.com ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-12-2026",
-         "pubDate" : "Sat, 12 Dec 2026 17:58:00",
-         "title" : "Nakamura Crushes Bullet Brawl With Record 103-Point Margin"
-      },
-      {
          "description" : "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1168,22 +1168,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
          "pubDate" : "Thu, 03 Dec 2026 02:18:51",
          "title" : "Daniel King analyses Game 7"
-      },
-      {
-         "description" : " The seventh game of the World Chess Championship in Geneva was drawn in 48 moves. After losing two games in a row Gukesh still came for a fight. He chose the French Defence hoping for a sharp struggle. Sindarov tried to calm things down with the Exchange Variation but they still ended up playing an intricate game which required great accuracy. Sindarov keeps his two point lead, 4.5-2.5.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-steadies-the-ship-with-a-draw-in-game-7",
-         "pubDate" : "Thu, 3 Dec 2026 00:25:00",
-         "title" : "Gukesh steadies the ship with a draw in game 7 - 7"
-      },
-      {
-         "description" : "Javokhir Sindarov retained his two-point lead at the World Chess Championship in Geneva after drawing game seven against Gukesh Dommaraju. The defending champion opted for the French Defence and managed to put pressure on his opponent in a complex endgame, an encouraging sign following two consecutive defeats. At the halfway mark of the match, however, Sindarov remains in a commanding position, having yet to make a major mistake. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-7",
-         "pubDate" : "Wed, 02 Dec 2026 23:50:00",
-         "title" : "World Championship Game 7: Gukesh regains his footing, Sindarov retains two-point lead"
       }
    ]
 }
