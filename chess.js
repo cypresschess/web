@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "A four-decade personal and technological bridge between Hamburg and India has helped transform Indian chess from a single prodigy into a global superpower of 100 grandmasters. At the heart of this bond is Frederic Friedel, co-founder of the Hamburg-based software pioneer ChessBase, whose lifelong ties to India have nurtured two generations of World Champions.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/from-bombay-to-the-elbe-2",
+         "pubDate" : "Thu, 24 Dec 2026 08:00:00",
+         "title" : "From Bombay to the Elbe"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137004716.cms\" />Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong performances and continued support from his coaches, he is moving closer to his Grandmaster dream.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
+         "pubDate" : "Thu, 24 Dec 2026 06:33:12",
+         "title" : "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137003772.cms\" />As the world's top female chess players gather in Istanbul for the World Rapid and Blitz Championships, India's strongest women prepare to challenge reigning champions and international favourites. Led by experienced Grandmasters Harika Dronavalli, Koneru Humpy and Vaishali Rameshbabu, India also looks to rising stars like Savitha Shri for a breakthrough. With established champions, ambitious underdogs and young prodigies competing, the battle for global glory promises thrilling drama.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-and-blitz-chess-can-india-find-medal-hopefuls-beyond-koneru-humpy-harika-dronavalli-vaishali/articleshow/137003772.cms",
+         "pubDate" : "Thu, 24 Dec 2026 05:43:07",
+         "title" : "World Rapid &amp; Blitz: Can India find medal hopefuls beyond Humpy, Harika, Vaishali?"
+      },
+      {
          "description" : "Aryan Tari won the Szmetan-Giardelli Masters in Buenos Aires for a second consecutive year. The Norwegian grandmaster scored an undefeated 6&frac12;/9, finishing half a point ahead of 13-year-old Faustino Oro and 59-year-old Julio Granda. While Granda remains one of Latin America's highest-rated players, Oro is now less than five rating points away from breaking through the 2600 barrier. | Photo: Argentine Chess Federation",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -832,22 +856,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
          "pubDate" : "Sat, 12 Dec 2026 07:45:05",
          "title" : "'Leave the rest to God': Gukesh reveals details of 'eye-opening' call with Kohli"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670949.cms\" />Uzbek coach Jakhongir Vakhidov has helped develop players including Javokhir Sindarov and Nodirbek Yakubboev in chess. His coaching began with guidance from his mother Feruza and later his father, grandmaster Tair Vahidov. Vakhidov competed at the 2022 Olympiad while serving as a coach for Uzbekistan's team. His son won against the Netherlands, helping Uzbekistan secure gold and prompting celebrations that delayed their conversation until Tashkent.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/v-for-vakhidov-the-father-son-duo-behind-javokhir-sindarovs-world-championship-triumph/articleshow/136670949.cms",
-         "pubDate" : "Sat, 12 Dec 2026 02:32:40",
-         "title" : "'V' for Vakhidov: The father-son duo behind Sindarov's World Championship triumph"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136670814.cms\" />Both Gukesh and Sindarov underlined that it's possible to play dignified streetfights and their warmth towards each other was a cold shoulder to those who wanted to see cheap thrills. The theatrics on the 64 squares were so strong that they didn't need to stoop low to attract eyeballs.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/javokhir-sindarov-defence-the-new-endgame-of-chess-how-uzbek-outplayed-d-gukesh/articleshow/136670814.cms",
-         "pubDate" : "Sat, 12 Dec 2026 02:16:53",
-         "title" : "Sindarov defence, the new endgame of chess: How Uzbek outplayed D Gukesh"
       },
       {
          "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
