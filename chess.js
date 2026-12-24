@@ -10,6 +10,14 @@ news_feed (
          "title" : "Tari wins Szmetan-Giardelli Masters, Oro and Granda tie for second place"
       },
       {
+         "description" : "In the biggest Chess Club Showdown yet, GM Jose Martinez won the arena to lift 9z Globant to a fourth straight Chess Club Showdown title. Team Liquid put up a valiant fight in the final match and achieved its best score to date, but 9z&#39;s depth pro...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/9z-globant-chess-club-showdown-december-2026",
+         "pubDate" : "Wed, 23 Dec 2026 16:39:38",
+         "title" : "Martinez Edges Kilic, 9z Wins 4th Straight Chess Club Showdown"
+      },
+      {
          "description" : "Nearly eight years after he set his goal to become a grandmaster, 16-year-old GM-elect Tani Adewumi achieved his dream on Wednesday. The Nigerian-American chess prodigy earned his third and final grandmaster norm after winning the North American J...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
@@ -167,7 +175,7 @@ news_feed (
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/gashimov-memorial-2026-final",
          "pubDate" : "Tue, 22 Dec 2026 01:20:00",
-         "title" : "Hans Niemann Niemann lives up to his billing at the Gashimov Memorial"
+         "title" : "Hans Niemann lives up to his billing at the Gashimov Memorial"
       },
       {
          "description" : "This week's puzzles come from the 2026 US Chess Grade (K-12) National Championships, which concluded earlier this month in Orlando. After providing commentary for all seven rounds (now available for review on our Youtube channel) WGM Sabina Foisor curated some of her favorite instructive positions for this week's worksheet. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Download our printable worksheet, or solve along with our interactive study. ",
@@ -706,14 +714,6 @@ news_feed (
          "title" : "Connect With All Chess Near You With Chess.com's New Local Chess Page"
       },
       {
-         "description" : "We&#39;re excited to announce the 12 Days of Checkmate, a festive Daily Puzzle series you&#39;ll truly love, running December 14 through 25. Over 12 days, you&#39;ll solve 12 checkmate puzzles, each one move longer than the day before. It all starts with a ma...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026",
-         "pubDate" : "Mon, 14 Dec 2026 06:00:00",
-         "title" : "Celebrate The Holiday Season With Daily Puzzle's 12 Days Of Checkmate"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -1160,14 +1160,6 @@ news_feed (
          "link" : "https://www.europechess.org/ecu-board-resolutions/",
          "pubDate" : "Thu, 03 Dec 2026 12:25:41",
          "title" : "ECU Board Resolutions"
-      },
-      {
-         "description" : "The seventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a French. Daniel King shows the key moments of Game 7 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-7",
-         "pubDate" : "Thu, 03 Dec 2026 02:18:51",
-         "title" : "Daniel King analyses Game 7"
       }
    ]
 }
