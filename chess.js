@@ -2,12 +2,12 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "A four-decade personal and technological bridge between Hamburg and India has helped transform Indian chess from a single prodigy into a global superpower of 100 grandmasters. At the heart of this bond is Frederic Friedel, co-founder of the Hamburg-based software pioneer ChessBase, whose lifelong ties to India have nurtured two generations of World Champions.",
+         "description" : "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our Radio ChessBase Christmas Special celebrates one of the most famous combinations in chess history with Christmas carols, rap and a touch of electro swing. And we take you behind the scenes of a rather unusual musical production.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/from-bombay-to-the-elbe-2",
-         "pubDate" : "Thu, 24 Dec 2026 08:00:00",
-         "title" : "From Bombay to the Elbe"
+         "link" : "https://en.chessbase.com/post/a-carol-for-two-bishops",
+         "pubDate" : "Thu, 24 Dec 2026 12:00:00",
+         "title" : "A Carol For Two Bishops"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137004716.cms\" />Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong performances and continued support from his coaches, he is moving closer to his Grandmaster dream.",
@@ -1160,14 +1160,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8",
          "pubDate" : "Thu, 3 Dec 2026 23:20:00",
          "title" : "Comfortable draw for Sindarov in Game 8 - 8"
-      },
-      {
-         "description" : "ECU Board meeting on 2nd December 2026 having considered the recent communications concerning the proposed Extraordinary General Assembly and subsequent electoral proceedings: voted on the following resolutions: &#160;(President and Secretary General abstained the voting) : Resolution 1 Protection of Electoral Integrity and Institutional Independence The ECU Board, This resolution is without prejudice to the legitimate statutory rights of ECU member federations and does not prejudge the findings of any competent disciplinary or judicial authority. Resolution 2 Confidence in the Elected []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/ecu-board-resolutions/",
-         "pubDate" : "Thu, 03 Dec 2026 12:25:41",
-         "title" : "ECU Board Resolutions"
       }
    ]
 }
