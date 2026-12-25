@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Chess fans can once again look forward to a packed tournament calendar in 2027. The action gets under way on 7 January with the Tata Steel Chess India tournament in Kolkata. Highlights include the World Cups, featuring a new format, and the Grand Swiss tournaments. A new addition to the calendar is the European Chess Superleague in February. Here is a look at what lies ahead. | Photo: FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chess-calendar-2027",
+         "pubDate" : "Fri, 25 Dec 2026 20:15:00",
+         "title" : "Chess calendar 2027"
+      },
+      {
          "description" : "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted problems Werner Keym has given us to solve. Following a decades-old tradition, we will again be providing you with a week of festive chess problems that tickle the mind.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms",
          "pubDate" : "Fri, 25 Dec 2026 10:53:50",
          "title" : "World Rapid and Blitz: Erigaisi's time has come; what about Nihal, Praggnanandhaa?"
+      },
+      {
+         "description" : "GM Alexey Sarana won his game in the final moments of an exciting last round in the first event to triumph on tiebreak over GM Pranav Venkatesh, GM Fabiano Caruana also outwitted GM Hikaru Nakamura through tiebreak to forge ahead in a multi-horse ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/sarana-caruana-zhigalko-3-0-thursday-12-24-2026",
+         "pubDate" : "Fri, 25 Dec 2026 09:53:00",
+         "title" : "Sarana, Caruana, Zhigalko Winners On Entertaining Christmas Eve"
       },
       {
          "description" : "The roots of modern chess lie in Calabria. Many may be unaware of this, but when they hear the name Greco, who was born in Cosenza, the story begins to make sense. Greco, however, had a predecessor who also hailed from Calabria. Roger Lorenz set out to trace their footsteps. | Photos: Roger Lorenz",
@@ -752,14 +768,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/who-is-the-best-chess-player-in-the-world",
          "pubDate" : "Mon, 14 Dec 2026 19:20:00",
          "title" : "Who is the best chess player in the world?"
-      },
-      {
-         "description" : "Reigning Bullet Chess Champion GM Nihal Sarin went on a five-game winning streak as he dominated the 1+1 section to beat GM Hans Niemann 13.5-10.5 in their Round of 16 Speed Chess Championship XI clash. Nihal at one point trailed by four points an...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-nihal-niemann",
-         "pubDate" : "Mon, 14 Dec 2026 14:34:46",
-         "title" : "Nihal Blows Niemann Away In Bullet To Set Up Quarterfinal Vs. Nakamura"
       },
       {
          "description" : "It is certainly illuminating when you ask one of the greatest chess players in history to tell you who were the best, and what makes them so special. Garry Kasparov, who turned 63 this year, reveals who he thinks were the five greatest of all time. Watch this 11-minute video, which was compiled with AI assistance, to see what he has said on the subject.",
