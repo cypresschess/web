@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The roots of modern chess lie in Calabria. Many may be unaware of this, but when they hear the name Greco, who was born in Cosenza, the story begins to make sense. Greco, however, had a predecessor who also hailed from Calabria. Roger Lorenz set out to trace their footsteps. | Photos: Roger Lorenz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/calabria-cradle-of-modern-chess",
+         "pubDate" : "Fri, 25 Dec 2026 08:00:00",
+         "title" : "Calabria - the cradle of modern chess"
+      },
+      {
          "description" : "Tani Adewumi and Sophie Li emerged victorious at the 2026 North American Junior Chess Championships in Charlotte, North Carolina. Adewumi is now a GM-elect after securing his third grandmaster norm and surpassing the 2500 rating threshold. The American youngster won six consecutive games before finishing with three draws. Meanwhile, Li claimed the girls' title, earning the woman international master title and a woman grandmaster norm after recording seven consecutive victories. | Photo: Charlotte Chess Center / Kelly Centrelli.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1160,14 +1168,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess960-chess-championships-2026-start-in-portugal/",
          "pubDate" : "Fri, 04 Dec 2026 09:35:41",
          "title" : "European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 start in Portugal"
-      },
-      {
-         "description" : "The eighth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with an English Setup. Daniel King shows the key moments of Game 8 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
-         "pubDate" : "Fri, 04 Dec 2026 08:23:34",
-         "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
       }
    ]
 }
