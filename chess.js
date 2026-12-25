@@ -2,7 +2,7 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted chess problems Werner Keym has given us to solve. Following a tradition we have maintained for decades, we will again be providing you with a week of festive chess problems that tickle the mind.",
+         "description" : "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted problems Werner Keym has given us to solve. Following a decades-old tradition, we will again be providing you with a week of festive chess problems that tickle the mind.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-3",
@@ -1160,14 +1160,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-survives-to-fight-another-day-after-a-wild-game-9",
          "pubDate" : "Fri, 4 Dec 2026 21:51:00",
          "title" : "Gukesh survives to fight another day after a wild game 9 - 9"
-      },
-      {
-         "description" : "The form used to contact the office so that we can get a FIDE ID for ECF members has changed location. Please note that the URL is now &#8212; https://form.jotform.com/263373151409354...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/applying-for-a-fide-id-change-of-url/",
-         "pubDate" : "Fri, 04 Dec 2026 13:57:12",
-         "title" : "Applying for a FIDE ID - change of URL"
       }
    ]
 }
