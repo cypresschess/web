@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Tani Adewumi and Sophie Li emerged victorious at the 2026 North American Junior Chess Championships in Charlotte, North Carolina. Adewumi is now a GM-elect after securing his third grandmaster norm and surpassing the 2500 rating threshold. The American youngster won six consecutive games before finishing with three draws. Meanwhile, Li claimed the girls' title, earning the woman international master title and a woman grandmaster norm after recording seven consecutive victories. | Photo: Charlotte Chess Center / Kelly Centrelli.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/north-american-junior-ch-2026-report",
+         "pubDate" : "Fri, 25 Dec 2026 01:20:00",
+         "title" : "North American Junior Championships: Tani Adewumi, Sophie Li claim titles"
+      },
+      {
          "description" : "Brandon Jacobson claimed outright victory at the Sunway Sitges Open, scoring an impressive 9/10 to finish a full point ahead of Ukraine's Volodymyr Vetoshko. The 23-year-old US grandmaster won all five of his games following the rest day, beating three fellow GMs in the final three rounds. Jules Moussard secured third place after prevailing in a three-player blitz playoff. | Photo: Sunway Chess Festival",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1160,14 +1168,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-4",
          "pubDate" : "Fri, 04 Dec 2026 08:23:34",
          "title" : "Daniel King analyses the draw in game 8 of the match in Geneva"
-      },
-      {
-         "description" : " Gukesh needs to win two games without reply to get back in the World Chess Championship match in Geneva. His choice of 1.c4 c5 2.b3 was aimed at getting a fresh unbalanced position. Sindarov thought for a few minutes and played 2..b6 and later 5...Bxf3 equalising and also getting a straightforward position to play. 14.0-0-0 tried to keep things lively but it turned out Sindarov had the only chances (15...Qa8! and 20...Bd2! could have been chosen). The game instead just drifted to a draw on move 41.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/comfortable-draw-for-sindarov-in-game-8",
-         "pubDate" : "Thu, 3 Dec 2026 23:20:00",
-         "title" : "Comfortable draw for Sindarov in Game 8 - 8"
       }
    ]
 }
