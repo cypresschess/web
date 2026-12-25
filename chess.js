@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "How about some chess entertainment at Christmas time? Well, take a look at this position and try to figure out what White must do to win the game. It is one of the light-hearted chess problems Werner Keym has given us to solve. Following a tradition we have maintained for decades, we will again be providing you with a week of festive chess problems that tickle the mind.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-3",
+         "pubDate" : "Fri, 25 Dec 2026 12:00:00",
+         "title" : "ChessBase Christmas Puzzles 1"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137038442.cms\" />As India's chess stars head to Istanbul for the FIDE World Rapid and Blitz Championships, Arjun Erigaisi faces a defining opportunity to convert his immense talent into a maiden world title. But Nihal Sarin, riding a remarkable run in speed chess, and Praggnanandhaa, seeking his footing in faster formats, pose serious medal threats. With Magnus Carlsen leading the field, Indian hopes are high.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms",
+         "pubDate" : "Fri, 25 Dec 2026 10:53:50",
+         "title" : "World Rapid and Blitz: Erigaisi's time has come; what about Nihal, Praggnanandhaa?"
+      },
+      {
          "description" : "The roots of modern chess lie in Calabria. Many may be unaware of this, but when they hear the name Greco, who was born in Cosenza, the story begins to make sense. Greco, however, had a predecessor who also hailed from Calabria. Roger Lorenz set out to trace their footsteps. | Photos: Roger Lorenz",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -18,20 +34,20 @@ news_feed (
          "title" : "North American Junior Championships: Tani Adewumi, Sophie Li claim titles"
       },
       {
+         "description" : "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our Radio ChessBase Christmas Special celebrates one of the most famous combinations in chess history with Christmas carols, rap and a touch of electro swing. And we take you behind the scenes of a rather unusual musical production.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/a-carol-for-two-bishops",
+         "pubDate" : "Thu, 24 Dec 2026 23:00:00",
+         "title" : "A Carol For Two Bishops"
+      },
+      {
          "description" : "Brandon Jacobson claimed outright victory at the Sunway Sitges Open, scoring an impressive 9/10 to finish a full point ahead of Ukraine's Volodymyr Vetoshko. The 23-year-old US grandmaster won all five of his games following the rest day, beating three fellow GMs in the final three rounds. Jules Moussard secured third place after prevailing in a three-player blitz playoff. | Photo: Sunway Chess Festival",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/sunway-sitges-2026-final-report",
          "pubDate" : "Thu, 24 Dec 2026 20:26:00",
          "title" : "Brandon Jacobson scores 9/10 to obtain clear victory in Sitges"
-      },
-      {
-         "description" : "Emanuel Lasker was born on Christmas Eve, 1868. Perhaps this explains his generosity towards Johann Hermann Bauer, whom he presented with two beautifully gift-wrapped bishops at the Amsterdam tournament of 1889. Our Radio ChessBase Christmas Special celebrates one of the most famous combinations in chess history with Christmas carols, rap and a touch of electro swing. And we take you behind the scenes of a rather unusual musical production.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/a-carol-for-two-bishops",
-         "pubDate" : "Thu, 24 Dec 2026 12:00:00",
-         "title" : "A Carol For Two Bishops"
       },
       {
          "description" : "GM Awonder Liang is the inaugural champion of the 2026 Trap Door Chess Championship, which featured the chess variant from episode two of MrBeast&#39;s Beast Games: World Champions, now streaming on Prime Video. Liang, who won $800, turned out to be a...",
@@ -874,14 +890,6 @@ news_feed (
          "title" : "Behind the scenes - how we pick Real Chess Training Positions"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136675113.cms\" />Indian chess grandmaster D Gukesh revealed how a lengthy phone conversation with Virat Kohli helped him overcome a difficult phase in his career. Kohli advised him to prioritise personal well-being over titles and achievements. Gukesh said the conversation changed his outlook towards success, teaching him to focus on his responsibilities and accept outcomes peacefully.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/leave-the-rest-to-god-d-gukesh-reveals-details-of-eye-opening-call-with-virat-kohli/articleshow/136675113.cms",
-         "pubDate" : "Sat, 12 Dec 2026 07:45:05",
-         "title" : "'Leave the rest to God': Gukesh reveals details of 'eye-opening' call with Kohli"
-      },
-      {
          "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1160,14 +1168,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/applying-for-a-fide-id-change-of-url/",
          "pubDate" : "Fri, 04 Dec 2026 13:57:12",
          "title" : "Applying for a FIDE ID - change of URL"
-      },
-      {
-         "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 are set to commence tomorrow in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event will kick off with the European Rapid Chess Championship 2026 scheduled to take place on 5-6 December with the participation of nearly 700 players from 42 European federations. The Rapid competition will be played in 11 rounds, swiss system, with the time control of 15 minutes + 10 seconds increment. []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess960-chess-championships-2026-start-in-portugal/",
-         "pubDate" : "Fri, 04 Dec 2026 09:35:41",
-         "title" : "European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 start in Portugal"
       }
    ]
 }
