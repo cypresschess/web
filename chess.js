@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play. Among the games selected by Mihail Marin for the strategy section is Spassky's memorable victory over Efim Geller in their 1968 Candidates match, featuring an inspired exchange sacrifice in the Closed Sicilian.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
+         "pubDate" : "Sat, 26 Dec 2026 07:45:00",
+         "title" : "Learning strategy from Boris Spassky"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137052890.cms\" />Thirteen-year-old chess prodigy Faustino Oro was caught in a controversy after he was not given Argentina's 2026 Olimpia de Oro award despite reportedly topping the voting. Footballer Leandro Paredes received the trophy instead. Organisers later cited a tie and promised Oro his award. Expressing disappointment, Oro said he would donate the trophy to his chess club, Torre Blanca.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
