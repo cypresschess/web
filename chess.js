@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137052890.cms\" />Thirteen-year-old chess prodigy Faustino Oro was caught in a controversy after he was not given Argentina's 2026 Olimpia de Oro award despite reportedly topping the voting. Footballer Leandro Paredes received the trophy instead. Organisers later cited a tie and promised Oro his award. Expressing disappointment, Oro said he would donate the trophy to his chess club, Torre Blanca.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/faustino-oro-controversy-explained-how-messi-of-chess-award-snub-sparked-storm-in-argentina/articleshow/137052890.cms",
+         "pubDate" : "Sat, 26 Dec 2026 04:16:44",
+         "title" : "Faustino Oro Controversy: How 'Messi of Chess' award snub sparked storm in Argentina"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137051497.cms\" />Uzbekistan honoured chess champion Javokhir Sindarov, his family and coaching team for his historic World Championship victory. President Shavkat Mirziyoyev awarded state honours to Sindarov, his mother Hafiza and grandfather Komil, with the latter two receiving newly introduced orders. Sindarov defeated India's Gukesh Dommaraju 7.5-5.5 in December 2026 to become world champion.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/after-beating-gukesh-for-world-chess-title-javokhir-sindarov-and-family-receive-top-state-honours-in-uzbekistan/articleshow/137051497.cms",
+         "pubDate" : "Sat, 26 Dec 2026 02:12:13",
+         "title" : "After beating Gukesh, Sindarov and family receive top state honours in Uzbekistan"
+      },
+      {
          "description" : "Chess fans can once again look forward to a packed tournament calendar in 2027. The action gets under way on 7 January with the Tata Steel Chess India tournament in Kolkata. Highlights include the World Cups, featuring a new format, and the Grand Swiss tournaments. A new addition to the calendar is the European Chess Superleague in February. Here is a look at what lies ahead. | Photo: FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -826,28 +842,12 @@ news_feed (
          "title" : "Upcoming tournaments and events"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136697383.cms\" />Former Olympic champion Abhinav Bindra has praised D Gukesh for accepting his World Championship defeat against Javokhir Sindarov with dignity. Bindra admired Gukesh's honesty about his disappointment and his sportsmanship in acknowledging Sindarov's performance. He said the young Indian had taught an important lesson about handling failure, respecting opponents and valuing athletes beyond their victories.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-taught-india-how-to-dream-olympic-gold-medallist-abhinav-bindra/articleshow/136697383.cms",
-         "pubDate" : "Sun, 13 Dec 2026 09:08:37",
-         "title" : "'Gukesh taught India how to dream': Olympic gold medallist Abhinav Bindra"
-      },
-      {
          "description" : "The Dragon Variation enjoys legendary cult status. Some players devote their entire chess careers to studying it, exploring its possibilities and pitfalls. Those who wish to avoid the most dangerous lines of the Yugoslav Attack often turn to more positional alternatives within the same family of openings. One of these is the Hyper-Accelerated Dragon, which Robert Ris has presented in a repertoire course. Lukas K&ouml;pl, himself a long-time advocate of the white side of the opening, draws on his own experience in reviewing the video course.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/review-robert-ris-hyper-accelerated-dragon-vol-1-2",
          "pubDate" : "Sun, 13 Dec 2026 07:00:00",
          "title" : "Review: Robert Ris - Hyper-Accelerated Dragon Vol. 1 & 2"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136678545.cms\" />Javokhir Sindarov's journey from a phone-addicted child in Tashkent to World Chess Champion challenges the notion that video games are distractions. Introduced to chess when his grandfather took away his phone, Sindarov never abandoned gaming, spending hours on Counter-Strike alongside his chess career. His post-victory indulgence in expensive gaming skins celebrates a passion that coexisted with, rather than hindered, his rise to the summit.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/usd-10000-spent-on-knife-thousands-more-on-gun-skins-the-curious-world-of-chess-champion-javokhir-sindarov/articleshow/136678545.cms",
-         "pubDate" : "Sun, 13 Dec 2026 00:30:00",
-         "title" : "USD 10,000 spent on knife, thousands more on gun skins: Curious world of Sindarov"
       },
       {
          "description" : "Orlando, FL: The 501(c)3 US Chess Federation's 2026 US Chess Grade (K-12) National Championships took place from December 11 through 13 at Rosen Shingle Creek in Orlando, Florida. This annual tournament takes place every December, and it is the only national tournament with no \"Under\" sections, instead putting every player from each grade in one section to compete for the title of Grade Champion. 38 individual champions and co-champions were crowned across the 13 sections in addition to 16 team champions and co-champions. New York produced 11 individual champions and co-champions, followed by Texas with four, Florida and Pennsylvania with three each, and two each for California, New Jersey, ",
