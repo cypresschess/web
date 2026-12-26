@@ -10,6 +10,14 @@ news_feed (
          "title" : "World Rapid Championship - Live!"
       },
       {
+         "description" : "GM Alexey Sarana leads the 2026 FIDE World Rapid Championship after Saturday as the last player on a perfect 5/5 score. A half-point behind him are GMs Aldiyar Ansat and Leon Livaic, while reigning Rapid World Champion Magnus Carlsen is in a group...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1",
+         "pubDate" : "Sat, 26 Dec 2026 10:51:34",
+         "title" : "Sarana Leads On Perfect 5/5, 4-Way Tie In Women's"
+      },
+      {
          "description" : "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play. Among the games selected by Mihail Marin for the strategy section is Spassky's memorable victory over Efim Geller in their 1968 Candidates match, featuring an inspired exchange sacrifice in the Closed Sicilian.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -746,14 +754,6 @@ news_feed (
          "title" : "Istanbul prepares for a spectacular end to the chess year"
       },
       {
-         "description" : "GM Magnus Carlsen has been confirmed to defend both of his world titles at the 2026 FIDE World Rapid &#38;amp; Blitz Championships in Istanbul, Turkiye from December 26-30. The Norwegian, who has won a record 15 world titles across both formats, leads...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-world-rapid-blitz-championships-carlsen-fields",
-         "pubDate" : "Tue, 15 Dec 2026 09:19:00",
-         "title" : "Carlsen, Assaubayeva, Goryachkina To Defend World Rapid & Blitz Titles"
-      },
-      {
          "description" : "In volume 15 of his series, GM Ivan Sokolov, who has played Black in the Italian for over 40 years, explains the opening through its key middlegame structures. The Italian has become one of the main battlegrounds of top-level chess, where structure and timing count for more than memorised theory. The course covers four structures, each explained for both colours with recent top-level games from players such as Carlsen, Gukesh and So: doubled e-pawns, White's set-up with Nc3, a3 and Nd5, Black's kingside push with ...h6 and ...g5, and the early ...d5 pawn sacrifice.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1136,22 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/london-chess-classic-2026-9",
          "pubDate" : "Sun, 06 Dec 2026 03:35:00",
          "title" : "Abdusattorov and Svane clinch titles at London Chess Classic"
-      },
-      {
-         "description" : "The inaugural Brazilian Corporate Team Chess Championship brought together 23 teams in João Pessoa from 20 to 22 November. \"Arte & L&oacute;gica Educativa\" claimed the title with six wins in as many matches, fielding a combination of experienced players and young talents. The company's junior team also picked up two awards, while \"Xadrez Potiguar - Arte Aplicada Femenino\" secured the women's title. The organisers plan to expand the competition over the next four years. | Photos: Brazilian Chess Confederation (CBX)",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/arte-logica-brazilian-corporate-ch",
-         "pubDate" : "Sat, 05 Dec 2026 18:30:00",
-         "title" : "Arte & L&oacute;gica win inaugural Brazilian Corporate Chess Championship"
-      },
-      {
-         "description" : "What have you always wanted to know about ChessBase? Come along to the World Championship stand and ask the experts. ChessBase not only provides coverage of the 2026 World Chess Championship between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov, with reports and grandmaster analysis of the games - it is also on site, answering questions about ChessBase products, running workshops and chatting with visitors. | Photos: Anastasia Corotcova, ChessBase (lead photo: Angelika Valkova introduces the ChessBase workshop) / Michal Walusza, FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
-         "pubDate" : "Sat, 05 Dec 2026 16:40:00",
-         "title" : "ChessBase on site: All about the new products at the World Championship stand in Geneva"
       }
    ]
 }
