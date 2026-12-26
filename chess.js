@@ -1152,14 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-stand-world-championship-2026",
          "pubDate" : "Sat, 05 Dec 2026 16:40:00",
          "title" : "ChessBase on site: All about the new products at the World Championship stand in Geneva"
-      },
-      {
-         "description" : "I got tricked by my brain once again. On Monday I watched game 6 of the World Championship Match together with some students before a Junior Training. With the Engine on and hindsight bias, I saw 13&hellip;Rxf3!! and said \"how did Gukesh not see this coming?\". Knowing it was good, knowing Sindarov played it, knowing []",
-         "iconLink" : "https://cypresschess.github.io/web/studer.png",
-         "iconName" : "Next Level<br>Chess",
-         "link" : "https://nextlevelchess.com/hindsight-bias/",
-         "pubDate" : "Sat, 05 Dec 2026 14:17:16",
-         "title" : "Chess is easy (when you know the answer)"
       }
    ]
 }
