@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Five rounds in the open and four in the women's section are scheduled for Saturday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Photo: Lennart Ootes / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+         "pubDate" : "Sat, 26 Dec 2026 11:50:00",
+         "title" : "World Rapid Championship - Live!"
+      },
+      {
          "description" : "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play. Among the games selected by Mihail Marin for the strategy section is Spassky's memorable victory over Efim Geller in their 1968 Candidates match, featuring an inspired exchange sacrifice in the Closed Sicilian.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1152,14 +1160,6 @@ news_feed (
          "link" : "https://nextlevelchess.com/hindsight-bias/",
          "pubDate" : "Sat, 05 Dec 2026 14:17:16",
          "title" : "Chess is easy (when you know the answer)"
-      },
-      {
-         "description" : "The most error-ridden but also the most enthralling game of the World Chess Championship in Geneva ended in a 41-move draw. Gukesh Dommaraju opted for the Modern Defence, looking to create winning chances with black, while Javokhir Sindarov missed opportunities to score a third victory in a sharp, double-edged position. The challenger retains his two-point lead going into Saturday's rest day, with five games remaining in the match. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-9",
-         "pubDate" : "Sat, 05 Dec 2026 12:30:00",
-         "title" : "World Championship Game 9: Gukesh muddies the waters, Sindarov misses winning chances"
       }
    ]
 }
