@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major open tournaments will feature a significantly increased prize fund totalling 25,000 euros, a higher participant capacity - 440 participants - and an exceptional new venue.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/sparkassen-chess-trophy-with-440-participants",
+         "pubDate" : "Sun, 27 Dec 2026 18:10:00",
+         "title" : "Sparkassen Chess Trophy with 440 participants"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137086492.cms\" />India's Arjun Erigaisi and Rameshbabu Praggnanandhaa remain firmly in contention at the World Rapid Chess Championship, with seven points each after nine rounds. The two are among six players tied at the top of the Open standings, led by Azerbaijan's Khagan Ahmad on tiebreaks. In the women's event, Koneru Humpy made a strong comeback with four consecutive victories to move into fourth place, while Vaishali Rameshbabu and Vantika Agrawal ended the day with 4.5 points each.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-arjun-erigaisi-praggnanandhaa-share-lead-koneru-humpy-makes-remarkable-comeback/articleshow/137086492.cms",
+         "pubDate" : "Sun, 27 Dec 2026 16:50:22",
+         "title" : "World Rapid C'ship: Arjuni, Pragg share lead; Humpy makes remarkable comeback"
+      },
+      {
          "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and four in the women's section are scheduled for Sunday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Zhu Jiner | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +32,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-4",
          "pubDate" : "Sun, 27 Dec 2026 10:30:00",
          "title" : "ChessBase Christmas Puzzles 2"
+      },
+      {
+         "description" : "Rapid World Champion Magnus Carlsen is among six players sharing the lead with seven points after nine rounds in the 2026 FIDE World Rapid Championship on Sunday. GM Praggnanandhaa Rameshbabu, also in that group, reached a winning rook endgame aga...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2",
+         "pubDate" : "Sun, 27 Dec 2026 08:52:12",
+         "title" : "Carlsen Joins 6-Way Lead In Open; Lagno Leads Women On Birthday"
       },
       {
          "description" : "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team Championship 2026 got underway at the WOW Convention Center, bringing together 16 school teams from Asia, Africa, the Americas and Europe.",
@@ -762,14 +786,6 @@ news_feed (
          "title" : "Sindarov pulls out of Wijk aan Zee Masters; Indian GM among replacements"
       },
       {
-         "description" : "GM Javokhir Sindarov is the new FIDE world champion after defeating GM Gukesh Dommaraju 7.5-5.5 in the Salesforce FIDE World Championship 2026. Five-time world champion Viswanathan Anand looks back at the match, from how each player arrived in Gen...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict",
-         "pubDate" : "Wed, 16 Dec 2026 01:54:00",
-         "title" : "Vishy Anand's Final Verdict On The Gukesh-Sindarov World Championship"
-      },
-      {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -808,14 +824,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/ivan-sokolov-understanding-middlegame-strategies-vol-15-italian-structures-and-plans",
          "pubDate" : "Tue, 15 Dec 2026 06:54:21",
          "title" : "Ivan Sokolov: Understanding Middlegame Strategies Vol.15 Italian Structures and Plans"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136746434.cms\" />Grandmaster (GM) Abhijeet Gupta's viral post questioning the absence of the National Chess Championship in 2026 helped bring the tournament forward. In a remarkable twist, he went on to win the title himself in Varanasi, 15 years after his first triumph. In an exclusive interview with TimesofIndia.com, Gupta discusses his unbeaten run, his daughter's memorable prize ceremony appearance, India's national championship format and his World Cup qualification.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/imagine-if-i-had-not-won-the-surprising-twist-behind-indias-national-chess-champion-abhijeet-gupta-exclusive/articleshow/136746434.cms",
-         "pubDate" : "Tue, 15 Dec 2026 05:51:26",
-         "title" : "'Imagine if I'd not won': The surprising twist behind India's new chess champion"
       },
       {
          "description" : "The 2026 US Chess Grade (K-12) National Championships concluded Sunday after three days and seven hard-fought rounds across 13 grade-based sections in Orlando. Only four sections produced clear winners, with the remaining sections resulting in anywhere from two-way to eight-way (!) ties for first place. The result was 38 champions and co-champions (plus 16 team champions and co-champions!). <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> It takes a village! Thank you to all of our staff who make these tournaments possible.<br> <br> <br> <br> All winners are listed (now with photos) in our Flash Report, all results are available here, and the tournament",
