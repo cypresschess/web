@@ -2,20 +2,44 @@ news_feed (
 {
    "items" : [
       {
-         "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Five rounds in the open and four in the women's section are scheduled for Saturday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Photo: Lennart Ootes / FIDE",
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137073455.cms\" />India's Arjun Erigaisi and R Praggnanandhaa remain in contention at the World Rapid Championship with four points each after five rounds. Alexey Sarana leads the open section with a perfect five. In the women's event, Vaishali Rameshbabu and Vantika Agrawal trail the leaders by half a point, while Humpy Koneru suffered an upset defeat to Mariam Mkrtchyan.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-arjun-erigaisi-praggnanandhaa-stay-in-contention-vaishali-vantika-agrawal-impress/articleshow/137073455.cms",
+         "pubDate" : "Sun, 27 Dec 2026 01:36:36",
+         "title" : "World Rapid C'ship: Erigaisi, Pragg in contention; Vaishali, Vantika impress"
+      },
+      {
+         "description" : "Alexey Sarana emerged as the sole leader after five rounds of play at the World Rapid Championship in Istanbul. The Serbian grandmaster defeated Arjun Erigaisi and Fabiano Caruana in successive rounds to end the day on a perfect 5/5. Two surprise contenders, Leon Livaic and Aldiyar Ansat, stand half a point behind, while defending champion Magnus Carlsen is among 13 players sharing fourth place on 4/5. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-         "pubDate" : "Sat, 26 Dec 2026 11:50:00",
-         "title" : "World Rapid Championship - Live!"
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-1",
+         "pubDate" : "Sun, 27 Dec 2026 01:05:00",
+         "title" : "World Rapid Open: Sarana sole leader with perfect score"
+      },
+      {
+         "description" : "Four players share the lead after the first day of the Women's World Rapid Championship in Istanbul. Top seed Tan Zhongyi (pictured) is joined by Nana Dzagnidze, Song Yuxin and Mariam Mkrtchyan on a perfect 4/4. Particularly impressive was the performance of Armenia's Mkrtchyan, who defeated four higher-rated opponents, including two-time world rapid champion Humpy Koneru. Six players stand half a point behind the leaders. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-1",
+         "pubDate" : "Sat, 26 Dec 2026 23:55:00",
+         "title" : "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead"
+      },
+      {
+         "description" : "GM Hikaru Nakamura brought down the curtain on an extraordinary year in Bullet Brawl arena, claiming his 30th title of 2026 on Saturday. The world number-two finished the year with 30 wins from 33 starts. Nakamura amassed 62 wins from 67 games fo...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-26-2026",
+         "pubDate" : "Sat, 26 Dec 2026 14:55:00",
+         "title" : "Nakamura Wins 30th Bullet Brawl Of 2026 With 18 Minutes To Spare"
       },
       {
          "description" : "GM Alexey Sarana leads the 2026 FIDE World Rapid Championship after Saturday as the last player on a perfect 5/5 score. A half-point behind him are GMs Aldiyar Ansat and Leon Livaic, while reigning Rapid World Champion Magnus Carlsen is in a group...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1",
-         "pubDate" : "Sat, 26 Dec 2026 10:51:34",
-         "title" : "Sarana Leads On Perfect 5/5, 4-Way Tie In Women's"
+         "pubDate" : "Sat, 26 Dec 2026 10:51:00",
+         "title" : "Sarana Leads On Perfect 5/5, 4-Way Tie In Women"
       },
       {
          "description" : "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play. Among the games selected by Mihail Marin for the strategy section is Spassky's memorable victory over Efim Geller in their 1968 Candidates match, featuring an inspired exchange sacrifice in the Closed Sicilian.",
@@ -730,14 +754,6 @@ news_feed (
          "title" : "Vishy's verdict"
       },
       {
-         "description" : "GM Parham Maghsoodloo won&#38;nbsp;Titled Tuesday on December 15, his best finish out of now three consecutive top-six finishes in the event. This string of successes brings him into the top 10 of the 2026-27 Champions Chess Tour (CCT) Standings. He ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/maghsoodloo-wins-titled-tuesday-december-15-2026",
-         "pubDate" : "Tue, 15 Dec 2026 12:27:26",
-         "title" : "Maghsoodloo Wins Wild One To Take Titled Tuesday"
-      },
-      {
          "description" : "Since 1972 BBC TV has been broadcasting chess content. Now historical chess content is being regularly being uploaded each week to the free YouTube channel BBC Archive. If you are interested in catching up with the last fifty years of chess history, you could watch these remarkable documentaries. John Henderson points to them and puts them into perspective.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -816,14 +832,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/argentine-championship-2026-report",
          "pubDate" : "Mon, 14 Dec 2026 09:00:00",
          "title" : "Faustino Oro scores impressive 9&frac12;/11 to win Argentine Championship"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136714022.cms\" />After losing his title, Gukesh advised Sindarov to see the championship as one match, not a burden. He encouraged patience with results, enjoyment of chess, continued learning and regular competition. Gukesh regretted letting the world title define some of his games. Sindarov, who also plays other formats, may work through pressure with coach Roman Vidonyak and said he need not prove his strength in every game.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/dont-carry-the-crown-gukeshs-advice-to-new-world-champion-sindarov-after-title-loss/articleshow/136714022.cms",
-         "pubDate" : "Mon, 14 Dec 2026 02:43:27",
-         "title" : "'Don't carry the crown': Gukesh's advice to new champion Sindarov after title loss"
       },
       {
          "description" : "The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open.<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> College chess teams can start preparing for an international competition without leaving campus. The sixth annual Kasparov Chess Foundation University Cup takes place online February 6 - 7, 2027, and registration is now open at https://kcfuniversitycup.org/.With no entry fee, the tournament offers students an opportunity to represent their institutions, compete against other collegiate teams, and play for a memorable prize - an online training session with Garry Kasparov. Nine Rounds of Team Compe",
@@ -1128,14 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
          "pubDate" : "Sun, 06 Dec 2026 08:00:00",
          "title" : "Ask ChessBase on the Mac"
-      },
-      {
-         "description" : "Nodirbek Abdusattorov won the Masters tournament at the London Chess Classic with an undefeated score of 7 points from 9 games. While Abdusattorov secured the tournament victory by beating Luke McShane in the final round, the decisive encounter in the Challengers tournament saw Rasmus Svane and Carissa Yip battle it out for first place. Yip had already secured her third GM norm, but it was Svane who took the tournament title. | Photo: Lennart Ootes / London Chess Classic",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/london-chess-classic-2026-9",
-         "pubDate" : "Sun, 06 Dec 2026 03:35:00",
-         "title" : "Abdusattorov and Svane clinch titles at London Chess Classic"
       }
    ]
 }
