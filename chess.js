@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and four in the women's section are scheduled for Sunday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Zhu Jiner | Photo: Michal Walusza / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+         "pubDate" : "Sun, 27 Dec 2026 11:50:00",
+         "title" : "World Rapid Championship - Live!"
+      },
+      {
+         "description" : "The second instalment, provided by Werner Keym. Again it is about unusual move and unexpected manoeuvres. Like in this position. Can you figure out what White must play in order to deliver mate in three moves? Congratulations if you can't do it in your mind. If not, proceed to the article, where you can move pieces around on the diagram. But this time there will be no assistance at all from the built-in engine.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-4",
+         "pubDate" : "Sun, 27 Dec 2026 10:30:00",
+         "title" : "ChessBase Christmas Puzzles 2"
+      },
+      {
          "description" : "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team Championship 2026 got underway at the WOW Convention Center, bringing together 16 school teams from Asia, Africa, the Americas and Europe.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -42,20 +58,20 @@ news_feed (
          "title" : "Women's World Rapid: Tan, Dzagnidze, Song and Mkrtchyan lead"
       },
       {
+         "description" : "GM Alexey Sarana leads the 2026 FIDE World Rapid Championship after Saturday as the last player on a perfect 5/5 score. A half-point behind him are GMs Aldiyar Ansat and Leon Livaic, while reigning Rapid World Champion Magnus Carlsen is in a group...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1",
+         "pubDate" : "Sat, 26 Dec 2026 15:30:00",
+         "title" : "Sarana Leads On Perfect 5/5, 4-Way Tie In Women"
+      },
+      {
          "description" : "GM Hikaru Nakamura brought down the curtain on an extraordinary year in Bullet Brawl arena, claiming his 30th title of 2026 on Saturday. The world number-two finished the year with 30 wins from 33 starts. Nakamura amassed 62 wins from 67 games fo...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/hikaru-nakamura-wins-bullet-brawl-dec-26-2026",
          "pubDate" : "Sat, 26 Dec 2026 14:55:00",
          "title" : "Nakamura Wins 30th Bullet Brawl Of 2026 With 18 Minutes To Spare"
-      },
-      {
-         "description" : "GM Alexey Sarana leads the 2026 FIDE World Rapid Championship after Saturday as the last player on a perfect 5/5 score. A half-point behind him are GMs Aldiyar Ansat and Leon Livaic, while reigning Rapid World Champion Magnus Carlsen is in a group...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1",
-         "pubDate" : "Sat, 26 Dec 2026 10:51:00",
-         "title" : "Sarana Leads On Perfect 5/5, 4-Way Tie In Women"
       },
       {
          "description" : "Boris Spassky's attacking prowess was closely linked to his exceptional positional judgement. In the 17th volume of the Master Class series, four experts examine different aspects of the tenth world champion's play. Among the games selected by Mihail Marin for the strategy section is Spassky's memorable victory over Efim Geller in their 1968 Candidates match, featuring an inspired exchange sacrifice in the Closed Sicilian.",
