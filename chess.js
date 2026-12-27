@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Over the past few days, young chess players from 15 countries have made their way to Istanbul. Today, they finally sat down to compete for the world title. The Grand Final of the FIDE ISCF World Schools Team Championship 2026 got underway at the WOW Convention Center, bringing together 16 school teams from Asia, Africa, the Americas and Europe.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-schools-team-championship-2026-in-istanbul",
+         "pubDate" : "Sun, 27 Dec 2026 08:00:00",
+         "title" : "World Schools Team Championship 2026 in Istanbul"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137077501.cms\" />D Gukesh is missing the 2026 World Rapid and Blitz Championships after indicating his desire to take a break following a demanding World Championship campaign. The Indian grandmaster admitted the past two years had taken a toll on him, saying he needed time to recover, process his experiences and prioritise his physical and mental well-being.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/why-is-indias-d-gukesh-not-playing-at-world-rapid-and-blitz-chess-championships/articleshow/137077501.cms",
+         "pubDate" : "Sun, 27 Dec 2026 07:59:20",
+         "title" : "Why is India's Gukesh not playing at World Rapid and Blitz C'ships?"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137073455.cms\" />India's Arjun Erigaisi and R Praggnanandhaa remain in contention at the World Rapid Championship with four points each after five rounds. Alexey Sarana leads the open section with a perfect five. In the women's event, Vaishali Rameshbabu and Vantika Agrawal trail the leaders by half a point, while Humpy Koneru suffered an upset defeat to Mariam Mkrtchyan.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -786,14 +802,6 @@ news_feed (
          "title" : "'Imagine if I'd not won': The surprising twist behind India's new chess champion"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136744364.cms\" />Indian Grandmaster Nihal Sarin is hoping to compete at the World Rapid and Blitz Championships in Istanbul from December 26-30, but a lost passport and visa have created uncertainty. Despite securing a replacement passport quickly, his visa remains a concern. Fresh from sharing the London Open Rapid title with Magnus Carlsen and Maxime Vachier-Lagrave, Sarin remains a strong medal contender for India.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/my-visa-is-gone-indias-medal-hopeful-nihal-sarin-faces-uncertainity-over-world-rapid-blitz-participation-in-istanbul/articleshow/136744364.cms",
-         "pubDate" : "Tue, 15 Dec 2026 02:21:53",
-         "title" : "'My visa is gone': India's medal hopeful Sarin faces uncertainity over WRB future"
-      },
-      {
          "description" : "The 2026 US Chess Grade (K-12) National Championships concluded Sunday after three days and seven hard-fought rounds across 13 grade-based sections in Orlando. Only four sections produced clear winners, with the remaining sections resulting in anywhere from two-way to eight-way (!) ties for first place. The result was 38 champions and co-champions (plus 16 team champions and co-champions!). <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> It takes a village! Thank you to all of our staff who make these tournaments possible.<br> <br> <br> <br> All winners are listed (now with photos) in our Flash Report, all results are available here, and the tournament",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -1128,14 +1136,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-misses-his-first-true-winning-chances-of-the-match",
          "pubDate" : "Sun, 6 Dec 2026 23:46:00",
          "title" : "Gukesh misses his first true winning chances of the match - 10"
-      },
-      {
-         "description" : "The new AI feature from ChessBase '27 answers your questions about any position in plain language: not just an evaluation number, but the REASON behind it. You can ask in plain language and get a clear verdict, backed by an engine check. The structure is given in words, not just variations - as demonstrated in an example from Game 8 of the World Championship between Gukesh and Sindarov.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/ask-chessbase-on-the-mac",
-         "pubDate" : "Sun, 06 Dec 2026 08:00:00",
-         "title" : "Ask ChessBase on the Mac"
       }
    ]
 }
