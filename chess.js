@@ -1152,14 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-10",
          "pubDate" : "Mon, 07 Dec 2026 06:20:00",
          "title" : "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm"
-      },
-      {
-         "description" : "The tenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Petroff Defence. Daniel King shows the key moments of Game 10 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
-         "pubDate" : "Mon, 07 Dec 2026 00:57:56",
-         "title" : "Daniel King analyses game 10 from the match in Geneva"
       }
    ]
 }
