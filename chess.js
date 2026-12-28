@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster Marc'Andria Maurizzi and 15-year-old Azerbaijani IM Khagan Ahmad (pictured), the 160th seed in the event. Seven players, including overnight leader Alexey Sarana, stand half a point behind with four rounds to go. | Photo: FIDE / Rafal Oleksiewicz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-2",
+         "pubDate" : "Mon, 28 Dec 2026 08:40:00",
+         "title" : "World Rapid Open: 15-year-old Ahmad among six co-leaders"
+      },
+      {
+         "description" : "Kateryna Lagno celebrated her 37th birthday by winning four games in a row to take the sole lead at the Women's World Rapid Championship in Istanbul. Lagno defeated erstwhile leader Nana Dzagnidze in round eight and now stands half a point ahead of four pursuers. Among them is two-time world rapid champion Humpy Koneru, who also scored 4/4 on Sunday and will face Lagno in Monday's first round. | Photo: FIDE / Rafal Oleksiewicz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2",
+         "pubDate" : "Mon, 28 Dec 2026 06:00:00",
+         "title" : "Women's World Rapid: A perfect birthday for Kateryna Lagno"
+      },
+      {
          "description" : "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it work - or not? With the moves displayed on the chessboard, we get a first-hand account of the players' thought processes.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -24,14 +40,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-arjun-erigaisi-praggnanandhaa-share-lead-koneru-humpy-makes-remarkable-comeback/articleshow/137086492.cms",
          "pubDate" : "Sun, 27 Dec 2026 16:50:22",
          "title" : "World Rapid C'ship: Arjuni, Pragg share lead; Humpy makes remarkable comeback"
-      },
-      {
-         "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and four in the women's section are scheduled for Sunday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Zhu Jiner | Photo: Michal Walusza / FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-         "pubDate" : "Sun, 27 Dec 2026 11:50:00",
-         "title" : "World Rapid Championship - Live!"
       },
       {
          "description" : "The second instalment, provided by Werner Keym. Again it is about unusual move and unexpected manoeuvres. Like in this position. Can you figure out what White must play in order to deliver mate in three moves? Congratulations if you can't do it in your mind. If not, proceed to the article, where you can move pieces around on the diagram. But this time there will be no assistance at all from the built-in engine.",
@@ -1136,22 +1144,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
          "pubDate" : "Mon, 7 Dec 2026 09:52:00",
          "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
-      },
-      {
-         "description" : "The inaugural edition of European Chess Union's groundbreaking new club competition the European Chess Superleague will take place from 2-10 February 2027 in Bucharest, Romania, &#160;in partnership with Super Foundation (Romania) and the Romanian Chess Federation. Designed to sit at the very pinnacle of European club chess, the Superleague will bring together eight elite teams competing in a full Round Robin format across seven rounds, with no rest day. Participation in the European Chess Superleague was determined by []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-chess-superleague-2027-invitation/",
-         "pubDate" : "Mon, 07 Dec 2026 07:06:03",
-         "title" : "European Chess Superleague 2027 - Invitation"
-      },
-      {
-         "description" : "Gukesh Dommaraju came closer than ever to scoring his first win at the World Chess Championship in Geneva, following some inspired attacking play from the white side of a Petroff Defence. Javokhir Sindarov defended tenaciously, though, and even obtained chances of his own before the contenders agreed to a draw on move 43. Another enthralling encounter leaves Sindarov with a two-point lead and four games remaining in the match. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-10",
-         "pubDate" : "Mon, 07 Dec 2026 06:20:00",
-         "title" : "World Championship Game 10: Inspired play by Gukesh, Sindarov holds firm"
       }
    ]
 }
