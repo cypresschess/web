@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137113542.cms\" />Chinese Grandmaster Lei Tingjie won the Women's World Rapid title with nine points, defeating overnight leader Kateryna Lagno in the final round. India's Koneru Humpy finished fifth with eight points, missing the podium on tie-break points. Mariya Muzychuk and Song Yuxin took third and fourth, respectively, while Lagno finished second. Harika Dronavalli was India's next-best finisher in 26th place.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-indias-koneru-humpy-misses-medal-by-a-whisker-as-lei-tingjie-clinches-womens-title/articleshow/137113542.cms",
+         "pubDate" : "Mon, 28 Dec 2026 15:35:53",
+         "title" : "World Rapid C'ship: Humpy misses medal by a whisker as Lei clinches women's title"
+      },
+      {
          "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and three in the women's section are scheduled for Monday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Lev Zverev | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -800,14 +808,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/anna-cramling-launches-6-city-european-travel-series",
          "pubDate" : "Wed, 16 Dec 2026 04:05:23",
          "title" : "Anna Cramling Launches 6-City European Travel Series"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136776032.cms\" />Newly crowned World Chess Champion Javokhir Sindarov has withdrawn from the Tata Steel Chess Tournament 2027, with Indian GM Arjun Erigaisi joining the line-up alongside Wesley So and Parham Maghsoodloo. Erigaisi also clarified that he did not help Sindarov prepare for his World Championship match against D Gukesh, as the contest was against a fellow Indian.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-chess-champion-javokhir-sindarov-pulls-out-of-wijk-aan-zee-masters-indian-gm-among-replacements/articleshow/136776032.cms",
-         "pubDate" : "Wed, 16 Dec 2026 03:05:48",
-         "title" : "Sindarov pulls out of Wijk aan Zee Masters; Indian GM among replacements"
       },
       {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
