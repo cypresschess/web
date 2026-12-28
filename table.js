@@ -1,4 +1,5 @@
 jtable([
+"HOUSTON","2026-12-27","17","<a href=https://ratings.uschess.org/event/202612270193 target='_blank'>Bellaire Sunday Swiss</a>",
 "HOUSTON","2026-12-21","50","<a href=https://ratings.uschess.org/event/202612210033 target='_blank'>Bellaire Winter Scholastic</a>",
 "HOUSTON","2026-12-20","22","<a href=https://ratings.uschess.org/event/202612200853 target='_blank'>MTS Dec 2026</a>",
 "HOUSTON","2026-12-20","35","<a href=https://ratings.uschess.org/event/202612200753 target='_blank'>$2,500 DECEMBER CHAMPIONSHIP 2026</a>",
@@ -98,5 +99,4 @@ jtable([
 "SPRING","2026-10-02","21","<a href=https://ratings.uschess.org/event/202610020263 target='_blank'>The Friday Knights</a>",
 "HOUSTON","2026-09-29","16","<a href=https://ratings.uschess.org/event/202609290293 target='_blank'>SEPTEMBER TUE NITE SWISS 2026</a>",
 "KATY","2026-09-27","37","<a href=https://ratings.uschess.org/event/202609270673 target='_blank'>Katy Kids Chess Monthly Rated Begin</a>",
-"HOUSTON","2026-09-27","16","<a href=https://ratings.uschess.org/event/202609270433 target='_blank'>Bellaire Sunday Swiss 2026.09.27</a>",
 ]);
