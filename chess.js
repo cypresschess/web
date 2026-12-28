@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it work - or not? With the moves displayed on the chessboard, we get a first-hand account of the players' thought processes.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
+         "pubDate" : "Sun, 27 Dec 2026 23:55:00",
+         "title" : "ChessBase in Istanbul - My best move!"
+      },
+      {
          "description" : "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major open tournaments will feature a significantly increased prize fund totalling 25,000 euros, a higher participant capacity - 440 participants - and an exceptional new venue.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -38,7 +46,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2",
-         "pubDate" : "Sun, 27 Dec 2026 08:52:12",
+         "pubDate" : "Sun, 27 Dec 2026 08:52:00",
          "title" : "Carlsen Joins 6-Way Lead In Open; Lagno Leads Women On Birthday"
       },
       {
@@ -1152,14 +1160,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-9",
          "pubDate" : "Mon, 07 Dec 2026 00:57:56",
          "title" : "Daniel King analyses game 10 from the match in Geneva"
-      },
-      {
-         "description" : " Javokhir Sindarov maintained his two-point lead after surviving his most difficult game of the match so far. Gukesh arrived armed with the novelty 8.Qe2!? against the Petroff and generated serious winning chances, but after missing his best opportunities he found himself fighting to hold the draw before the players repeated moves on move 43.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-misses-his-first-true-winning-chances-of-the-match",
-         "pubDate" : "Sun, 6 Dec 2026 23:46:00",
-         "title" : "Gukesh misses his first true winning chances of the match - 10"
       }
    ]
 }
