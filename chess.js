@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and three in the women's section are scheduled for Monday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Lev Zverev | Photo: Michal Walusza / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+         "pubDate" : "Mon, 28 Dec 2026 11:50:00",
+         "title" : "World Rapid Championship - Live!"
+      },
+      {
          "description" : "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster Marc'Andria Maurizzi and 15-year-old Azerbaijani IM Khagan Ahmad (pictured), the 160th seed in the event. Seven players, including overnight leader Alexey Sarana, stand half a point behind with four rounds to go. | Photo: FIDE / Rafal Oleksiewicz",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1136,14 +1144,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
          "pubDate" : "Mon, 7 Dec 2026 22:36:00",
          "title" : "Gukesh right back in the match after victory in game 11 - 11"
-      },
-      {
-         "description" : " The 16th XTX Markets London Chess Classic 2026 took place Tue 24th November to Mon 7th December 2026. In the Masters event defending champion Nodirbek Abdusattorov took clear first place with 7/9, a point clear of Ihor Samunenkov on 6. In the Challengers 2026: Rasmus Svane edged out Carissa Yip on tie-break after defeating her in the final round, both scored 6&frac12;/9. Yip did score her third and final GM norm. In the Swiss 2026: Marc Andria Maurizzi, Brandon Jacobson, Jules Moussard and Svyatoslav Bazakutsa all scored 7/9. The Super Rapid was held over the final weekend. 800 players in one section and in the early rounds the stars met players who normally wouldn't get the chance. Magnus ",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/16th-xtx-markets-london-chess-classic-2026",
-         "pubDate" : "Mon, 7 Dec 2026 09:52:00",
-         "title" : "16th XTX Markets London Chess Classic 2026 - Games and Results"
       }
    ]
 }
