@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137116875.cms\" />Indian Grandmaster Pranav V won the World Rapid Championship with 10 points from 13 rounds, ending Magnus Carlsen's reign as rapid champion. Carlsen's draw in the final round opened the door for Pranav to claim the title. He becomes the first Indian since Viswanathan Anand to win the prestigious world rapid crown.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/indias-pranav-v-dethrones-magnus-carlsen-to-become-new-world-rapid-champion/articleshow/137116875.cms",
+         "pubDate" : "Mon, 28 Dec 2026 16:47:51",
+         "title" : "Pranav V dethrones Carlsen to become 1st Indian after Anand to win World Rapid C'ship"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137113542.cms\" />Chinese Grandmaster Lei Tingjie won the Women's World Rapid title with nine points, defeating overnight leader Kateryna Lagno in the final round. India's Koneru Humpy finished fifth with eight points, missing the podium on tie-break points. Mariya Muzychuk and Song Yuxin took third and fourth, respectively, while Lagno finished second. Harika Dronavalli was India's next-best finisher in 26th place.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
          "pubDate" : "Mon, 28 Dec 2026 11:50:00",
          "title" : "World Rapid Championship - Live!"
+      },
+      {
+         "description" : "Twenty-year-old GM Pranav Venkatesh won the 2026 FIDE World Rapid Championship with an undefeated 10/13, earning &#38;euro;70,000 and becoming the second Indian player to claim the title after two-time winner GM Viswanathan Anand. He won all three of ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships",
+         "pubDate" : "Mon, 28 Dec 2026 09:11:00",
+         "title" : "Pranav V, Lei Tingjie Win Maiden World Rapid Titles"
       },
       {
          "description" : "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster Marc'Andria Maurizzi and 15-year-old Azerbaijani IM Khagan Ahmad (pictured), the 160th seed in the event. Seven players, including overnight leader Alexey Sarana, stand half a point behind with four rounds to go. | Photo: FIDE / Rafal Oleksiewicz",
@@ -738,14 +754,6 @@ news_feed (
          "title" : "Join The 2027 Chess.com Improvement Challenge And Reach Your Chess Goals"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136809596.cms\" />Kirill Shevchenko, who assisted Javokhir Sindarov during his World Championship campaign against Gukesh, has issued a public apology ahead of his chess comeback. Suspended until October 2026 after concealing a mobile phone during a 2024 tournament, the Romanian Grandmaster cited psychological pressure and personal difficulties while accepting responsibility. He also thanked Sindarov for trusting him during a difficult period.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/caught-hiding-a-mobile-phone-new-world-chess-champion-javokhir-sindarovs-second-kirill-shevchenko-issues-public-apology/articleshow/136809596.cms",
-         "pubDate" : "Thu, 17 Dec 2026 05:42:55",
-         "title" : "Caught hiding a mobile phone, Sindarov's second Shevchenko issues public apology"
-      },
-      {
          "description" : "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, which Speelman illustrates further with an example from his own 1988 Candidates match against Yasser Seirawan (pictured). | Photo: Fernando Pereira / Dutch National Archives (from the 1980 Hoogovens Tournament)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -800,14 +808,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/announcing-trap-door-chess",
          "pubDate" : "Wed, 16 Dec 2026 06:00:00",
          "title" : "Play Trap Door Chess, The New Variant From MrBeast's Prime Video Show 'Beast Games'"
-      },
-      {
-         "description" : "WFM Anna Cramling is taking viewers on a 14-day, six-city tour of Europe in a new travel vlog series. The first episode, set in Istanbul, Turkiye, dropped on Monday, December 14. The series includes 18 full-length episodes featuring special guests...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/anna-cramling-launches-6-city-european-travel-series",
-         "pubDate" : "Wed, 16 Dec 2026 04:05:23",
-         "title" : "Anna Cramling Launches 6-City European Travel Series"
       },
       {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
