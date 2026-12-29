@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137126925.cms\" />For two years, a coach carried a small regret from a blitz tournament in New York. Pranav Venkatesh's World Rapid title has just ended it. From an unusual introduction to chess to becoming Magnus Carlsen's 'Buddy', India's newest world rapid champion has built a remarkable journey through talent, friendships, hard work and a growing collection of global titles.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/from-magnus-carlsens-buddy-to-indias-new-world-champion-how-pranav-v-ended-his-coachs-regret/articleshow/137126925.cms",
+         "pubDate" : "Tue, 29 Dec 2026 04:06:13",
+         "title" : "From Carlsen's 'Buddy' to India's new world champ: How Pranav ended coach's regret"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137126650.cms\" />India's 20-year-old Grandmaster Pranav V created history by winning the 2026 World Rapid Chess Championship, defeating R Praggnanandhaa in the final round to finish unbeaten with 10 points. He became the second Indian after Viswanathan Anand to win the Open title. World No. 1 Magnus Carlsen, who settled for silver, admitted Pranav's unexpected triumph was a surprise.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
+         "pubDate" : "Tue, 29 Dec 2026 03:34:30",
+         "title" : "'Of course it's a surprise': Carlsen reacts after Pranav V wins World Rapid title"
+      },
+      {
          "description" : "Wisdom School of Uzbekistan and Kurchatov School of Russia will contest the final of the FIDE ISCF World Schools Team Championship in Istanbul. Wisdom defeated Gymnasium No. 50 of Minsk 3-1 in a blitz tiebreak, while top seeds Kurchatov overcame Harvest Park Middle School of the United States by the same score. The final will be a rematch of their encounter at the Asian continental stage in Almaty, where Wisdom emerged victorious. | Photos: Arlan Olzhabai",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -698,22 +714,6 @@ news_feed (
          "title" : "Vote For The 2026 Chess.com Awards And Celebrate Another Great Year Of Chess"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136841146.cms\" />Former world champion Dommaraju Gukesh shared his first Instagram post after losing the World Chess Championship title to Javokhir Sindarov, thanking his team for their support in Geneva. He also revealed his coaching team, including returning and new members. Meanwhile, Sindarov disclosed his support staff, which included Kirill Shevchenko, who previously faced a ban from FIDE-rated events.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/gukesh-makes-first-social-media-post-since-losing-world-chess-championship-crown-its-not-the-journey-or-destination/articleshow/136841146.cms",
-         "pubDate" : "Fri, 18 Dec 2026 06:22:41",
-         "title" : "Gukesh makes first social media post since losing world crown: 'It's not the journey'"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136836934.cms\" />At 21, Rakshitta Ravi has fought her way back to the top after years of juggling academics and chess, losing momentum and enduring near-misses. From studying for years without attending a classroom to battling illness through a gruelling national championship, her unbeaten triumph is a story of many things. The senior women's title is not just a victory, but a reward for years of rebuilding.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/no-school-for-7-years-then-a-grind-how-rakshitta-ravi-became-indias-new-womens-chess-champion/articleshow/136836934.cms",
-         "pubDate" : "Fri, 18 Dec 2026 02:16:40",
-         "title" : "No school for 7 years, then grind: How Rakshitta became India's new women's champion"
-      },
-      {
          "description" : "This page features every photo we have, so far, from any of the awards ceremonies at the 2026 US Chess Grade (K-12) National Championships. These photos are categorized and tagged to the best of our ability. All ties are listed in tiebreak order unless otherwise labeled. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Four of the 12th Grade top five!<br> <br> <br> <br> You're invited to email Click here to show email address with any relevant photos and identifications, and we will happily continue to update this page. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> All photos on this page by US Chess. Grades 2-12 by US Chess/Phot",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -1144,14 +1144,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-amateur-chess-championship-2027-invitation/",
          "pubDate" : "Tue, 08 Dec 2026 07:42:29",
          "title" : "European Amateur Chess Championship 2027 - Invitation"
-      },
-      {
-         "description" : "The eleventh game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a King's Indian Attack. Daniel King shows the key moments of Game 11 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
-         "pubDate" : "Tue, 08 Dec 2026 03:40:30",
-         "title" : "Daniel King analyses Gukesh's first victory in Geneva"
       }
    ]
 }
