@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Wisdom School of Uzbekistan and Kurchatov School of Russia will contest the final of the FIDE ISCF World Schools Team Championship in Istanbul. Wisdom defeated Gymnasium No. 50 of Minsk 3-1 in a blitz tiebreak, while top seeds Kurchatov overcame Harvest Park Middle School of the United States by the same score. The final will be a rematch of their encounter at the Asian continental stage in Almaty, where Wisdom emerged victorious. | Photos: Arlan Olzhabai",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-schools-team-championship-2026-finalists",
+         "pubDate" : "Mon, 28 Dec 2026 22:40:00",
+         "title" : "World Schools Team Championship: Kurchatov and Wisdom to play for the world title"
+      },
+      {
+         "description" : "ChessBase has sent a team to Istanbul. Naturally, we did not want to miss the World Rapid and Blitz Championships. Join Arne Kaehler for a look behind the scenes and hear what the players have to say. There will be plenty more impressions to share today, on the final and decisive day of the World Rapid Championship.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-2",
+         "pubDate" : "Mon, 28 Dec 2026 21:35:00",
+         "title" : "ChessBase in Istanbul (1+2): Cats, temples, chess players"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137116875.cms\" />Indian Grandmaster Pranav V won the World Rapid Championship with 10 points from 13 rounds, ending Magnus Carlsen's reign as rapid champion. Carlsen's draw in the final round opened the door for Pranav to claim the title. He becomes the first Indian since Viswanathan Anand to win the prestigious world rapid crown.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -26,12 +42,20 @@ news_feed (
          "title" : "World Rapid Championship - Live!"
       },
       {
-         "description" : "Twenty-year-old GM Pranav Venkatesh won the 2026 FIDE World Rapid Championship with an undefeated 10/13, earning &#38;euro;70,000 and becoming the second Indian player to claim the title after two-time winner GM Viswanathan Anand. He won all three of ...",
+         "description" : "Twenty-year-old GM Pranav Venkatesh won the 2026 FIDE World Rapid Championship with an undefeated 10/13, earning &#38;euro;70,000 and becoming the second Indian player to claim the title, after two-time winner GM Viswanathan Anand. Pranav won all thre...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/pranav-lei-tingjie-win-2026-fide-world-rapid-chess-championships",
          "pubDate" : "Mon, 28 Dec 2026 09:11:00",
          "title" : "Pranav V, Lei Tingjie Win Maiden World Rapid Titles"
+      },
+      {
+         "description" : "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it work - or not? With the moves displayed on the chessboard, we get a first-hand account of the players' thought processes.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
+         "pubDate" : "Mon, 28 Dec 2026 08:55:00",
+         "title" : "ChessBase in Istanbul - My best move!"
       },
       {
          "description" : "Six players share the lead on 7/9 going into the final day of the World Rapid Championship in Istanbul. Magnus Carlsen, Arjun Erigaisi, Praggnanandhaa Rameshbabu and Fabiano Caruana are joined by French youngster Marc'Andria Maurizzi and 15-year-old Azerbaijani IM Khagan Ahmad (pictured), the 160th seed in the event. Seven players, including overnight leader Alexey Sarana, stand half a point behind with four rounds to go. | Photo: FIDE / Rafal Oleksiewicz",
@@ -48,14 +72,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-2",
          "pubDate" : "Mon, 28 Dec 2026 06:00:00",
          "title" : "Women's World Rapid: A perfect birthday for Kateryna Lagno"
-      },
-      {
-         "description" : "At the World Rapid and Blitz Championships in Istanbul, our ChessBase reporter Arne Kaehler asks the players to take us through a key moment from one of their games. What was the idea behind a particular move, what did they see at the board, and why did it work - or not? With the moves displayed on the chessboard, we get a first-hand account of the players' thought processes.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-my-best-move",
-         "pubDate" : "Sun, 27 Dec 2026 23:55:00",
-         "title" : "ChessBase in Istanbul - My best move!"
       },
       {
          "description" : "Excitement is building ahead of the 54th International Dortmund Chess Days: from 8 to 15 August 2027, the Sparkassen Chess Trophy will once again welcome chess players from Germany and abroad to Dortmund. The two major open tournaments will feature a significantly increased prize fund totalling 25,000 euros, a higher participant capacity - 440 participants - and an exceptional new venue.",
@@ -1136,14 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-10",
          "pubDate" : "Tue, 08 Dec 2026 03:40:30",
          "title" : "Daniel King analyses Gukesh's first victory in Geneva"
-      },
-      {
-         "description" : " Pressure in sport does strange things to a player. Gukesh had managed to get two stressful games in a row against Sindarov; it was he who needed the fight. One can't help feeling it was an accumulation of this stress that finally got some uncharacteristic errors out of Sindarov today and allowed Gukesh to move back within a point after his win. Sindarov 6-5 Gukesh with three to play.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-right-back-in-the-match-after-victory-in-game-11",
-         "pubDate" : "Mon, 7 Dec 2026 22:36:00",
-         "title" : "Gukesh right back in the match after victory in game 11 - 11"
       }
    ]
 }
