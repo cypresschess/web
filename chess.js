@@ -34,6 +34,14 @@ news_feed (
          "title" : "'A new World Champion!' PM Modi congratulates Pranav V after World Rapid triumph"
       },
       {
+         "description" : "We&#39;re excited to announce the 2027 cycle of the Chess.com Community Championships. It all starts on January 11 with the Chess.com Puzzles Championship and includes 12 events in total, one for each month of the year, with a $37,500 prize fund. Eve...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/announcing-chesscom-community-championships-2027",
+         "pubDate" : "Tue, 29 Dec 2026 07:00:00",
+         "title" : "2027 Chess.com Community Championships Start This January"
+      },
+      {
          "description" : "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in the deciding round. Lagno took silver, while Mariya Muzychuk claimed bronze on tiebreaks ahead of five other players. | Photo: ChessBase / Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -94,7 +102,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/torch-wins-computer-chess-championship-over-stockfish",
-         "pubDate" : "Mon, 28 Dec 2026 20:41:50",
+         "pubDate" : "Mon, 28 Dec 2026 20:41:00",
          "title" : "Torch Wins The Computer Chess Championship, Ending Stockfish's Six-Year Reign"
       },
       {
@@ -816,14 +824,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/magistral-szmetan-giardelli-2026",
          "pubDate" : "Wed, 16 Dec 2026 21:43:00",
          "title" : "Magistral Szmetan-Giardelli 2026 - Games and results"
-      },
-      {
-         "description" : "World Champion Javokhir Sindarov said &#34;I love to play online chess&#34; as he began his post-title chess life with a 13.5-8.5 victory over world number-two GM Fabiano Caruana. A mid-match streak of 7/8 was ultimately decisive, with Sindarov reaching t...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-sindarov-caruana-qf-lazavik-praggnanandhaa",
-         "pubDate" : "Wed, 16 Dec 2026 18:36:00",
-         "title" : "Sindarov Shows World Championship Form To Beat Caruana; Lazavik In Semis"
       },
       {
          "description" : "Javokhir Sindarov is the second-youngest world chess champion in history. World champions seem to be getting younger and younger. But is this really the case? And what are the reasons behind it? Anyone aspiring to become world champion should certainly start playing at an early age. And the opportunities to become a strong chess player are better than ever. | Pictured: Mukhiddin Madaminov, Javokhir Sindarov and Bibisara Assaubayeva | Photo: Nils Rohde / ChessBase",
