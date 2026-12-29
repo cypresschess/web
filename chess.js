@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in the deciding round. Lagno took silver, while Mariya Muzychuk claimed bronze on tiebreaks ahead of five other players. | Photo: ChessBase / Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3",
+         "pubDate" : "Tue, 29 Dec 2026 06:15:00",
+         "title" : "Lei Tingjie beats Kateryna Lagno to win Women's World Rapid Championship"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137129250.cms\" />Tamil Nadu Chief Minister Vijay also highlighted the qualities that helped Pranav Venkatesh achieve the milestone. He said the young Grandmaster's talent, hard work and confidence made him an example for youngsters. Vijay has congratulated Pranav after the Indian chess player won the 2026 FIDE World Rapid Chess Championship in Istanbul, Turkey.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/cm-vijays-special-message-for-pranav-venkatesh-after-world-rapid-chess-championship-victory/articleshow/137129250.cms",
+         "pubDate" : "Tue, 29 Dec 2026 06:03:07",
+         "title" : "CM Vijay's special message for Pranav after World Rapid Chess Championship victory"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137128019.cms\" />India's Pranav V pocketed €70,000 (approximately Rs 70 lakh) after winning the Open title at the World Rapid Chess Championship. The 20-year-old defeated R Praggnanandhaa in the final round to finish unbeaten with 10 points from 13 rounds. He became the first Indian after Viswanathan Anand to win the prestigious title, with Magnus Carlsen finishing second.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/how-much-did-pranav-v-earn-in-prize-money-after-winning-2026-world-rapid-chess-championship/articleshow/137128019.cms",
+         "pubDate" : "Tue, 29 Dec 2026 05:36:56",
+         "title" : "How much did Pranav earn in prize money after winning World Rapid C'ship?"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137126925.cms\" />For two years, a coach carried a small regret from a blitz tournament in New York. Pranav Venkatesh's World Rapid title has just ended it. From an unusual introduction to chess to becoming Magnus Carlsen's 'Buddy', India's newest world rapid champion has built a remarkable journey through talent, friendships, hard work and a growing collection of global titles.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -32,6 +56,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-2",
          "pubDate" : "Mon, 28 Dec 2026 21:35:00",
          "title" : "ChessBase in Istanbul (1+2): Cats, temples, chess players"
+      },
+      {
+         "description" : "Torch, Chess.com&#39;s chess engine, has won the 2026 Computer Chess Championship (CCC), defeating Stockfish 257.5-242.5 in the final. Prior to this, Stockfish won every CCC event going back to April 2020. With the victory, Torch, which powers Game Re...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/torch-wins-computer-chess-championship-over-stockfish",
+         "pubDate" : "Mon, 28 Dec 2026 20:41:50",
+         "title" : "Torch Wins The Computer Chess Championship, Ending Stockfish's Six-Year Reign"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137116875.cms\" />Indian Grandmaster Pranav V won the World Rapid Championship with 10 points from 13 rounds, ending Magnus Carlsen's reign as rapid champion. Carlsen's draw in the final round opened the door for Pranav to claim the title. He becomes the first Indian since Viswanathan Anand to win the prestigious world rapid crown.",
@@ -594,14 +626,6 @@ news_feed (
          "title" : "Gashimov Memorial: Niemann and Tabatabaei a point ahead"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136891157.cms\" />Grandmaster Ilamparthi AR and WIM Shubhi Gupta won the 2026 Indian National Junior Chess Championships in Kolkata. Ilamparthi topped the Open section with 9.5 points, while Shubhi claimed the girls' title with nine. Both receive Rs 1 lakh. Ilamparthi overcame early draws to win his final three games, while Shubhi sealed her title with consistent performances throughout the tournament.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/india-crowns-new-national-junior-chess-champions-as-ilamparthi-ar-shubhi-gupta-clinch-2026-titles/articleshow/136891157.cms",
-         "pubDate" : "Sun, 20 Dec 2026 07:26:11",
-         "title" : "India crowns new national jr chess champions as Ilamparthi, Shubhi clinch 2026 titles"
-      },
-      {
          "description" : "GM Aram Hakobyan's two-volume Marshall Repertoire gives Black a complete answer to the Closed Ruy Lopez, built for a time when many White players try to avoid the Marshall Gambit. Volume 1 covers the main lines: the quiet 6.d3 systems, direct replies to the Anti-Marshalls 8.a4, 8.d4 and 8.h3 (one of them a pawn sacrifice), and the Marshall Gambit itself against both 12.d3 and 12.d4, with 3 h 43 min of video, repertoire-trainer drills and an analysis database. Volume 2 deals with the sidelines White uses to surprise Black, such as the Exchange Variation and the delayed exchange on c6, early queen moves, the early d4 and d3 setups, and it steers play back toward the main volume wherever it can",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -696,14 +720,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
          "pubDate" : "Fri, 18 Dec 2026 12:40:00",
          "title" : "Yakubboev, Mohammadi Qualify For Freestyle World Championship"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136850902.cms\" />After Gukesh lost the championship title to Javokhir Sindarov, he shared photos of his downtime, captioned \"Calm through the storm\" and highlighted by FIDE. The pictures included Hungarian player Kata Karacsonyi, a woman international master rated 2,155 in December 2026. Gukesh thanked coaches and training partners, welcoming returning members and new additions.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/calm-through-the-storm-fide-shares-gukeshs-viral-post-offers-glimpse-into-his-free-time/articleshow/136850902.cms",
-         "pubDate" : "Fri, 18 Dec 2026 11:55:52",
-         "title" : "'Calm through storm': FIDE shares Gukesh's viral post, offers glimpse into his life"
       },
       {
          "description" : "It&#39;s the end of 2026, and it&#39;s been quite a year for chess! The new World Champion Javokhir Sindarov brought the crown to the rising chess superpower of Uzbekistan after defeating GM Gukesh Dommaraju in a thrilling match. Chess continues to grow a...",
@@ -816,14 +832,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chess-intelligence-business-overpromising",
          "pubDate" : "Wed, 16 Dec 2026 07:00:00",
          "title" : "Chess, intelligence and the business of overpromising"
-      },
-      {
-         "description" : "Chess is going prime time. The game is once more bursting its bubble and reaching millions of households worldwide. In episode two of MrBeast&#39;s Beast Games: World Champions, now streaming on Prime Video, contestants face off in Trap Door Chess&#38;mda...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-trap-door-chess",
-         "pubDate" : "Wed, 16 Dec 2026 06:00:00",
-         "title" : "Play Trap Door Chess, The New Variant From MrBeast's Prime Video Show 'Beast Games'"
       },
       {
          "description" : "On every playing day in Geneva, after Javokhir Sindarov walked into the playing hall, one person would always walk up with him to the hall and discuss something with him. He was Nikita Vitiugov. On 10 December Sindarov held game thirteen to reach 7&frac12; points and became the 19th undisputed world chess champion. Two days later, on the day of the closing ceremony, Himank Ghosh interviewed Vitiugov, who shared a number of remarkable insights. | Photo: Michal Walusza / FIDE",
@@ -1136,14 +1144,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-11",
          "pubDate" : "Tue, 08 Dec 2026 09:20:00",
          "title" : "World Championship Game 11: Gukesh breaks through with black"
-      },
-      {
-         "description" : "The European Amateur Chess Championship 2027 will take place from 5-14 March, 2027 at the Rikli Balance Hotel Congress Centre, located in the heart of Bled, Slovenia! The event will feature the Rapid and the Standard Championship, and is part of the Bled Chess Festival 2027. European Amateur Rapid Chess Championship 2027 The event will commence with the European Amateur Rapid Chess Championship 2027 scheduled from 5-8 March 2027. The Rapid championship will be played in three rating categories: U1700, []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-amateur-chess-championship-2027-invitation/",
-         "pubDate" : "Tue, 08 Dec 2026 07:42:29",
-         "title" : "European Amateur Chess Championship 2027 - Invitation"
       }
    ]
 }
