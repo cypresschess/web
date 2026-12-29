@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "When breaches of the rules occur during the World Chess Championship match between Javokhir Sindarov and Gukesh Dommaraju, they are perhaps worth a closer look. Gerhard Bertagnolli is one of the best-known chess arbiters. In this first instalment of our new series, he explains what the new world champion did wrong when claiming a draw by threefold repetition. The experienced arbiter also explains, of course, how to make such a claim correctly. | Photo: Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chess-rules-in-practice-part-1",
+         "pubDate" : "Tue, 29 Dec 2026 19:30:00",
+         "title" : "Chess rules in practice: Learning from common mistakes - Part 1"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137148641.cms\" />Indian players produced several notable performances on the opening day of the World Blitz Championship, with Arjun Erigaisi and Rameshbabu Praggnanandhaa registering important results against former world champion Magnus Carlsen in the Open section. The women's event also saw a strong showing from India, with Vaishali and Koneru Humpy finishing among the top seven.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-praggnanandhaa-stuns-magnus-carlsen-arjun-fourth-vaishali-koneru-humpy-in-contention/articleshow/137148641.cms",
+         "pubDate" : "Tue, 29 Dec 2026 18:14:12",
+         "title" : "World Blitz C'ship: Praggnanandhaa stuns Carlsen; Vaishali, Humpy in contention"
+      },
+      {
          "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Volodar Murzin | Photo: Rafal Oleksiewicz / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -32,6 +48,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/a-new-world-champion-pm-modi-congratulates-pranav-v-after-historic-world-rapid-championship-triumph/articleshow/137135822.cms",
          "pubDate" : "Tue, 29 Dec 2026 10:05:26",
          "title" : "'A new World Champion!' PM Modi congratulates Pranav V after World Rapid triumph"
+      },
+      {
+         "description" : "GM Hans Niemann is the sole leader of the 2026 FIDE World Blitz Championship with 10.5 points after 13 rounds&#38;nbsp;on Tuesday. He remarkably scored eight wins in the first nine games to establish his lead. A half-point behind him are GM Ediz Gurel...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1",
+         "pubDate" : "Tue, 29 Dec 2026 09:50:25",
+         "title" : "Niemann Leads Blitz Open, Song Leads Women With 7-Game Streak"
       },
       {
          "description" : "We&#39;re excited to announce the 2027 cycle of the Chess.com Community Championships. It all starts on January 11 with the Chess.com Puzzles Championship and includes 12 events in total, one for each month of the year, with a $37,500 prize fund. Eve...",
@@ -80,6 +104,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
          "pubDate" : "Tue, 29 Dec 2026 03:34:30",
          "title" : "'Of course it's a surprise': Carlsen reacts after Pranav V wins World Rapid title"
+      },
+      {
+         "description" : "Grandmaster Igor Novikov died Dec. 5, 2026, while on vacation in Thailand with his wife, Lena. According to the doctors, he suffered multiple organ failure due to high blood sugar and high blood pressure. Igor was 64. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Novikov during the 2022 U.S. Senior Championship. (Photo courtesy SLCC/Bryan Adams)<br> <br> <br> <br> I first met Igor when we played in the Soviet Union Young Masters Championship in 1984. We became friends and spent a lot of time together talking about chess, sports, and whatnot. We tied for 4th and 5th, which at the time was a great result for me. I had very low self-esteem as a chesspla",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/gm-igor-novikov-1962-2026",
+         "pubDate" : "Tue, 29 Dec 2026 00:00:00",
+         "title" : "GM Igor Novikov (1962 - 2026)"
       },
       {
          "description" : "Wisdom School of Uzbekistan and Kurchatov School of Russia will contest the final of the FIDE ISCF World Schools Team Championship in Istanbul. Wisdom defeated Gymnasium No. 50 of Minsk 3-1 in a blitz tiebreak, while top seeds Kurchatov overcame Harvest Park Middle School of the United States by the same score. The final will be a rematch of their encounter at the Asian continental stage in Almaty, where Wisdom emerged victorious. | Photos: Arlan Olzhabai",
@@ -514,14 +546,6 @@ news_feed (
          "title" : "'Can you send my passport?': Medal hopeful Nihal's WRB participation remains in doubt"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136936773.cms\" />Indian Grandmaster Nihal Sarin defeated Hikaru Nakamura 11.5-9.5 to reach the Speed Chess Championship semifinals, becoming the only Indian to qualify for the London finals. He will face Magnus Carlsen next, expressing confidence in his chances. Sarin's achievement earned praise from coach Srinath Narayanan and Nakamura, who also wished him luck for London.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/magnus-carlsen-is-still-human-nihal-sarin-warns-world-no-1-after-stunning-hikaru-nakamura-at-speed-chess-championship/articleshow/136936773.cms",
-         "pubDate" : "Tue, 22 Dec 2026 02:36:27",
-         "title" : "'Magnus is still human': Nihal warns world No. 1 after stunning Nakamura at SCC"
-      },
-      {
          "description" : "Hans Niemann won the 12th Vugar Gashimov Memorial in Shusha, Azerbaijan, finishing 1&frac12; points ahead of Yagiz Kaan Erdogmus and 3&frac12; points ahead of third-placed Raunak Sadhwani. Niemann went undefeated in the rapid section, taking a two-point lead into Monday's blitz tournament. The 15-year-old Erdogmus managed to beat the eventual winner with both colours in blitz, but fell short of catching up with his US colleague. | Photo: Devansh Singh / ChessBase India",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -802,14 +826,6 @@ news_feed (
          "title" : "Turlov Says SEC Settlement Talks Have Begun, Pushes Back On Calls To Resign"
       },
       {
-         "description" : "New Year is almost here, and with it comes a great opportunity to set your chess goals for 2027. Whether you want to break your rating record, build a study habit, or just stop hanging pieces, joining the Chess.com Improvement Challenge is a great...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/announcing-2027-chesscom-improvement-challenge",
-         "pubDate" : "Thu, 17 Dec 2026 08:00:00",
-         "title" : "Join The 2027 Chess.com Improvement Challenge And Reach Your Chess Goals"
-      },
-      {
          "description" : "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, which Speelman illustrates further with an example from his own 1988 Candidates match against Yasser Seirawan (pictured). | Photo: Fernando Pereira / Dutch National Archives (from the 1980 Hoogovens Tournament)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -978,14 +994,6 @@ news_feed (
          "title" : "Flash Report: Winners Crowned at 2026 US Chess Grade (K-12) National Championships in Orlando"
       },
       {
-         "description" : "Only a handful of the 2,400 players made it through Saturday's grueling triple-round schedule with unblemished 5/5 scores in the 2026 US Chess Grade (K-12) National Championships. On Championship Sunday, there is still everything to play for in all 13 sections! <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Unless otherwise noted, all photos today are by Photography in Motion and all annotations are by our live commentator WGM Sabina Foisor, who will be covering both rounds on Twitch! Grade by Grade<br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Logan Shafer (L) defeated Abhiram P",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/k-12-grades-come-down-wire",
-         "pubDate" : "Sun, 13 Dec 2026 00:00:00",
-         "title" : "K-12 Grades Come Down to the Wire"
-      },
-      {
          "description" : "On 10 December, Javokhir Sindarov held game 13 to reach 7&frac12; points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5&frac12;. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1144,14 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-12",
          "pubDate" : "Tue, 08 Dec 2026 22:32:40",
          "title" : "Daniel King analyses Sindarov's crucial victory in game 12"
-      },
-      {
-         "description" : " After his amazing comeback with a win in Game 11, Gukesh wanted to capitalise on this momentum in Game 12. The Petroff led to a solid position for Black and equality. Gukesh tried for more; between 23.Reg1?!, 25.Kc1? and 26.Kd2? he went from equal to lost in just four moves. Javokhir Sindarov, on his 21st birthday, made no mistake in taking his chance, finishing things with a Queen sacrifice on move 33. Sindarov now leads 7-5 and only needs one draw from the final two games to become World Champion. The final rest day is on Wednesday and game 13 on Thursday.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
-         "pubDate" : "Tue, 8 Dec 2026 17:24:00",
-         "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
       }
    ]
 }
