@@ -2,6 +2,38 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Volodar Murzin | Photo: Rafal Oleksiewicz / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+         "pubDate" : "Tue, 29 Dec 2026 11:50:00",
+         "title" : "World Blitz Championship - Live!"
+      },
+      {
+         "description" : "Our Christmas Puzzle Week continues, with a selection of studies taken from the British CHESS Magazine. You can solve them on the diagrams, with an engine defending - and refuting any incorrect lines you might enter. You can also analyse at length without the engine interfering. There is also an amusing little piece on Henry VIII using chess to avoiding consummating his marriage.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-6",
+         "pubDate" : "Tue, 29 Dec 2026 11:45:00",
+         "title" : "ChessBase Christmas Puzzles 3"
+      },
+      {
+         "description" : "Pranav Venkatesh became the first Indian player since Viswanathan Anand to win the World Rapid Championship. The 20-year-old grandmaster scored three consecutive victories to finish outright first on 10/13 points in Istanbul, beating compatriot Praggnanandhaa Rameshbabu in the final round. Defending champion Magnus Carlsen and Alexey Sarana took silver and bronze respectively, finishing half a point behind the winner. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-3",
+         "pubDate" : "Tue, 29 Dec 2026 11:05:00",
+         "title" : "Pranav Venkatesh crowned world rapid champion at 20"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137135822.cms\" />PM Modi congratulated grandmaster Pranav V, who won the 2026 FIDE World Rapid Championship in Doha with an unbeaten ten-point finish. He defeated compatriot R Praggnanandhaa in the final round. Magnus Carlsen placed second on tiebreak after drawing Nodirbek Abdusattorov, and Alexey Sarana earned bronze. Lei Tingjie won the women's title, with Kateryna Lagno second and Mariya Muzychuk third.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/a-new-world-champion-pm-modi-congratulates-pranav-v-after-historic-world-rapid-championship-triumph/articleshow/137135822.cms",
+         "pubDate" : "Tue, 29 Dec 2026 10:05:26",
+         "title" : "'A new World Champion!' PM Modi congratulates Pranav V after World Rapid triumph"
+      },
+      {
          "description" : "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in the deciding round. Lagno took silver, while Mariya Muzychuk claimed bronze on tiebreaks ahead of five other players. | Photo: ChessBase / Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -80,14 +112,6 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-chess-championship-indias-koneru-humpy-misses-medal-by-a-whisker-as-lei-tingjie-clinches-womens-title/articleshow/137113542.cms",
          "pubDate" : "Mon, 28 Dec 2026 15:35:53",
          "title" : "World Rapid C'ship: Humpy misses medal by a whisker as Lei clinches women's title"
-      },
-      {
-         "description" : "The World Rapid and Blitz Championships are taking place from 26 to 30 December in Istanbul, T&uuml;rkiye. The first three days are devoted to rapid chess, with Magnus Carlsen and Aleksandra Goryachkina defending their titles in the open and women's sections respectively. Four rounds in the open and three in the women's section are scheduled for Monday. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Lev Zverev | Photo: Michal Walusza / FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-         "pubDate" : "Mon, 28 Dec 2026 11:50:00",
-         "title" : "World Rapid Championship - Live!"
       },
       {
          "description" : "Twenty-year-old GM Pranav Venkatesh won the 2026 FIDE World Rapid Championship with an undefeated 10/13, earning &#38;euro;70,000 and becoming the second Indian player to claim the title, after two-time winner GM Viswanathan Anand. Pranav won all thre...",
@@ -536,14 +560,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/gothamchess-10-million-subscribers-youtube",
          "pubDate" : "Mon, 21 Dec 2026 14:50:00",
          "title" : "GothamChess Hits 10 Million Subscribers On YouTube"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136918735.cms\" />Three-time reigning Blitz world champion Bibisara Assaubayeva has criticised social media users for comparing her appearance with Hungarian chess player Kata Karacsonyi after the latter's photo with Gukesh went viral. The 22-year-old highlighted the double standards women face, saying they are judged for their looks, abilities and behaviour. She urged women to support rather than compare each other, stressing that another person's beauty or success does not diminish their own.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/what-disappoints-me-the-most-world-blitz-chess-champion-bibisara-assaubayeva-hits-back-at-kata-karacsonyi-comparisons-following-gukesh-photo/articleshow/136918735.cms",
-         "pubDate" : "Mon, 21 Dec 2026 10:50:31",
-         "title" : "'What disappoints me the most': Assaubayeva hits back at Karacsonyi comparisons"
       },
       {
          "description" : "IM Danny Rensch is bringing back the holiday cheer. Chess.com&#39;s Chief Chess Officer will host Danny&#39;s Christmas Bullet Bash on December 22, starting at approximately 1:30 p.m. ET / 19:30 CET, after Titled Tuesday wraps up. Players can compete for ...",
@@ -1136,14 +1152,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/gukesh-blows-up-in-game-12-and-now-sindarov-is-on-the-verge-of-becoming-world-champion",
          "pubDate" : "Tue, 8 Dec 2026 17:24:00",
          "title" : "Gukesh blows up in game 12 and now Sindarov is on the verge of becoming World Champion - 12"
-      },
-      {
-         "description" : "Gukesh Dommaraju scored his first victory at the World Chess Championship in Geneva, defeating Javokhir Sindarov with the black pieces in a 68-move encounter. The defending champion demonstrated the practical difficulties of defending an objectively drawn rook endgame, making the most of his opponent's eventual mistake. The result brings Gukesh within a point of the challenger, with three games remaining and the Indian set to have white in two of them. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-11",
-         "pubDate" : "Tue, 08 Dec 2026 09:20:00",
-         "title" : "World Championship Game 11: Gukesh breaks through with black"
       }
    ]
 }
