@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137156816.cms\" />Pranav V scripted a remarkable comeback to win his maiden senior world rapid title in Istanbul, climbing from 39th after seven rounds with five wins in the final six. The 20-year-old, whose family sold their car to fund his chess career, admitted he would have welcomed a playoff against Magnus Carlsen, offering him a chance to face the World No. 1 twice.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/would-have-got-to-play-magnus-carlsen-twice-pranav-v-rues-missed-chance-to-face-world-no-1-despite-winning-world-rapid-title/articleshow/137156816.cms",
+         "pubDate" : "Wed, 30 Dec 2026 03:03:17",
+         "title" : "'Would have got to play Carlsen twice': Pranav rues missed chance to face World No. 1"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137155567.cms\" />Magnus Carlsen and Hans Niemann were involved in another dramatic moment at the World Rapid and Blitz Chess Championship in Istanbul. This time, Niemann accused the Norwegian of swearing loudly during their game. The two players faced each other in the 13th round of the blitz competition on Tuesday. Their game ended in a draw after an exciting battle in which both players knocked over pieces during a tense time scramble.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/he-swore-quite-loudly-hans-niemann-accuses-magnus-carlsen-of-breaking-rules-during-world-rapid-and-blitz-chess-championship/articleshow/137155567.cms",
+         "pubDate" : "Wed, 30 Dec 2026 01:49:01",
+         "title" : "'He swore quite loudly': Hans Niemann accuses Magnus Carlsen during blitz game"
+      },
+      {
          "description" : "ChessBase was, of course, on the spot as Lei Tingjie and Pranav Venkatesh claimed their world titles. Hear the newly crowned champions' first reactions here. The action in Istanbul continues with the World Blitz Championship on Tuesday and Wednesday - and Arne Kaehler will once again be catching up with the players! | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -466,14 +482,6 @@ news_feed (
          "title" : "13th Sunway Sitges 2026 - Games and results"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136973249.cms\" />Chennai will host the opening leg of the Total Chess World Championship Tour in March 2027, following a meeting between Viswanathan Anand, CEO Kjell Madland and Tamil Nadu CM Vijay. The Norway Chess-created event will feature fast classical, rapid and blitz formats. FIDE had raised concerns over Magnus Carlsen's forfeits during the Budapest pilot, won by Alireza Firouzja.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/chennai-named-host-for-opening-leg-of-total-chess-world-championship-tour/articleshow/136973249.cms",
-         "pubDate" : "Wed, 23 Dec 2026 07:19:51",
-         "title" : "Chennai named host for opening leg of Total Chess World Championship Tour"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967827.cms\" />Moogi Lokeswararao's journey from an HPCL refinery officer to a chess coach tells a story of determination, sacrifice and passion. Inspired by a neighbour's challenge, he went on to learn the game, work alongside India's top players and build an academy of his own. Despite financial struggles and health setbacks, his dedication helped nurture several promising chess talents, including his daughter Sahithi, who will represent India in the women's section of the upcoming FIDE World Rapid and Blitz Championships.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -552,14 +560,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/tari-wins-2026-szmetan-giardelli-masters-oro-close-to-2600",
          "pubDate" : "Tue, 22 Dec 2026 09:55:00",
          "title" : "Tari Wins Szmetan-Giardelli Masters, Fausti Just 5 Points Shy Of 2600"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136937053.cms\" />Indian Grandmaster Nihal Sarin has sought urgent visa assistance from the Netherlands Embassy in India to travel to T&uuml;rkiye for the World Rapid and Blitz Championships. After losing his passport and visa, Sarin secured a replacement but faces fresh hurdles. The appeal comes amid impressive performances, including victories over Hans Niemann and Hikaru Nakamura at the Speed Chess Championship.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/can-you-please-send-my-passport-back-indias-medal-hopeful-nihal-sarins-world-rapid-and-blitz-participation-remains-in-doubt/articleshow/136937053.cms",
-         "pubDate" : "Tue, 22 Dec 2026 02:50:29",
-         "title" : "'Can you send my passport?': Medal hopeful Nihal's WRB participation remains in doubt"
       },
       {
          "description" : "Hans Niemann won the 12th Vugar Gashimov Memorial in Shusha, Azerbaijan, finishing 1&frac12; points ahead of Yagiz Kaan Erdogmus and 3&frac12; points ahead of third-placed Raunak Sadhwani. Niemann went undefeated in the rapid section, taking a two-point lead into Monday's blitz tournament. The 15-year-old Erdogmus managed to beat the eventual winner with both colours in blitz, but fell short of catching up with his US colleague. | Photo: Devansh Singh / ChessBase India",
