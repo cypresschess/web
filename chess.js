@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Afruza Khamdamova | Photo: Michal Walusza / FIDE",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
+         "pubDate" : "Wed, 30 Dec 2026 11:50:00",
+         "title" : "World Blitz Championship - Live!"
+      },
+      {
+         "description" : "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak, head coach of reigning World Champion Javokhir Sindarov, joins them in a line-up that runs through the end of the month. The new season begins on 9 January, with four live Sunday masterclasses in the opening month.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
+         "pubDate" : "Wed, 30 Dec 2026 11:45:00",
+         "title" : "Kasparov and Topalov headline KCF"
+      },
+      {
+         "description" : "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions on Tuesday. Another youngster, 16-year-old Lu Miaoyi, occupies sole third place. Five more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
+         "pubDate" : "Wed, 30 Dec 2026 11:10:00",
+         "title" : "Women's World Blitz: Song scores 9/10, Sivanandan sole second"
+      },
+      {
          "description" : "Hans Niemann emerged as the sole leader after 13 rounds of play at the World Blitz Championship in Istanbul. The US grandmaster scored 10&frac12; points, half a point more than Ediz Gurel and Jeffery Xiong. Top seeds Magnus Carlsen and Arjun Erigaisi share fourth place on 9&frac12; points. Six more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -56,14 +80,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/firouzja-wins-titled-tuesday-december-29-2026",
          "pubDate" : "Tue, 29 Dec 2026 15:09:49",
          "title" : "Firouzja Final Titled Tuesday Victor Of 2026"
-      },
-      {
-         "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Volodar Murzin | Photo: Rafal Oleksiewicz / FIDE",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
-         "pubDate" : "Tue, 29 Dec 2026 11:50:00",
-         "title" : "World Blitz Championship - Live!"
       },
       {
          "description" : "Our Christmas Puzzle Week continues, with a selection of studies taken from the British CHESS Magazine. You can solve them on the diagrams, with an engine defending - and refuting any incorrect lines you might enter. You can also analyse at length without the engine interfering. There is also an amusing little piece on Henry VIII using chess to avoiding consummating his marriage.",
