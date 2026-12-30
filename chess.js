@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137181044.cms\" />Magnus Carlsen won his record-extending 10th World Blitz Championship title, defeating Turkey's Ediz Gurel in the final and taking his total world titles to 22. India's players missed the semifinals, with Arjun Erigaisi finishing sixth and Praggnanandhaa ninth. In the women's event, China's Zhu Jiner claimed her maiden title, defeating 11-year-old Bodhana Sivanandan. Koneru Humpy finished seventh.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-no-medal-for-india-as-magnus-carlsen-extends-his-own-record-with-10th-title/articleshow/137181044.cms",
+         "pubDate" : "Wed, 30 Dec 2026 19:13:48",
+         "title" : "World Blitz: No medal for India as Carlsen extends his own record with 10th title"
+      },
+      {
+         "description" : " The FIDE World Rapid and Blitz Championships 2026 took place in Istanbul, Turkey, from 26th to 30th December 2026. The Rapid was held from 26th to 28th December: 13 rounds in the Open and 11 in the Women's, with a time control of 15 minutes plus 10 seconds a move. The Blitz was held from 29th to 30th December: 19 rounds in the Open and 15 in the Women's, at 3 minutes plus 2 seconds a move. The top four in each Blitz event went through to a knockout on the final afternoon. In the World Rapid, 20-year-old V Pranav of India won with 10/13, scoring 3.5/4 on the final day. Magnus Carlsen failed to convert a winning position against Nodirbek Abdusattorov, which would have forced a tie-break. Inst",
+         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
+         "iconName" : "The Week<br>in Chess",
+         "link" : "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
+         "pubDate" : "Wed, 30 Dec 2026 19:07:00",
+         "title" : "FIDE World Rapid and Blitz Championships 2026 - Games and results"
+      },
+      {
+         "description" : "England's 11-year-old chess prodigy reached the final on her debut at the Women's World Blitz Championship. England's Bodhana Sivanandan has won a silver medal at the 2026 FIDE Women's World...",
+         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
+         "iconName" : "English Chess<br>Federation",
+         "link" : "https://www.englishchess.org.uk/bodhana-sivanandan-world-blitz-silver/",
+         "pubDate" : "Wed, 30 Dec 2026 18:33:57",
+         "title" : "Bodhana Sivanandan wins silver at Women's World Blitz Championship"
+      },
+      {
          "description" : "The European Chess Union (ECU), together with the Romanian Chess Federation and Universul Chess Club invite all National Chess Federations of ECU to participate in the European Youth Team Chess Championships 2027, organized from 29 June (arrivals) to 07 July (departures). The event will be held in the Conference Halls of Amiral-Comandor-Orfeu Complex, Mamaia resort, city of Constanta, Romania. The European Youth Team Chess Championships (EYTCC) will include four (4) separate competitions, an open competition and a girls' competition in []",
          "iconLink" : "https://cypresschess.github.io/web/ECU.png",
          "iconName" : "European<br>Chess Union",
@@ -15,7 +39,7 @@ news_feed (
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/chess-drama-at-world-blitz-controversial-draw-between-chinese-gms-secures-semi-final-spot/articleshow/137176349.cms",
          "pubDate" : "Wed, 30 Dec 2026 16:06:33",
-         "title" : "Drama at World Blitz! Controversial draw between Chinese GMs secures semi-final spot"
+         "title" : "Drama at World Blitz! Controversial draw between Chinese GMs impacts semi-final fates"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137171343.cms\" />Chief arbiter Syrovy backed Magnus Carlsen, ruling that his conduct during the draw with Hans Niemann broke no rules. Niemann complained after their December 29 round 13 game, alleging Carlsen swore and distracted him. Carlsen missed a continuation in time trouble, but no penalty was reported. Syrovy said he would intervene over discussions during play. Niemann led with 10.5 points; Carlsen ranked fifth.",
@@ -48,6 +72,14 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-4",
          "pubDate" : "Wed, 30 Dec 2026 11:10:00",
          "title" : "Women's World Blitz: Song scores 9/10, Sivanandan sole second"
+      },
+      {
+         "description" : "GM Magnus Carlsen won the 2026 FIDE World Blitz Championship on Wednesday to earn &#38;euro;70,000 and his 22nd world title. If counting his shared title in 2024, it&#39;s the fifth year in a row that he&#39;s won the event. Carlsen defeated Turkish GM Ediz G...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships",
+         "pubDate" : "Wed, 30 Dec 2026 10:09:48",
+         "title" : "Carlsen Wins 10th World Blitz, 22nd World Title; Zhu Wins Women's Final Vs. 11-Year-Old"
       },
       {
          "description" : "Hans Niemann emerged as the sole leader after 13 rounds of play at the World Blitz Championship in Istanbul. The US grandmaster scored 10&frac12; points, half a point more than Ediz Gurel and Jeffery Xiong. Top seeds Magnus Carlsen and Arjun Erigaisi share fourth place on 9&frac12; points. Six more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz",
@@ -458,14 +490,6 @@ news_feed (
          "title" : "Awonder Liang Wins 2026 Trap Door Chess Championship"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137004716.cms\" />Twelve-year-old Haryana chess prodigy Vyom Malhotra impressed after holding World No. 2 Hikaru Nakamura to a draw, immediately calling his mother to share the achievement. Vyom also secured his second IM norm at the Czech Open 2026, crossing 2400 Elo despite laptop troubles. With strong performances and continued support from his coaches, he is moving closer to his Grandmaster dream.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/watch-12-year-old-chess-prodigy-vyom-malhotra-holds-world-no-2-hikaru-nakamura-to-a-draw-calls-mother-immediately/articleshow/137004716.cms",
-         "pubDate" : "Thu, 24 Dec 2026 06:33:12",
-         "title" : "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately"
-      },
-      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137003772.cms\" />As the world's top female chess players gather in Istanbul for the World Rapid and Blitz Championships, India's strongest women prepare to challenge reigning champions and international favourites. Led by experienced Grandmasters Harika Dronavalli, Koneru Humpy and Vaishali Rameshbabu, India also looks to rising stars like Savitha Shri for a breakthrough. With established champions, ambitious underdogs and young prodigies competing, the battle for global glory promises thrilling drama.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -512,14 +536,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/total-chess-tour-2027-chennai",
          "pubDate" : "Wed, 23 Dec 2026 14:35:00",
          "title" : "Chennai to host inaugural round of Total Chess Tour in March 2027"
-      },
-      {
-         "description" : " The FIDE World Rapid and Blitz Championships 2026 take place in Istanbul, Turkey, 26th to 30th December 2026. The Rapid is 26th to 28th December: 13 rounds in the Open and 11 in the Women's, with a time control of 15 minutes plus 10 seconds a move. The Blitz is 29th to 30th December: 19 rounds in the Open and 15 in the Women's, at 3 minutes plus 2 seconds a move. The top four in each Blitz go through to a knockout on the final afternoon. Play starts at 11:00 UK time each day. Top seeds in the Rapid: Magnus Carlsen, Arjun Erigaisi, Ian Nepomniachtchi, R Praggnanandhaa, Levon Aronian and Nihal Sarin. Top seeds in the Blitz: Carlsen, Erigaisi, Nodirbek Abdusattorov, Daniil Dubov, Aronian and M",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/chessnews/events/fide-world-rapid-and-blitz-championships-2026",
-         "pubDate" : "Wed, 23 Dec 2026 13:39:00",
-         "title" : "FIDE World Rapid and Blitz Championships 2026 - Games and results"
       },
       {
          "description" : " The 13th Sunway Sitges Chess Festival took place in Sitges, Spain, 12th to 22nd December 2026. Brandon Jacobson won with 9/10, a point clear of the field. The top seed won eight games and drew two, beating Jules Moussard, David Gavrilescu and Dimitris Alexakis in the last three rounds. Volodymyr Vetoshko was second on 8. Timothe Razafindratsima, Moussard and Ramazan Tulegen, seeded 46th, scored 7.5. In the traditional tie-breaks to decide the minor placings Moussard beat Razafindratsima 1.5-0.5. Isaak Huh beat Alexakis 2-1 before losing 2-0 to Gavrilescu. Ayush Umesh Ayya won Group B on tie-break from Pablo Bonilla Sequeira after both scored 8/10. ",
@@ -858,14 +874,6 @@ news_feed (
          "title" : "Speed Chess Championship live: Keymer vs Abdusattorov"
       },
       {
-         "description" : "The Round of 16 stage of the Speed Chess Championship XI concluded with the last two matches on Thursday. GM Magnus Carlsen defeated GM Sina Movahed 14-7 in the first match of the day, while GM Nodirbek Abdusattorov dominated GM Vincent Keymer 16....",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
-         "pubDate" : "Thu, 17 Dec 2026 18:09:00",
-         "title" : "Carlsen, Abdusattorov Double Scores Of Movahed, Keymer To Advance"
-      },
-      {
          "description" : "Magnus Carlsen is the defending champion and clear favourite to win the Chess.com Speed Chess Championship, but today he faces a dangerous opponent in the round of 16: the young Iranian grandmaster Sina Movahed, who has surprised more than once in Blitz. But does he stand a chance against Carlsen? | Follow the match live with commentary from 15:00 CET (14:00 UTC, 9:00 am ET, 7:30 pm IST).",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1152,22 +1160,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/igor-novikov-1962-2026",
          "pubDate" : "Thu, 10 Dec 2026 01:00:00",
          "title" : "Igor Novikov (1962-2026)"
-      },
-      {
-         "description" : "Could binary code teach chess without words or humanlike vision? Golden Board explores this through examples, exercises, and AI experiments. It also preserves 64 human games, offering another intelligence a chance to discover not just the rules, but something remarkable in how we play.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chess-for-an-unknown-mind-2",
-         "pubDate" : "Wed, 09 Dec 2026 18:30:00",
-         "title" : "Chess for an Unknown Mind (2)"
-      },
-      {
-         "description" : "The Kasparov Chess Foundation (KCF) Academy opens its fourth season on 9 January 2027. The 24-week online program combines a structured curriculum at four rating levels, weekly workshops, and Sunday masterclasses with Garry Kasparov, Veselin Topalov, and other leading grandmasters.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/train-systematically-learn-from-the-chess-elite",
-         "pubDate" : "Wed, 09 Dec 2026 16:45:00",
-         "title" : "Train systematically, learn from the chess elite"
       }
    ]
 }
