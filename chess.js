@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The European Chess Union (ECU), together with the Romanian Chess Federation and Universul Chess Club invite all National Chess Federations of ECU to participate in the European Youth Team Chess Championships 2027, organized from 29 June (arrivals) to 07 July (departures). The event will be held in the Conference Halls of Amiral-Comandor-Orfeu Complex, Mamaia resort, city of Constanta, Romania. The European Youth Team Chess Championships (EYTCC) will include four (4) separate competitions, an open competition and a girls' competition in []",
+         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
+         "iconName" : "European<br>Chess Union",
+         "link" : "https://www.europechess.org/european-youth-team-chess-championship-2027-invitation/",
+         "pubDate" : "Wed, 30 Dec 2026 16:11:53",
+         "title" : "European Youth Team Chess Championship 2027 - Invitation"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137176349.cms\" />Zhu Jiner and Tan Zhongyi drew in the final preliminary round of the Women's World Blitz Championship. Zhu had held a winning position but accepted Tan's offer, finishing first with twelve points. Tan qualified for the knockout stage with eleven, edging Stavroula Tsolakidou on Buchholz after Tsolakidou also scored eleven. The draw raised sportsmanship questions, prompting Grandmaster Renier Castellanos to call for banning draw offers.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/chess-drama-at-world-blitz-controversial-draw-between-chinese-gms-secures-semi-final-spot/articleshow/137176349.cms",
+         "pubDate" : "Wed, 30 Dec 2026 16:06:33",
+         "title" : "Drama at World Blitz! Controversial draw between Chinese GMs secures semi-final spot"
+      },
+      {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137171343.cms\" />Chief arbiter Syrovy backed Magnus Carlsen, ruling that his conduct during the draw with Hans Niemann broke no rules. Niemann complained after their December 29 round 13 game, alleging Carlsen swore and distracted him. Carlsen missed a continuation in time trouble, but no penalty was reported. Syrovy said he would intervene over discussions during play. Niemann led with 10.5 points; Carlsen ranked fifth.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/hes-not-rude-just-expressing-himself-chief-arbiter-backs-magnus-carlsen-in-swearing-row-with-hans-niemann/articleshow/137171343.cms",
+         "pubDate" : "Wed, 30 Dec 2026 12:52:56",
+         "title" : "'He's not rude, just expressing himself': Chief arbiter backs Carlsen in swearing row"
+      },
+      {
          "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Afruza Khamdamova | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -48,6 +72,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/he-swore-quite-loudly-hans-niemann-accuses-magnus-carlsen-of-breaking-rules-during-world-rapid-and-blitz-chess-championship/articleshow/137155567.cms",
          "pubDate" : "Wed, 30 Dec 2026 01:49:01",
          "title" : "'He swore quite loudly': Hans Niemann accuses Magnus Carlsen during blitz game"
+      },
+      {
+         "description" : "The FIDE ISCF World Schools Team Championship 2026 concluded on Dec. 29 in Istanbul, T&uuml;rkiye. All games from the Grand Final are available here. The 16 qualifying schools all competed in regional stages held earlier in the year. Harvest Park Middle School of Pleasanton, California finished second at August's American Stage, qualifying for Istanbul as a result. The team was led by FM Patrick Liu and also featured Jake Zhuoyuan Wu, Ethan Sun, Ruyi Hu, and Yinuo Hu. Liu and Sun each earned individual medals in August, but qualifying for the Grand Final still came as a surprise for most of the team members. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<",
+         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
+         "iconName" : "US Chess",
+         "link" : "https://new.uschess.org/news/harvest-park-middle-school-makes-world-schools-team-championships-final-four",
+         "pubDate" : "Wed, 30 Dec 2026 00:00:00",
+         "title" : "Harvest Park Middle School Makes World Schools Team Championships Final Four"
       },
       {
          "description" : "ChessBase was, of course, on the spot as Lei Tingjie and Pranav Venkatesh claimed their world titles. Hear the newly crowned champions' first reactions here. The action in Istanbul continues with the World Blitz Championship on Tuesday and Wednesday - and Arne Kaehler will once again be catching up with the players! | Photo: Nils Rohde",
@@ -482,14 +514,6 @@ news_feed (
          "title" : "Chennai to host inaugural round of Total Chess Tour in March 2027"
       },
       {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136986229.cms\" />Nihal also thanked the officials who helped speed up the process, including officers from the Indian Foreign Service (IFS), the Dutch embassy in India and the ministry of axternal affairs (MEA).",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/have-been-a-race-indian-grandmaster-nihal-sarin-shares-update-after-passport-cards-stolen-in-london/articleshow/136986229.cms",
-         "pubDate" : "Wed, 23 Dec 2026 14:02:55",
-         "title" : "'Have been a race': Indian Grandmaster Nihal Sarin shares update after passport theft"
-      },
-      {
          "description" : " The FIDE World Rapid and Blitz Championships 2026 take place in Istanbul, Turkey, 26th to 30th December 2026. The Rapid is 26th to 28th December: 13 rounds in the Open and 11 in the Women's, with a time control of 15 minutes plus 10 seconds a move. The Blitz is 29th to 30th December: 19 rounds in the Open and 15 in the Women's, at 3 minutes plus 2 seconds a move. The top four in each Blitz go through to a knockout on the final afternoon. Play starts at 11:00 UK time each day. Top seeds in the Rapid: Magnus Carlsen, Arjun Erigaisi, Ian Nepomniachtchi, R Praggnanandhaa, Levon Aronian and Nihal Sarin. Top seeds in the Blitz: Carlsen, Erigaisi, Nodirbek Abdusattorov, Daniil Dubov, Aronian and M",
          "iconLink" : "https://cypresschess.github.io/web/twic3.png",
          "iconName" : "The Week<br>in Chess",
@@ -504,14 +528,6 @@ news_feed (
          "link" : "https://theweekinchess.com/chessnews/events/13th-sunway-sitges-2026",
          "pubDate" : "Wed, 23 Dec 2026 12:54:00",
          "title" : "13th Sunway Sitges 2026 - Games and results"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/136967827.cms\" />Moogi Lokeswararao's journey from an HPCL refinery officer to a chess coach tells a story of determination, sacrifice and passion. Inspired by a neighbour's challenge, he went on to learn the game, work alongside India's top players and build an academy of his own. Despite financial struggles and health setbacks, his dedication helped nurture several promising chess talents, including his daughter Sahithi, who will represent India in the women's section of the upcoming FIDE World Rapid and Blitz Championships.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/no-godfather-no-grandmaster-title-how-an-andhra-father-went-from-chess-novice-to-coaching-some-of-indias-sharpest-minds/articleshow/136967827.cms",
-         "pubDate" : "Wed, 23 Dec 2026 04:45:29",
-         "title" : "No godfather, no GM tag: How Andhra father became coach of India's sharpest minds"
       },
       {
          "description" : "Nihal Sarin (pictured) and Javokhir Sindarov defeated Hikaru Nakamura and Alireza Firouzja respectively to grab the last two spots in the semifinals of the Speed Chess Championship. Nihal won both blitz sections against five-time champion Nakamura, while Sindarov, making his debut in the competition, remarkably outscored Firouzja in all three sections. In February, Nihal will face Magnus Carlsen and Sindarov will take on Denis Lazavik in London. | Photo: Nils Rohde / ChessBase",
@@ -1018,14 +1034,6 @@ news_feed (
          "title" : "Review: Robert Ris - Hyper-Accelerated Dragon Vol. 1 & 2"
       },
       {
-         "description" : "Orlando, FL: The 501(c)3 US Chess Federation's 2026 US Chess Grade (K-12) National Championships took place from December 11 through 13 at Rosen Shingle Creek in Orlando, Florida. This annual tournament takes place every December, and it is the only national tournament with no \"Under\" sections, instead putting every player from each grade in one section to compete for the title of Grade Champion. 38 individual champions and co-champions were crowned across the 13 sections in addition to 16 team champions and co-champions. New York produced 11 individual champions and co-champions, followed by Texas with four, Florida and Pennsylvania with three each, and two each for California, New Jersey, ",
-         "iconLink" : "https://cypresschess.github.io/web/uschess.png",
-         "iconName" : "US Chess",
-         "link" : "https://new.uschess.org/news/flash-report-winners-crowned-2026-us-chess-grade-k-12-national-championships-orlando",
-         "pubDate" : "Sun, 13 Dec 2026 00:00:00",
-         "title" : "Flash Report: Winners Crowned at 2026 US Chess Grade (K-12) National Championships in Orlando"
-      },
-      {
          "description" : "On 10 December, Javokhir Sindarov held game 13 to reach 7&frac12; points out of 14 and became the 19th undisputed world chess champion. Gukesh Dommaraju, who won the title in Singapore in 2024, finished on 5&frac12;. The next afternoon Gukesh came back to the Fondation Martin Bodmer in Geneva and sat down with our Creative Head Abhyudaya Ram (pictured, right) for 17 minutes. He had slept only a few hours. He spoke about the night after the match, about Sindarov and his family, about the two difficult years since Singapore, about Virat Kohli and Paddy Upton, and for the first time he named the people who worked with him for this match. | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1160,14 +1168,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/train-systematically-learn-from-the-chess-elite",
          "pubDate" : "Wed, 09 Dec 2026 16:45:00",
          "title" : "Train systematically, learn from the chess elite"
-      },
-      {
-         "description" : "The European Rapid, Blitz and Fischer Random (Chess960) Chess Championships 2026 took place from 4-9 December in Portimao, Portugal, marking the 100th anniversary of the Portuguese Chess Federation! The event commenced with the European Rapid Chess Championship 2026 which was played on 5-6 December with the participation of nearly 700 players coming from 43 European federations. After 11 played rounds, GM Denis Lazavik (FIDE, 2626) emerged as the sole winner of the Rapid Championship with the score of 9.5/11 points. []",
-         "iconLink" : "https://cypresschess.github.io/web/ECU.png",
-         "iconName" : "European<br>Chess Union",
-         "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess-champions-2026-crowned/",
-         "pubDate" : "Wed, 09 Dec 2026 14:36:08",
-         "title" : "European Rapid, Blitz and Fischer Random Chess Champions 2026 crowned"
       }
    ]
 }
