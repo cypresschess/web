@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "ChessBase was, of course, on the spot as Lei Tingjie and Pranav Venkatesh claimed their world titles. Hear the newly crowned champions' first reactions here. The action in Istanbul continues with the World Blitz Championship on Tuesday and Wednesday - and Arne Kaehler will once again be catching up with the players! | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-3",
+         "pubDate" : "Tue, 29 Dec 2026 23:00:00",
+         "title" : "ChessBase in Istanbul (3) - The first champions emerge"
+      },
+      {
          "description" : "When breaches of the rules occur during the World Chess Championship match between Javokhir Sindarov and Gukesh Dommaraju, they are perhaps worth a closer look. Gerhard Bertagnolli is one of the best-known chess arbiters. In this first instalment of our new series, he explains what the new world champion did wrong when claiming a draw by threefold repetition. The experienced arbiter also explains, of course, how to make such a claim correctly. | Photo: Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -16,6 +24,14 @@ news_feed (
          "link" : "https://timesofindia.indiatimes.com/sports/chess/world-blitz-chess-championship-praggnanandhaa-stuns-magnus-carlsen-arjun-fourth-vaishali-koneru-humpy-in-contention/articleshow/137148641.cms",
          "pubDate" : "Tue, 29 Dec 2026 18:14:12",
          "title" : "World Blitz C'ship: Praggnanandhaa stuns Carlsen; Vaishali, Humpy in contention"
+      },
+      {
+         "description" : "Most of the world&#39;s top players spent December 29 at the FIDE World Blitz Championships, but the final Titled Tuesday of the year was also on the menu. GM Alireza Firouzja scored 10/11 to win outright and wrap up the biggest calendar year of Title...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/firouzja-wins-titled-tuesday-december-29-2026",
+         "pubDate" : "Tue, 29 Dec 2026 15:09:49",
+         "title" : "Firouzja Final Titled Tuesday Victor Of 2026"
       },
       {
          "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Volodar Murzin | Photo: Rafal Oleksiewicz / FIDE",
@@ -50,12 +66,20 @@ news_feed (
          "title" : "'A new World Champion!' PM Modi congratulates Pranav V after World Rapid triumph"
       },
       {
+         "description" : "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in the deciding round. Lagno took silver, while Mariya Muzychuk claimed bronze on tiebreaks ahead of five other players. | Photo: ChessBase / Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3",
+         "pubDate" : "Tue, 29 Dec 2026 10:05:00",
+         "title" : "Lei Tingjie beats Kateryna Lagno to win Women's World Rapid Championship"
+      },
+      {
          "description" : "GM Hans Niemann is the sole leader of the 2026 FIDE World Blitz Championship with 10.5 points after 13 rounds&#38;nbsp;on Tuesday. He remarkably scored eight wins in the first nine games to establish his lead. A half-point behind him are GM Ediz Gurel...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/2026-fide-world-blitz-chess-championship-day-1",
-         "pubDate" : "Tue, 29 Dec 2026 09:50:25",
-         "title" : "Niemann Leads Blitz Open, Song Leads Women With 7-Game Streak"
+         "pubDate" : "Tue, 29 Dec 2026 09:50:00",
+         "title" : "Niemann Leads World Blitz, Song Leads Women With 7-Game Streak"
       },
       {
          "description" : "We&#39;re excited to announce the 2027 cycle of the Chess.com Community Championships. It all starts on January 11 with the Chess.com Puzzles Championship and includes 12 events in total, one for each month of the year, with a $37,500 prize fund. Eve...",
@@ -64,14 +88,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/announcing-chesscom-community-championships-2027",
          "pubDate" : "Tue, 29 Dec 2026 07:00:00",
          "title" : "2027 Chess.com Community Championships Start This January"
-      },
-      {
-         "description" : "Lei Tingjie won all three of her games on Monday to claim outright victory at the Women's World Rapid Championship in Istanbul. The Chinese grandmaster entered the final day a full point behind Kateryna Lagno, whom she defeated in an 86-move encounter in the deciding round. Lagno took silver, while Mariya Muzychuk claimed bronze on tiebreaks ahead of five other players. | Photo: ChessBase / Nils Rohde",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-3",
-         "pubDate" : "Tue, 29 Dec 2026 06:15:00",
-         "title" : "Lei Tingjie beats Kateryna Lagno to win Women's World Rapid Championship"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137129250.cms\" />Tamil Nadu Chief Minister Vijay also highlighted the qualities that helped Pranav Venkatesh achieve the milestone. He said the young Grandmaster's talent, hard work and confidence made him an example for youngsters. Vijay has congratulated Pranav after the Indian chess player won the 2026 FIDE World Rapid Chess Championship in Istanbul, Turkey.",
@@ -818,14 +834,6 @@ news_feed (
          "title" : "Speed Chess Championship live: Movahed challenges Carlsen"
       },
       {
-         "description" : "FIDE President Timur Turlov said that Freedom Holding has begun settlement discussions with the U.S. Securities and Exchange Commission (SEC) and hopes to resolve its civil fraud case in early 2027. He pushed back against calls to resign as FIDE p...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/turlov-sec-settlement-talks-fide-resignation",
-         "pubDate" : "Thu, 17 Dec 2026 12:03:00",
-         "title" : "Turlov Says SEC Settlement Talks Have Begun, Pushes Back On Calls To Resign"
-      },
-      {
          "description" : "In his latest column, Jon Speelman reflects on the exchange of ideas between chess teachers and their pupils before examining a tactical game from the London Chess Classic Open. The encounter provides an introduction to the theme of clearance sacrifices, which Speelman illustrates further with an example from his own 1988 Candidates match against Yasser Seirawan (pictured). | Photo: Fernando Pereira / Dutch National Archives (from the 1980 Hoogovens Tournament)",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1144,14 +1152,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-12",
          "pubDate" : "Wed, 09 Dec 2026 06:25:00",
          "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
-      },
-      {
-         "description" : "The twelfth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with another Petroff. Daniel King shows the key moments of Game 12 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-12",
-         "pubDate" : "Tue, 08 Dec 2026 22:32:40",
-         "title" : "Daniel King analyses Sindarov's crucial victory in game 12"
       }
    ]
 }
