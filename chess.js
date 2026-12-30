@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Hans Niemann emerged as the sole leader after 13 rounds of play at the World Blitz Championship in Istanbul. The US grandmaster scored 10&frac12; points, half a point more than Ediz Gurel and Jeffery Xiong. Top seeds Magnus Carlsen and Arjun Erigaisi share fourth place on 9&frac12; points. Six more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-4",
+         "pubDate" : "Wed, 30 Dec 2026 06:25:00",
+         "title" : "World Blitz Open: Niemann leads ahead of Gurel and Xiong"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137156816.cms\" />Pranav V scripted a remarkable comeback to win his maiden senior world rapid title in Istanbul, climbing from 39th after seven rounds with five wins in the final six. The 20-year-old, whose family sold their car to fund his chess career, admitted he would have welcomed a playoff against Magnus Carlsen, offering him a chance to face the World No. 1 twice.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -1144,14 +1152,6 @@ news_feed (
          "link" : "https://www.europechess.org/european-rapid-blitz-and-fischer-random-chess-champions-2026-crowned/",
          "pubDate" : "Wed, 09 Dec 2026 14:36:08",
          "title" : "European Rapid, Blitz and Fischer Random Chess Champions 2026 crowned"
-      },
-      {
-         "description" : "On his 21st birthday, Javokhir Sindarov regained his two-point lead at the World Chess Championship in Geneva, defeating Gukesh Dommaraju with the black pieces in a 33-move encounter. The defending champion saw his position collapse after embarking on a dubious plan, allowing Sindarov to finish the game with a memorable queen sacrifice. The Uzbek grandmaster now needs just half a point from the remaining two games to claim the world title. | Photo: Nils Rohde / ChessBase",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-12",
-         "pubDate" : "Wed, 09 Dec 2026 06:25:00",
-         "title" : "World Championship Game 12: A birthday to remember as Sindarov inches closer to the crown"
       }
    ]
 }
