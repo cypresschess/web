@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out - and see how a world champion solves one of the examples we have chosen.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
+         "pubDate" : "Thu, 31 Dec 2026 12:00:00",
+         "title" : "ChessBase Christmas Puzzles 4"
+      },
+      {
          "description" : "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2&frac12;-&frac12; in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals, while Carlsen needed an Armageddon decider to get the better of Yu Yangyi. Niemann and Yu took home bronze medals. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1152,22 +1160,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-championship-2026-live",
          "pubDate" : "Thu, 10 Dec 2026 14:45:00",
          "title" : "World Championship: Draw agreed, Sindarov clinches world title!"
-      },
-      {
-         "description" : "On day two we take you behind the scenes. We start outside the players' hall, then go into the exclusive VIP area to see the trophy and the Svidler & Leko commentary studio. In the fan zone we talk with Alina Baiguzhina and Goofygenchess (Suthershun Asokan), and we catch Sindarov's win on his birthday live on camera. Yesterday was a rest day. Is today, the last day of the tournament?",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chessbase-in-genf-2-das-beste-geburtstagsgeschenk",
-         "pubDate" : "Thu, 10 Dec 2026 12:01:52",
-         "title" : "ChessBase in Geneva - The greatest birthday present! (2)"
-      },
-      {
-         "description" : "The 2027 World Senior Team Chess Championship will take place in Magdeburg, Germany, from 31 March to 11 April. Alongside national teams, clubs, cities and regions are welcome to enter, with no limit on the number of teams per federation. The nine-round competition will feature open and women's sections in the 50+ and 65+ age categories, with a total prize fund of €15,000. The registration deadline is 31 January, and players of all rating levels are eligible.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
-         "pubDate" : "Thu, 10 Dec 2026 09:00:00",
-         "title" : "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg"
       }
    ]
 }
