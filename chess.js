@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3-1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured bronze after overcoming Harvest Park Middle School of the United States. The Grand Final brought together 16 schools that had qualified through four continental stages and was held alongside the FIDE World Rapid and Blitz Championships. | Photos: Arlan Olzhabai",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-schools-team-championship-2026-winners",
+         "pubDate" : "Wed, 30 Dec 2026 21:40:00",
+         "title" : "Kurchatov School wins the World Schools Team Championship in Istanbul"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137181044.cms\" />Magnus Carlsen won his record-extending 10th World Blitz Championship title, defeating Turkey's Ediz Gurel in the final and taking his total world titles to 22. India's players missed the semifinals, with Arjun Erigaisi finishing sixth and Praggnanandhaa ninth. In the women's event, China's Zhu Jiner claimed her maiden title, defeating 11-year-old Bodhana Sivanandan. Koneru Humpy finished seventh.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
@@ -50,20 +58,20 @@ news_feed (
          "title" : "'He's not rude, just expressing himself': Chief arbiter backs Carlsen in swearing row"
       },
       {
+         "description" : "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak, head coach of reigning World Champion Javokhir Sindarov, joins them in a line-up that runs through the end of the month. The new season begins on 9 January, with four live Sunday masterclasses in the opening month.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
+         "pubDate" : "Wed, 30 Dec 2026 11:55:00",
+         "title" : "Kasparov and Topalov headline KCF"
+      },
+      {
          "description" : "The World Blitz Championships are taking place on 29-30 December in Istanbul, T&uuml;rkiye. The open section features a 19-round Swiss followed by a four-player knockout, while the women's section features a 15-round Swiss followed by a four-player knockout. Tuesday sees the participants in the open playing 13 rounds, while the participants in the women's category are set to play 10 rounds. | Follow the action live, starting at 12.00 CET (6.00 ET, 16.30 IST) | Pictured: Afruza Khamdamova | Photo: Michal Walusza / FIDE",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-live",
          "pubDate" : "Wed, 30 Dec 2026 11:50:00",
          "title" : "World Blitz Championship - Live!"
-      },
-      {
-         "description" : "Two of the most dynamic players in chess history are on the January programme at KCF Academy. Garry Kasparov opens the series on 10 January, Veselin Topalov follows a week later, and International Master Roman Vidonyak, head coach of reigning World Champion Javokhir Sindarov, joins them in a line-up that runs through the end of the month. The new season begins on 9 January, with four live Sunday masterclasses in the opening month.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/kasparov-and-topalov-headline-kcf",
-         "pubDate" : "Wed, 30 Dec 2026 11:45:00",
-         "title" : "Kasparov and Topalov headline KCF"
       },
       {
          "description" : "China's Song Yuxin scored 9/10 to take the sole lead after the first day of the Women's World Blitz Championship in Istanbul. Half a point behind stands 11-year-old Bodhana Sivanandan, who defeated three world champions on Tuesday. Another youngster, 16-year-old Lu Miaoyi, occupies sole third place. Five more rounds of Swiss will be played on Wednesday before the top four advance to the knockout stage. | Photo: FIDE / Rafal Oleksiewicz",
@@ -78,7 +86,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships",
-         "pubDate" : "Wed, 30 Dec 2026 10:09:48",
+         "pubDate" : "Wed, 30 Dec 2026 10:09:00",
          "title" : "Carlsen Wins 10th World Blitz, 22nd World Title; Zhu Wins Women's Final Vs. 11-Year-Old"
       },
       {
