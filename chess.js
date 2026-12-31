@@ -18,20 +18,20 @@ news_feed (
          "title" : "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final"
       },
       {
+         "description" : "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2&frac12;-&frac12; in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals, while Carlsen needed an Armageddon decider to get the better of Yu Yangyi. Niemann and Yu took home bronze medals. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+         "pubDate" : "Thu, 31 Dec 2026 12:10:00",
+         "title" : "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row"
+      },
+      {
          "description" : "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out - and see how a world champion solves one of the examples we have chosen.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
          "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-5",
          "pubDate" : "Thu, 31 Dec 2026 12:00:00",
          "title" : "ChessBase Christmas Puzzles 4"
-      },
-      {
-         "description" : "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2&frac12;-&frac12; in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals, while Carlsen needed an Armageddon decider to get the better of Yu Yangyi. Niemann and Yu took home bronze medals. | Photo: FIDE / Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
-         "pubDate" : "Thu, 31 Dec 2026 06:30:00",
-         "title" : "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137186258.cms\" />At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal deadline missed, Zhu Jiner claimed the title, leaving Bodhana's remarkable run overshadowed by injustice.",
