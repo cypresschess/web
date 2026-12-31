@@ -2,12 +2,20 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2&frac12;-&frac12; in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals, while Carlsen needed an Armageddon decider to get the better of Yu Yangyi. Niemann and Yu took home bronze medals. | Photo: FIDE / Michal Walusza",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-open-5",
+         "pubDate" : "Thu, 31 Dec 2026 06:30:00",
+         "title" : "Magnus Carlsen wins tenth World Blitz Championship title, his fifth in a row"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137186258.cms\" />At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal deadline missed, Zhu Jiner claimed the title, leaving Bodhana's remarkable run overshadowed by injustice.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
          "link" : "https://timesofindia.indiatimes.com/sports/chess/robbed-how-11-year-old-chess-prodigy-bodhana-sivanandans-world-blitz-championship-dream-derailed-after-arbiters-error/articleshow/137186258.cms",
          "pubDate" : "Thu, 31 Dec 2026 02:44:58",
-         "title" : "Robbed? How Sivanandan's World Blitz C'ship dream derailed after arbiter's error"
+         "title" : "Robbed? How Bodhana's World Blitz C'ship dream derailed after arbiter's error"
       },
       {
          "description" : "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3-1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured bronze after overcoming Harvest Park Middle School of the United States. The Grand Final brought together 16 schools that had qualified through four continental stages and was held alongside the FIDE World Rapid and Blitz Championships. | Photos: Arlan Olzhabai",
