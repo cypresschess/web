@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England's Bodhana Sivanandan took silver at the FIDE Women's World Blitz Championship 2026 in Istanbul. This girl is just 11 years old! She dominated a 150-player field of the world's best players. | Press release by the English Chess Federation - Photo: Rafal Oleksiewicz/FIDE.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/british-schoolgirl-11-wins-silver-at-world-blitz-championship",
+         "pubDate" : "Thu, 31 Dec 2026 17:00:00",
+         "title" : "British schoolgirl, 11, wins Silver at World Blitz Championship"
+      },
+      {
+         "description" : "At the age of 11, Bodhana Sivanandan participate in Women's World Blitz Championship for the first time in her career and immediately found herself among the frontrunners! In the first phase of the tournament, the English youngster finished second behind Zhu Jiner, thus qualifying for the knockout stage. In the semifinals, she defeated Lu Miaoyi by a score of 2&frac12;-&frac12;. Sivanandan's run only came to an end in the final against Zhu Jiner, who won the match 3-1 to become the 2026 women's world blitz champion! | Photo: FIDE / Rafal Oleksiewicz",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-women-5",
+         "pubDate" : "Thu, 31 Dec 2026 16:00:00",
+         "title" : "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final"
+      },
+      {
          "description" : "Alois Wotawa was a chess composer with a passion for artistic and intellectual beauty, revelling in unexpected tactical ideas and ingenious combinations. In our little selection you can try to figure some out - and see how a world champion solves one of the examples we have chosen.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1144,22 +1160,6 @@ news_feed (
          "link" : "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
          "pubDate" : "Thu, 10 Dec 2026 23:32:00",
          "title" : "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13"
-      },
-      {
-         "description" : "The Board has been reviewing the operation and efficacy of its arrangements for hearing complaints for some time. As part of this review it has made a number of amendments...",
-         "iconLink" : "https://cypresschess.github.io/web/ECF.png",
-         "iconName" : "English Chess<br>Federation",
-         "link" : "https://www.englishchess.org.uk/amendments-to-complaints-procedure-regulation-no-5/",
-         "pubDate" : "Thu, 10 Dec 2026 16:08:16",
-         "title" : "Amendments to Complaints Procedure (Regulation No.5)"
-      },
-      {
-         "description" : "The 2026 World Chess Championship match in Switzerland saw India's Gukesh Dommaraju, the defending champion, facing Uzbekistan's Javokhir Sindarov, the challenger. The match was decided in 13 games, as Sindarov was crowned the 19th undisputed world chess champion after scoring three wins and losing once to obtain an overall 7&frac12;-5&frac12; victory. | Photo: Michal Walusza",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-live",
-         "pubDate" : "Thu, 10 Dec 2026 14:45:00",
-         "title" : "World Championship: Draw agreed, Sindarov clinches world title!"
       }
    ]
 }
