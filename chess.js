@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137186258.cms\" />At just 11, British chess prodigy Bodhana Sivanandan stunned the field at the World Blitz Championship, reaching the final after defeating three former world champions. But a controversial arbitration decision in Game 3, later admitted as a mistake, denied her a crucial advantage. With the appeal deadline missed, Zhu Jiner claimed the title, leaving Bodhana's remarkable run overshadowed by injustice.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/robbed-how-11-year-old-chess-prodigy-bodhana-sivanandans-world-blitz-championship-dream-derailed-after-arbiters-error/articleshow/137186258.cms",
+         "pubDate" : "Thu, 31 Dec 2026 02:44:58",
+         "title" : "Robbed? How Sivanandan's World Blitz C'ship dream derailed after arbiter's error"
+      },
+      {
          "description" : "Russia's Kurchatov School won the 2026 FIDE ISCF World Schools Team Championship in Istanbul, defeating Uzbekistan's Wisdom School 3-1 in the final to complete the event unbeaten. Gymnasium No. 50 of Minsk secured bronze after overcoming Harvest Park Middle School of the United States. The Grand Final brought together 16 schools that had qualified through four continental stages and was held alongside the FIDE World Rapid and Blitz Championships. | Photos: Arlan Olzhabai",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -82,7 +90,7 @@ news_feed (
          "title" : "Women's World Blitz: Song scores 9/10, Sivanandan sole second"
       },
       {
-         "description" : "GM Magnus Carlsen won the 2026 FIDE World Blitz Championship on Wednesday to earn &#38;euro;70,000 and his 22nd world title. If counting his shared title in 2024, it&#39;s the fifth year in a row that he&#39;s won the event. Carlsen defeated Turkish GM Ediz G...",
+         "description" : "GM Magnus Carlsen won the 2026 FIDE World Blitz Championship on Wednesday to earn &#38;euro;70,000 and his 22nd world title. If counting his shared title in 2024, he has won the event 10 times, and it&#39;s now been five years in a row. Carlsen defeated T...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/carlsen-zhu-win-2026-fide-world-blitz-chess-championships",
@@ -496,14 +504,6 @@ news_feed (
          "link" : "https://www.chess.com/news/view/liang-wins-2026-trap-door-chess-championship",
          "pubDate" : "Thu, 24 Dec 2026 09:23:00",
          "title" : "Awonder Liang Wins 2026 Trap Door Chess Championship"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137003772.cms\" />As the world's top female chess players gather in Istanbul for the World Rapid and Blitz Championships, India's strongest women prepare to challenge reigning champions and international favourites. Led by experienced Grandmasters Harika Dronavalli, Koneru Humpy and Vaishali Rameshbabu, India also looks to rising stars like Savitha Shri for a breakthrough. With established champions, ambitious underdogs and young prodigies competing, the battle for global glory promises thrilling drama.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/world-rapid-and-blitz-chess-can-india-find-medal-hopefuls-beyond-koneru-humpy-harika-dronavalli-vaishali/articleshow/137003772.cms",
-         "pubDate" : "Thu, 24 Dec 2026 05:43:07",
-         "title" : "World Rapid &amp; Blitz: Can India find medal hopefuls beyond Humpy, Harika, Vaishali?"
       },
       {
          "description" : "Aryan Tari won the Szmetan-Giardelli Masters in Buenos Aires for a second consecutive year. The Norwegian grandmaster scored an undefeated 6&frac12;/9, finishing half a point ahead of 13-year-old Faustino Oro and 59-year-old Julio Granda. While Granda remains one of Latin America's highest-rated players, Oro is now less than five rating points away from breaking through the 2600 barrier. | Photo: Argentine Chess Federation",
@@ -1160,14 +1160,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/world-senior-teams-2027-magdeburg",
          "pubDate" : "Thu, 10 Dec 2026 09:00:00",
          "title" : "Club teams welcome: World Senior Team Chess Championship 2027 in Magdeburg"
-      },
-      {
-         "description" : "Ukrainian-born grandmaster Igor Novikov passed away last Sunday while travelling in Thailand. Novikov was one of the most promising young talents in the Soviet Union. He later represented Ukraine, winning a silver medal at the 1996 Chess Olympiad. In recent years, he enjoyed considerable success with the US team at the World Senior Team Championships. | Photo: Saint Louis Chess Club",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/igor-novikov-1962-2026",
-         "pubDate" : "Thu, 10 Dec 2026 01:00:00",
-         "title" : "Igor Novikov (1962-2026)"
       }
    ]
 }
