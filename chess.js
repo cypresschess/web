@@ -2,6 +2,30 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "As promised here are the solutions to all thirteen rather unusual puzzles we presented to you over the Christmas week. How many were you able to solve? Today we provide full analysis and engine support, so you can check lines which are not in the notation. And we show you a video of a World Champion solving one of the puzzles in 41 seconds.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/christmas-puzzles-solutions-7",
+         "pubDate" : "Fri, 01 Jan 2027 15:27:39",
+         "title" : "Christmas Puzzles Solutions"
+      },
+      {
+         "description" : "All three December 31 3 0 Thursday tournaments on the eve of the New Year produced winners in different ways.&#38;nbsp;The first saw GM&#38;nbsp;Oleksandr Bortnyk outwit four others on tiebreak to capture the title, while the second was an exciting topsy-...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/bortnyk-maghsoodloo-nakamura-3-0-thursday-12-31-2026",
+         "pubDate" : "Fri, 01 Jan 2027 07:34:00",
+         "title" : "Bortnyk, Maghsoodloo, Nakamura Win On New Year's Eve"
+      },
+      {
+         "description" : "GM Magnus Carlsen and his wife, Ella Victoria Carlsen,&#38;nbsp;are expecting their second child. The Norwegian chess star shared the news in an Instagram post on January 1, welcoming the new year with a message from their growing family. &#38;ldquo;Happ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/magnus-carlsen-wife-ella-victoria-expecting-second-child",
+         "pubDate" : "Fri, 01 Jan 2027 06:31:00",
+         "title" : "Magnus Carlsen, Wife Ella Victoria Expecting 2nd Child"
+      },
+      {
          "description" : "The final ChessBase vlog from Istanbul features local hero Ediz Gurel, who was kept busy signing autographs and posing for selfies after claiming silver at the World Blitz Championship, where Magnus Carlsen secured his tenth title. Enjoy more than six minutes of blitz action and tense time scrambles before Arne Kaehler and Nils Rohde bid farewell to Istanbul. Happy New Year from the entire ChessBase team! | Photo: Nils Rohde",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -662,7 +686,7 @@ news_feed (
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/vachier-lagrave-wins-titled-tuesday-december-22-2026",
-         "pubDate" : "Tue, 22 Dec 2026 11:52:36",
+         "pubDate" : "Tue, 22 Dec 2026 11:52:00",
          "title" : "Vachier-Lagrave Pulls Through For Titled Tuesday Title"
       },
       {
@@ -888,22 +912,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/speed-chess-ch-2026-round-of-16",
          "pubDate" : "Fri, 18 Dec 2026 15:00:00",
          "title" : "Speed Chess Championship: Carlsen, Sindarov and Abdusattorov advance"
-      },
-      {
-         "description" : "GM Hikaru Nakamura started the December 17 3 0 Thursday tournaments with a win, his fifth of the month and 13th overall. 16-year-old IM Aleksandr Usov took his first 3 0 Thursday title in the second tournament, followed by 18-year-old GM Xiao Tong...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/nakamura-usov-xiao-3-0-thursday-12-17-2026",
-         "pubDate" : "Fri, 18 Dec 2026 13:30:35",
-         "title" : "Nakamura Takes 5th Straight 3 0 Thursday; Usov, Xiao Take Their 1st"
-      },
-      {
-         "description" : "GM Nodirbek Yakubboev and WIM Melika Mohammadi qualified for the 2027 Freestyle World Championships on December 18, winning the Finals of the knockout section of the 2026 Freestyle Friday Championship (FFC). In the Semifinals, Yakubboev defeated ...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
-         "pubDate" : "Fri, 18 Dec 2026 12:40:00",
-         "title" : "Yakubboev, Mohammadi Qualify For Freestyle World Championship"
       },
       {
          "description" : "This page features every photo we have, so far, from any of the awards ceremonies at the 2026 US Chess Grade (K-12) National Championships. These photos are categorized and tagged to the best of our ability. All ties are listed in tiebreak order unless otherwise labeled. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Four of the 12th Grade top five!<br> <br> <br> <br> You're invited to email Click here to show email address with any relevant photos and identifications, and we will happily continue to update this page. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> All photos on this page by US Chess. Grades 2-12 by US Chess/Phot",
