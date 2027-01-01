@@ -2,6 +2,22 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137213786.cms\" />New world chess champion Javokhir Sindarov admitted that his respect for Indian grandmaster D Gukesh grew during their World Championship match. Initially upset by Gukesh's celebration after defeating him in Warsaw, Sindarov later recognised his sportsmanship, humility and respectful nature. Despite beating Gukesh 7.5-5.5 to claim the title, Sindarov hopes they will become good friends and collaborate professionally.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/my-respect-for-gukesh-wasnt-all-that-high-before-the-match-new-world-chess-champion-javokhir-sindarov-makes-surprising-revelation/articleshow/137213786.cms",
+         "pubDate" : "Fri, 01 Jan 2027 02:17:07",
+         "title" : "'My respect for Gukesh wasn't all that high': Sindarov makes surprising revelation"
+      },
+      {
+         "description" : "Astana has been selected to host the 2030 Chess Olympiad, alongside the Chess Olympiad for People with Disabilities and the FIDE Congress. Kazakhstan's bid received 113 votes in favour and 48 against at the Extraordinary FIDE General Assembly on 27 December. The Kazakh capital has previously staged several major international events, including the 2023 World Championship match, the 2024 World Rapid and Blitz Team Championships and the 2025 Chess Olympiad for People with Disabilities.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/astana-host-2030-fide-chess-olympiad",
+         "pubDate" : "Thu, 31 Dec 2026 23:50:00",
+         "title" : "Astana to host the 2030 FIDE Chess Olympiad"
+      },
+      {
          "description" : "The chess world has been left stunned after a schoolgirl from Harrow became the youngest player ever to win a medal at a senior individual world chess championship. England's Bodhana Sivanandan took silver at the FIDE Women's World Blitz Championship 2026 in Istanbul. This girl is just 11 years old! She dominated a 150-player field of the world's best players. | Press release by the English Chess Federation - Photo: Rafal Oleksiewicz/FIDE.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -18,11 +34,11 @@ news_feed (
          "title" : "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final"
       },
       {
-         "description" : "GM Magnus Carlsen ended 2026 as the world blitz champion and begins 2027 as the world number-one, just as he has for 18 consecutive years, stretching back to 2010. He remains a 2800 player, as he has been since late 2009, but only by four points, ...",
+         "description" : "GM Magnus Carlsen ended 2026 as the world blitz champion and begins 2027 as the world number-one, just as he has for 18 consecutive years, stretching back to 2010. He remains a 2800 player, as he has been since late 2009, but by just four points, ...",
          "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
          "iconName" : "Chess.com",
          "link" : "https://www.chess.com/news/view/january-2027-fide-rating-list",
-         "pubDate" : "Thu, 31 Dec 2026 14:08:56",
+         "pubDate" : "Thu, 31 Dec 2026 14:08:00",
          "title" : "Carlsen Starts 18th Year As World No. 1: January 2027 FIDE Rating List"
       },
       {
@@ -488,14 +504,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/chessbase-christmas-puzzles-3",
          "pubDate" : "Fri, 25 Dec 2026 12:00:00",
          "title" : "ChessBase Christmas Puzzles 1"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137038442.cms\" />As India's chess stars head to Istanbul for the FIDE World Rapid and Blitz Championships, Arjun Erigaisi faces a defining opportunity to convert his immense talent into a maiden world title. But Nihal Sarin, riding a remarkable run in speed chess, and Praggnanandhaa, seeking his footing in faster formats, pose serious medal threats. With Magnus Carlsen leading the field, Indian hopes are high.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/fide-world-rapid-and-blitz-chess-championship-arjun-erigaisis-time-has-come-what-about-nihal-sarin-and-praggnanandhaa/articleshow/137038442.cms",
-         "pubDate" : "Fri, 25 Dec 2026 10:53:50",
-         "title" : "World Rapid and Blitz: Erigaisi's time has come; what about Nihal, Praggnanandhaa?"
       },
       {
          "description" : "GM Alexey Sarana won his game in the final moments of an exciting last round in the first event to triumph on tiebreak over GM Pranav Venkatesh, GM Fabiano Caruana also outwitted GM Hikaru Nakamura through tiebreak to forge ahead in a multi-horse ...",
