@@ -18,6 +18,14 @@ news_feed (
          "title" : "Women's World Blitz: Zhu Jiner wins after beating 11-year-old Bodhana Sivanandan in the final"
       },
       {
+         "description" : "GM Magnus Carlsen ended 2026 as the world blitz champion and begins 2027 as the world number-one, just as he has for 18 consecutive years, stretching back to 2010. He remains a 2800 player, as he has been since late 2009, but only by four points, ...",
+         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
+         "iconName" : "Chess.com",
+         "link" : "https://www.chess.com/news/view/january-2027-fide-rating-list",
+         "pubDate" : "Thu, 31 Dec 2026 14:08:56",
+         "title" : "Carlsen Starts 18th Year As World No. 1: January 2027 FIDE Rating List"
+      },
+      {
          "description" : "Magnus Carlsen claimed his tenth world blitz title, and his fifth in a row, after defeating local favourite Ediz Gurel 2&frac12;-&frac12; in the final in Istanbul. The 18-year-old Turkish grandmaster had knocked out convincing Swiss winner Hans Niemann in the semifinals, while Carlsen needed an Armageddon decider to get the better of Yu Yangyi. Niemann and Yu took home bronze medals. | Photo: FIDE / Michal Walusza",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -882,14 +890,6 @@ news_feed (
          "title" : "Yakubboev, Mohammadi Qualify For Freestyle World Championship"
       },
       {
-         "description" : "It&#39;s the end of 2026, and it&#39;s been quite a year for chess! The new World Champion Javokhir Sindarov brought the crown to the rising chess superpower of Uzbekistan after defeating GM Gukesh Dommaraju in a thrilling match. Chess continues to grow a...",
-         "iconLink" : "https://cypresschess.github.io/web/chesscom.png",
-         "iconName" : "Chess.com",
-         "link" : "https://www.chess.com/news/view/2026-chesscom-awards-vote",
-         "pubDate" : "Fri, 18 Dec 2026 08:04:11",
-         "title" : "Vote For The 2026 Chess.com Awards And Celebrate Another Great Year Of Chess"
-      },
-      {
          "description" : "This page features every photo we have, so far, from any of the awards ceremonies at the 2026 US Chess Grade (K-12) National Championships. These photos are categorized and tagged to the best of our ability. All ties are listed in tiebreak order unless otherwise labeled. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> Image Caption<br> Four of the 12th Grade top five!<br> <br> <br> <br> You're invited to email Click here to show email address with any relevant photos and identifications, and we will happily continue to update this page. <br> <br> <br> <br> Image<br> <br> <br> <br> <br> <br> <br> <br> <br> All photos on this page by US Chess. Grades 2-12 by US Chess/Phot",
          "iconLink" : "https://cypresschess.github.io/web/uschess.png",
          "iconName" : "US Chess",
@@ -1136,30 +1136,6 @@ news_feed (
          "link" : "https://www.englishchess.org.uk/ecf-online-chess-change-of-url-for-the-online-site/",
          "pubDate" : "Fri, 11 Dec 2026 09:05:37",
          "title" : "ECF Online chess - change of URL for the online site"
-      },
-      {
-         "description" : "The thirteenth game of the World Championship match between defending champion Gukesh Dommaraju and challenger Javokhir Sindarov started off with a Sicilian Alapin. Daniel King shows the key moments of Game 13 in his video analysis.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-analysis-daniel-king-11",
-         "pubDate" : "Fri, 11 Dec 2026 00:10:52",
-         "title" : "Daniel King analyses the final game of the 2026 World Championship in Geneva"
-      },
-      {
-         "description" : "Javokhir Sindarov became the 19th undisputed world chess champion after holding a 69-move draw against Gukesh Dommaraju in game thirteen of their match in Geneva. The 21-year-old Uzbek grandmaster secured the title with a game to spare, winning the match by a 7&frac12;-5&frac12; score. Gukesh fought until the very end, while both players showed tremendous respect for each other at a memorable post-match press conference. | Photo: Nils Rohde / ChessBase",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/world-championship-2026-13",
-         "pubDate" : "Fri, 11 Dec 2026 00:05:00",
-         "title" : "Javokhir Sindarov becomes the 19th undisputed world chess champion!"
-      },
-      {
-         "description" : " Javokhir Sindarov survived a major scare in what turned out to be the final game of his World Championship match against Gukesh. Sindarov chose the quiet 2.c3 against Gukesh's Sicilian and only a few moves out of opening theory already hated his position, saying later that he was fighting for a draw. At one stage it seemed like the worst was over but Gukesh created problems right into the endgame and only after 56...Qe4+ (56...Bf8!) did Sindarov become safe. Sindarov looked subdued at the end of the game, although surely elated inside.",
-         "iconLink" : "https://cypresschess.github.io/web/twic3.png",
-         "iconName" : "The Week<br>in Chess",
-         "link" : "https://theweekinchess.com/twic-news-feed/sindarov-is-the-new-world-chess-champion-but-only-after-surviving-a-real-fight-in-game-13",
-         "pubDate" : "Thu, 10 Dec 2026 23:32:00",
-         "title" : "Sindarov is the new World Chess Champion but only after surviving a real fight in game 13 - 13"
       }
    ]
 }
