@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "The final ChessBase vlog from Istanbul features local hero Ediz Gurel, who was kept busy signing autographs and posing for selfies after claiming silver at the World Blitz Championship, where Magnus Carlsen secured his tenth title. Enjoy more than six minutes of blitz action and tense time scrambles before Arne Kaehler and Nils Rohde bid farewell to Istanbul. Happy New Year from the entire ChessBase team! | Photo: Nils Rohde",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/world-rapid-blitz-2026-vlog-5",
+         "pubDate" : "Fri, 01 Jan 2027 06:00:00",
+         "title" : "ChessBase in Istanbul (5) - The final day!"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137213786.cms\" />New world chess champion Javokhir Sindarov admitted that his respect for Indian grandmaster D Gukesh grew during their World Championship match. Initially upset by Gukesh's celebration after defeating him in Warsaw, Sindarov later recognised his sportsmanship, humility and respectful nature. Despite beating Gukesh 7.5-5.5 to claim the title, Sindarov hopes they will become good friends and collaborate professionally.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
