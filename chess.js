@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "From 1 January 2027, GM R.B. Ramesh is the head coach of the Turkish national team. The coach who has worked with Praggnanandhaa, Vaishali, Aravindh, Karthikeyan and so many others has signed a two-year contract with the Turkish Chess Federation. How did it happen? What will change for his students in India? And why look beyond India at all? We speak to Ramesh about this major development. | Photo: Turkish Chess Federation",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/ramesh-interview-turkish-team",
+         "pubDate" : "Fri, 01 Jan 2027 20:00:00",
+         "title" : "R.B. Ramesh on coaching the Turkish team: \"It is not about what I want to achieve, it is what I can give\""
+      },
+      {
          "description" : "As promised here are the solutions to all thirteen rather unusual puzzles we presented to you over the Christmas week. How many were you able to solve? Today we provide full analysis and engine support, so you can check lines which are not in the notation. And we show you a video of a World Champion solving one of the puzzles in 41 seconds.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1136,14 +1144,6 @@ news_feed (
          "link" : "https://nextlevelchess.com/rct-positions/",
          "pubDate" : "Sat, 12 Dec 2026 14:27:39",
          "title" : "Behind the scenes - how we pick Real Chess Training Positions"
-      },
-      {
-         "description" : "Exactly a hundred years ago Scottish inventor John Logie Baird became the first man in history to give a successful public demonstration of television. The first BBC TV chess content that came to the attention of John Henderson was a 1972 documentary, \"This Little Thing with Me and Spassky,\" broadcast nine days before the epic match in Reykjav&iacute;k began. Since 2025, chess content is regularly being uploaded each week to the free YouTube channel BBC Archive. Don't miss these historical shows.",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/what-s-on-the-telly-1",
-         "pubDate" : "Fri, 11 Dec 2026 16:45:00",
-         "title" : "What's on the Telly? (1)"
       }
    ]
 }
