@@ -1,4 +1,6 @@
 jtable([
+"SUGAR LAND","2027-01-01","18","<a href=https://ratings.uschess.org/event/202701010083 target='_blank'>FBCC New Year's Day Open</a>",
+"SPRING","2027-01-01","29","<a href=https://ratings.uschess.org/event/202701010073 target='_blank'>THE FRIDAY KNIGHTS</a>",
 "HOUSTON","2026-12-29","17","<a href=https://ratings.uschess.org/event/202612290213 target='_blank'>DECEMBER TUE NITE SWISS 2026</a>",
 "HOUSTON","2026-12-27","17","<a href=https://ratings.uschess.org/event/202612270193 target='_blank'>Bellaire Sunday Swiss</a>",
 "HOUSTON","2026-12-21","50","<a href=https://ratings.uschess.org/event/202612210033 target='_blank'>Bellaire Winter Scholastic</a>",
@@ -97,6 +99,4 @@ jtable([
 "HOUSTON","2026-10-03","12","<a href=https://ratings.uschess.org/event/202610030283 target='_blank'>chesspanda10032026saturday</a>",
 "SUGAR LAND","2026-10-02","24","<a href=https://ratings.uschess.org/event/202610020323 target='_blank'>FBCC 2026 Kids Music Day Open</a>",
 "CYPRESS","2026-10-02","39","<a href=https://ratings.uschess.org/event/202610020313 target='_blank'>Knights of Cypress</a>",
-"SPRING","2026-10-02","21","<a href=https://ratings.uschess.org/event/202610020263 target='_blank'>The Friday Knights</a>",
-"HOUSTON","2026-09-29","16","<a href=https://ratings.uschess.org/event/202609290293 target='_blank'>SEPTEMBER TUE NITE SWISS 2026</a>",
 ]);
