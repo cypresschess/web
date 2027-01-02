@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137238298.cms\" />After capturing the World Rapid title in Istanbul, V Pranav returned to Chennai with renewed confidence, sparked by his win over R Praggnanandhaa. He had targeted a podium finish and prepared independently, reviewing defeats, studying openings and solving puzzles. Support from his parents, WACA, Viswanathan Anand, Boris Gelfand and Sandipan Chanda helped. He now targets 2700 Elo, the 2028 Candidates and building a team.",
+         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
+         "iconName" : "The Times<br>of India",
+         "link" : "https://timesofindia.indiatimes.com/sports/chess/no-full-time-coach-no-problem-how-v-pranav-scripted-his-world-rapid-triumph/articleshow/137238298.cms",
+         "pubDate" : "Sat, 02 Jan 2027 03:23:16",
+         "title" : "No full-time coach, no problem: How V Pranav scripted his World Rapid triumph"
+      },
+      {
          "description" : "From 1 January 2027, GM R.B. Ramesh is the head coach of the Turkish national team. The coach who has worked with Praggnanandhaa, Vaishali, Aravindh, Karthikeyan and so many others has signed a two-year contract with the Turkish Chess Federation. How did it happen? What will change for his students in India? And why look beyond India at all? We speak to Ramesh about this major development. | Photo: Turkish Chess Federation",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -512,14 +520,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/learning-strategy-from-boris-spassky",
          "pubDate" : "Sat, 26 Dec 2026 07:45:00",
          "title" : "Learning strategy from Boris Spassky"
-      },
-      {
-         "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137052890.cms\" />Thirteen-year-old chess prodigy Faustino Oro was caught in a controversy after he was not given Argentina's 2026 Olimpia de Oro award despite reportedly topping the voting. Footballer Leandro Paredes received the trophy instead. Organisers later cited a tie and promised Oro his award. Expressing disappointment, Oro said he would donate the trophy to his chess club, Torre Blanca.",
-         "iconLink" : "https://cypresschess.github.io/web/TOI.png",
-         "iconName" : "The Times<br>of India",
-         "link" : "https://timesofindia.indiatimes.com/sports/chess/faustino-oro-controversy-explained-how-messi-of-chess-award-snub-sparked-storm-in-argentina/articleshow/137052890.cms",
-         "pubDate" : "Sat, 26 Dec 2026 04:16:44",
-         "title" : "Faustino Oro Controversy: How 'Messi of Chess' award snub sparked storm in Argentina"
       },
       {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137051497.cms\" />Uzbekistan honoured chess champion Javokhir Sindarov, his family and coaching team for his historic World Championship victory. President Shavkat Mirziyoyev awarded state honours to Sindarov, his mother Hafiza and grandfather Komil, with the latter two receiving newly introduced orders. Sindarov defeated India's Gukesh Dommaraju 7.5-5.5 in December 2026 to become world champion.",
