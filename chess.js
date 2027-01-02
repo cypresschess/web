@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Magnus Carlsen remains the world's number one in the first FIDE rating list of 2027, just 12 points ahead of Fabiano Caruana and Hikaru Nakamura. London Chess Classic winner Nodirbek Abdusattorov has returned to the top five, while Carissa Yip has regained the top spot among US women. Meanwhile, the departure of a particularly strong generation of players from the juniors' list has seen 13-year-old Faustino Oro enter the top ten.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/fide-ratings-january-2027",
+         "pubDate" : "Sat, 02 Jan 2027 16:30:00",
+         "title" : "FIDE ratings - January 2027"
+      },
+      {
          "description" : "Bobby Fischer ranks the five grandmasters who tested him most. In this 21-minute, first-person video, recorded in 2005, he describes the reason for his choice of the strongest players, and how they challenged his strength. Before you watch it, pause a minute and think of which players he would choose, and in what order.",
          "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
          "iconName" : "ChessBase",
@@ -1128,30 +1136,6 @@ news_feed (
          "link" : "https://en.chessbase.com/post/gukesh-interview-post-wch-2026",
          "pubDate" : "Sat, 12 Dec 2026 20:00:00",
          "title" : "Gukesh, the day after: \"I don't have any regrets\""
-      },
-      {
-         "description" : "The day after the match, the fan zone was packed! Arne Kaehler got a short interview with Gukesh, after he signed copies for fans. Peter Leko had time for an in-depth look at one of his favourite game of the match. When an exhausted Sindarov couldn't stay for an interview, his friend and second Madaminov stepped in and gave some great insights. Another day later, on the day of the end-ceremony, Arne Kaehler had an interview with FIDE president Timur Turlov | Photo: Nils Rohde",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/chessbase-in-geneva-interviews-with-gukesh-leko-madaminov-and-turlov-4",
-         "pubDate" : "Sat, 12 Dec 2026 16:08:05",
-         "title" : "ChessBase in Geneva - Interviews with Gukesh, Leko, Madaminov and Turlov (4)"
-      },
-      {
-         "description" : "Javokhir Sindarov is the 19th world champion in chess history, and he owes much of his success to renowned coach Roman Vidonyak. The two have enjoyed a close working relationship built on trust for quite some time, and the effectiveness of their partnership was apparent long before the Uzbek won the world title. In this interview, Vidonyak offers interesting insights into their collaboration, the course of the World Championship match and what went on behind the scenes in Geneva. | Photo: FIDE / Y.E. Nisenbaum (Vidonyak, Bibisara Assaubayeva and Sindarov)",
-         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
-         "iconName" : "ChessBase",
-         "link" : "https://en.chessbase.com/post/roman-vidonyak-interview-post-wch-2026",
-         "pubDate" : "Sat, 12 Dec 2026 14:35:00",
-         "title" : "Roman Vidonyak - Interview with a world champion's coach"
-      },
-      {
-         "description" : "Last week I wrote about hindsight bias: once we've seen the Engine's answer, we can't un-know it. Not even if we are a Grandmaster and experienced coach. So what do you do about it when you build a training program? Here is how Alessia and I research and test Real Chess Training positions, and a []",
-         "iconLink" : "https://cypresschess.github.io/web/studer.png",
-         "iconName" : "Next Level<br>Chess",
-         "link" : "https://nextlevelchess.com/rct-positions/",
-         "pubDate" : "Sat, 12 Dec 2026 14:27:39",
-         "title" : "Behind the scenes - how we pick Real Chess Training Positions"
       }
    ]
 }
