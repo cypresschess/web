@@ -2,6 +2,14 @@ news_feed (
 {
    "items" : [
       {
+         "description" : "Bobby Fischer ranks the five grandmasters who tested him most. In this 21-minute, first-person video, recorded in 2005, he describes the reason for his choice of the strongest players, and how they challenged his strength. Before you watch it, pause a minute and think of which players he would choose, and in what order.",
+         "iconLink" : "https://cypresschess.github.io/web/chessbase2.png",
+         "iconName" : "ChessBase",
+         "link" : "https://en.chessbase.com/post/fischer-on-the-five-greatest-players",
+         "pubDate" : "Sat, 02 Jan 2027 09:00:00",
+         "title" : "Fischer on the five greatest players"
+      },
+      {
          "description" : "<img border=\"0\" hspace=\"10\" align=\"left\" style=\"margin-top:3px;margin-right:5px;\" src=\"https://timesofindia.indiatimes.com/photo/137238298.cms\" />After capturing the World Rapid title in Istanbul, V Pranav returned to Chennai with renewed confidence, sparked by his win over R Praggnanandhaa. He had targeted a podium finish and prepared independently, reviewing defeats, studying openings and solving puzzles. Support from his parents, WACA, Viswanathan Anand, Boris Gelfand and Sandipan Chanda helped. He now targets 2700 Elo, the 2028 Candidates and building a team.",
          "iconLink" : "https://cypresschess.github.io/web/TOI.png",
          "iconName" : "The Times<br>of India",
